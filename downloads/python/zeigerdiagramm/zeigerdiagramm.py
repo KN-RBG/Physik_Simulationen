@@ -1,6 +1,27 @@
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.widgets import Slider, Button
+
+# Einheitliches deutsches Anzeigeformat; numerische Werte bleiben unverändert.
+from matplotlib.widgets import Slider as _BaseSlider
+from matplotlib.ticker import ScalarFormatter as _ScalarFormatter
+class Slider(_BaseSlider):
+    def _format(self, val):
+        return super()._format(val).replace(".", ",")
+class _GermanFormatter(_ScalarFormatter):
+    def _set_format(self):
+        super()._set_format()
+        # Matplotlib-Formatstring bleibt numerisch; Ausgabe wird separat lokalisiert.
+    def __call__(self, x, pos=None):
+        return super().__call__(x, pos).replace(".", ",")
+from matplotlib.axis import Axis as _Axis
+_original_default_ticks = _Axis._set_scale
+def _german_scale(self, *args, **kwargs):
+    _original_default_ticks(self, *args, **kwargs)
+    old = self.get_major_formatter()
+    if type(old) is _ScalarFormatter:
+        self.set_major_formatter(_GermanFormatter(useMathText=True))
+_Axis._set_scale = _german_scale
 from matplotlib.patches import Circle, FancyArrowPatch, Arc, ConnectionPatch
 from matplotlib.path import Path as MplPath
 
@@ -281,7 +302,7 @@ class Zeigerdiagramm:
         deg = np.degrees(alpha)
         alpha_2pi = alpha / (2 * np.pi)
         self.angle_text.set_text(
-            rf"$\alpha={deg:.0f}^\circ$   |   $\alpha={alpha_2pi:.2f}\cdot 2\pi$"
+            rf"$\alpha={format(deg, '.0f').replace('.', ',')}^\circ$   |   $\alpha={format(alpha_2pi, '.2f').replace('.', ',')}\cdot 2\pi$"
         )
 
         self.fig.canvas.draw_idle()
