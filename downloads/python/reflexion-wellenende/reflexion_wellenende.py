@@ -5,7 +5,24 @@ Die Darstellung orientiert sich an 'AB Konstruktion von reflektierten Wellen'.
 """
 import numpy as np
 import matplotlib.pyplot as plt
+
+# Deutsches Zahlenformat fuer sichtbare Ausgaben.
+from matplotlib.ticker import ScalarFormatter as _ScalarFormatter
+from matplotlib.axis import Axis as _Axis
+class _GermanFormatter(_ScalarFormatter):
+    def __call__(self, x, pos=None):
+        return super().__call__(x, pos).replace(".", ",")
+_original_default_ticks = _Axis._set_scale
+def _german_scale(self, *args, **kwargs):
+    _original_default_ticks(self, *args, **kwargs)
+    if type(self.get_major_formatter()) is _ScalarFormatter:
+        self.set_major_formatter(_GermanFormatter(useMathText=True))
+_Axis._set_scale = _german_scale
 from matplotlib.widgets import Button, CheckButtons, Slider
+
+class Slider(Slider):
+    def _format(self, val):
+        return super()._format(val).replace(".", ",")
 
 BLUE = '#2456df'
 RED = '#e04444'
@@ -147,8 +164,8 @@ class Reflexion:
         kind = 'fest (Phasensprung π)' if self.fixed else 'lose (kein Phasensprung)'
         stage = 'Welle läuft zum Ende' if front < WALL else 'Reflexion und Überlagerung'
         self.info.set_text(
-            f'{self.waveform}     Ende: {kind}     λ = {self.wavelength:.1f}     '
-            f't = {self.tau:.3f} T     {stage}'
+            f'{self.waveform}     Ende: {kind}     λ = {format(self.wavelength, ".1f").replace(".", ",")}     '
+            f't = {format(self.tau, ".3f").replace(".", ",")} T     {stage}'
         )
         self.fig.canvas.draw_idle()
 
