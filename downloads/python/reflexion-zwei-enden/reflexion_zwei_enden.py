@@ -12,6 +12,27 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.widgets import Button, CheckButtons, RadioButtons, Slider, TextBox
 
+# Einheitliches deutsches Anzeigeformat; numerische Werte bleiben unverändert.
+from matplotlib.widgets import Slider as _BaseSlider
+from matplotlib.ticker import ScalarFormatter as _ScalarFormatter
+class Slider(_BaseSlider):
+    def _format(self, val):
+        return super()._format(val).replace(".", ",")
+class _GermanFormatter(_ScalarFormatter):
+    def _set_format(self):
+        super()._set_format()
+        # Matplotlib-Formatstring bleibt numerisch; Ausgabe wird separat lokalisiert.
+    def __call__(self, x, pos=None):
+        return super().__call__(x, pos).replace(".", ",")
+from matplotlib.axis import Axis as _Axis
+_original_default_ticks = _Axis._set_scale
+def _german_scale(self, *args, **kwargs):
+    _original_default_ticks(self, *args, **kwargs)
+    old = self.get_major_formatter()
+    if type(old) is _ScalarFormatter:
+        self.set_major_formatter(_GermanFormatter(useMathText=True))
+_Axis._set_scale = _german_scale
+
 C = 1.0
 NMODES = 35
 DAMPING = .045          # gamma = DAMPING*pi*c/L
@@ -79,9 +100,9 @@ class Simulation:
                                    "Tempo", .25, 12, valinit=3, valstep=.25)
         # Direkte Eingabe neben den Reglern, auch mit Dezimalkomma.
         self.lambda_input = TextBox(self.fig.add_axes([.685, .158, .065, .039]),
-                                    "", initial=f"{self.lam:.2f}")
+                                    "", initial=f"{format(self.lam, '.2f').replace('.', ',')}")
         self.length_input = TextBox(self.fig.add_axes([.685, .100, .065, .039]),
-                                    "", initial=f"{self.L:.2f}")
+                                    "", initial=f"{format(self.L, '.2f').replace('.', ',')}")
         self.fig.text(.77, .465, "Direkte Eingabe: Werte für l und λ\nrechts neben dem Regler eingeben\nund mit Enter bestätigen.", fontsize=10, va="top")
         self.lambda_input.on_submit(self.enter_lambda)
         self.length_input.on_submit(self.enter_length)
@@ -189,8 +210,8 @@ class Simulation:
             else:
                 line.set_visible(False)
 
-        self.status.set_text(f"l = {L:.2f} m     λ = {self.lam:.2f} m     "
-                             f"f = {C/self.lam:.4f} Hz     (c = {C:.1f} m/s)")
+        self.status.set_text(f"l = {format(L, '.2f').replace('.', ',')} m     λ = {format(self.lam, '.2f').replace('.', ',')} m     "
+                             f"f = {format(C/self.lam, '.4f').replace('.', ',')} Hz     (c = {format(C, '.1f').replace('.', ',')} m/s)")
         self.fig.canvas.draw_idle()
 
     def change_case(self, value):
@@ -207,7 +228,7 @@ class Simulation:
         self.lam = float(value)
         self._internal = True
         self.lambda_input.eventson = False
-        self.lambda_input.set_val(f"{self.lam:.2f}")
+        self.lambda_input.set_val(f"{format(self.lam, '.2f').replace('.', ',')}")
         self.lambda_input.eventson = True
         self._internal = False
         self.recompute(settled=True)
@@ -218,7 +239,7 @@ class Simulation:
         self.L = float(value)
         self._internal = True
         self.length_input.eventson = False
-        self.length_input.set_val(f"{self.L:.2f}")
+        self.length_input.set_val(f"{format(self.L, '.2f').replace('.', ',')}")
         self.length_input.eventson = True
         self._internal = False
         self.recompute(settled=True)
@@ -240,7 +261,7 @@ class Simulation:
                 raise ValueError("Wert außerhalb des Reglerbereichs")
         except ValueError:
             self._internal = True
-            field.set_val(f"{slider.val:.2f}")
+            field.set_val(f"{format(slider.val, '.2f').replace('.', ',')}")
             self._internal = False
             return
         # Der Slider löst die Neuberechnung und die Synchronisierung aus.
