@@ -44,6 +44,26 @@
       "qr_url": "assets/qr/magnetfelder.svg"
     },
     {
+      "id": "lorentzkraft",
+      "titel": "Lorentzkraft und Dreifingerregel",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Drehbare 3D-Vektoren, Dreifingerregel mit Übungsmodus und Kraftdiagramme F(v), F(B) und F(α).",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Magnetfeld",
+      "html_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/02_lorentzkraft/",
+      "webprojekt_url": null,
+      "status": "HTML zur Erprobung",
+      "hinweis": "Drei Betriebsarten; deutscher Zahlenstandard. Visueller Browser-Praxistest offen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/02_lorentzkraft/lorentzkraft.py",
+      "qr_url": "assets/qr/lorentzkraft.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
