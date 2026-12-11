@@ -84,6 +84,26 @@
       "qr_url": "assets/qr/parallele-leiter.svg"
     },
     {
+      "id": "kraft-stromleiter",
+      "titel": "Kraft auf einen stromdurchflossenen Leiter",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Homogenes Magnetfeld, drehbare 3D-Ansicht und Kraftdiagramme für B, I, l und α.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Magnetfeld",
+      "html_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/04_kraft_stromleiter/",
+      "webprojekt_url": null,
+      "status": "HTML zur Erprobung",
+      "hinweis": "Browser-Praxistest offen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/04_kraft_stromleiter/kraft_stromleiter.py",
+      "qr_url": "assets/qr/kraft-stromleiter.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
