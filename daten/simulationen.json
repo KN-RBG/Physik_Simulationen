@@ -124,6 +124,26 @@
       "qr_url": "assets/qr/hall-effekt.svg"
     },
     {
+      "id": "lange-spule",
+      "titel": "Magnetfeld einer Spule",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Endliche Luftspule, ideales Kernmodell, relative Permeabilität, magnetische Flusskonturen, Hallsonde und sechs Diagramme.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Magnetfeld",
+      "html_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/06_lange_spule/",
+      "webprojekt_url": null,
+      "status": "HTML zur Erprobung",
+      "hinweis": "Zehn HTML-Modelltests bestanden; Browser-Praxistest offen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/06_lange_spule/lange_spule.py",
+      "qr_url": "assets/qr/lange-spule.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
