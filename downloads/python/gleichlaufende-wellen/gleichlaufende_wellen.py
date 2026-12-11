@@ -9,6 +9,27 @@ import matplotlib.pyplot as plt
 from matplotlib.animation import FuncAnimation
 from matplotlib.widgets import CheckButtons, Slider, Button
 
+# Einheitliches deutsches Anzeigeformat; numerische Werte bleiben unverändert.
+from matplotlib.widgets import Slider as _BaseSlider
+from matplotlib.ticker import ScalarFormatter as _ScalarFormatter
+class Slider(_BaseSlider):
+    def _format(self, val):
+        return super()._format(val).replace(".", ",")
+class _GermanFormatter(_ScalarFormatter):
+    def _set_format(self):
+        super()._set_format()
+        # Matplotlib-Formatstring bleibt numerisch; Ausgabe wird separat lokalisiert.
+    def __call__(self, x, pos=None):
+        return super().__call__(x, pos).replace(".", ",")
+from matplotlib.axis import Axis as _Axis
+_original_default_ticks = _Axis._set_scale
+def _german_scale(self, *args, **kwargs):
+    _original_default_ticks(self, *args, **kwargs)
+    old = self.get_major_formatter()
+    if type(old) is _ScalarFormatter:
+        self.set_major_formatter(_GermanFormatter(useMathText=True))
+_Axis._set_scale = _german_scale
+
 try:
     import sounddevice as sd
 except (ImportError, OSError):
@@ -141,11 +162,11 @@ def update_curves():
     if delta_f < 1e-9:
         beat_text = "gleiche Frequenz"
     else:
-        beat_text = rf"$f_{{Schwebung}}={delta_f:.2f}$ Hz"
+        beat_text = rf"$f_{{Schwebung}}={format(delta_f, '.2f').replace('.', ',')}$ Hz"
     info.set_text(
-        rf"$\lambda_1={wavelength1:.2f}\,\lambda_0$     "
-        rf"$\lambda_2={wavelength2:.2f}\,\lambda_0$     "
-        rf"$v={SPEED:.2f}\,\lambda_0/s$     "
+        rf"$\lambda_1={format(wavelength1, '.2f').replace('.', ',')}\,\lambda_0$     "
+        rf"$\lambda_2={format(wavelength2, '.2f').replace('.', ',')}\,\lambda_0$     "
+        rf"$v={format(SPEED, '.2f').replace('.', ',')}\,\lambda_0/s$     "
         + beat_text
     )
 
