@@ -8,8 +8,8 @@
 <p class="status" id="status"></p>
 <p class="hint">Hinweis: Grünes Wellenbild und Amplitude 3: Eigenschwingung erreicht.</p>
 <div class="actions"><button id="play">Pause</button><button id="reset">Neu starten</button></div>
-<div class="setting"><label for="lambda">Wellenlänge λ</label><input id="lambda" type="range" min="1" max="48" step=".01" value="16"><input id="lambdaNumber" type="number" min="1" max="48" step="any" value="16" aria-label="Wellenlänge direkt eingeben"></div>
-<div class="setting"><label for="length">Länge l</label><input id="length" type="range" min="2" max="12" step=".05" value="8"><input id="lengthNumber" type="number" min="2" max="12" step="any" value="8" aria-label="Länge direkt eingeben"></div>
+<div class="setting"><label for="lambda">Wellenlänge λ</label><input id="lambda" type="range" min="1" max="48" step=".01" value="16"><input id="lambdaNumber" type="text" inputmode="decimal" min="1" max="48" step="any" value="16" aria-label="Wellenlänge direkt eingeben"></div>
+<div class="setting"><label for="length">Länge l</label><input id="length" type="range" min="2" max="12" step=".05" value="8"><input id="lengthNumber" type="text" inputmode="decimal" min="2" max="12" step="any" value="8" aria-label="Länge direkt eingeben"></div>
 <div class="setting"><label for="speed">Tempo</label><input id="speed" type="range" min=".25" max="12" step=".25" value="3"><output class="value" id="speedValue">3,00</output></div>
 <p class="help">Direkte Eingabe: Länge l und Wellenlänge λ können rechts neben den Schiebereglern eingegeben und mit Enter bestätigt werden.</p>
 </section><aside class="panel">
@@ -51,7 +51,7 @@ function recompute(){
  for(let i=0;i<sampleCount;i++){let re=0,im=0;for(const m of modes){const phi=kind==="ll"?Math.cos(m.k*L*x[i]):Math.sin(m.k*L*x[i]);re+=m.re*phi;im+=m.im*phi}profileR[i]=re*scale;profileI[i]=im*scale}
  // The Python version starts after the transient has decayed.
  t=7/gamma;trail=[];lastTrail=-1e30;
- $("status").textContent="l = "+L.toFixed(2)+" m     λ = "+lambda.toFixed(2)+" m     f = "+(C/lambda).toFixed(4)+" Hz     (c = 1,0 m/s)";
+ $("status").textContent="l = "+L.toFixed(2).replace(".",",")+" m     λ = "+lambda.toFixed(2).replace(".",",")+" m     f = "+(C/lambda).toFixed(4).replace(".",",")+" Hz     (c = 1,0 m/s)";
  draw();
 }
 function displacement(){const a=Math.cos(omega*t),b=Math.sin(omega*t);const y=new Float64Array(sampleCount);for(let i=0;i<sampleCount;i++)y[i]=profileR[i]*a-profileI[i]*b;return y}
@@ -78,7 +78,7 @@ function draw(){
  if($("trails").checked)trail.forEach((v,i)=>curve(v,.07+.055*i,1.6));
  curve(y,1,3.6);ctx.globalAlpha=1;
 }
-function sync(id,num,val){$(id).value=String(val);$(num).value=val.toFixed(2)}
+function sync(id,num,val){$(id).value=String(val);$(num).value=val.toFixed(2).replace(".",",")}
 function apply(id,num,which,value){if(!Number.isFinite(value))return;const slider=$(id);if(value<Number(slider.min)||value>Number(slider.max))return; if(which==="l")L=value;else lambda=value;sync(id,num,value);recompute()}
 for(const [id,num,which] of [["lambda","lambdaNumber","lambda"],["length","lengthNumber","l"]]){
  $(id).addEventListener("input",()=>apply(id,num,which,Number($(id).value)));
