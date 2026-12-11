@@ -3,6 +3,19 @@ from tkinter import ttk, messagebox
 
 import numpy as np
 import matplotlib.pyplot as plt
+
+# Deutsches Zahlenformat fuer sichtbare Ausgaben.
+from matplotlib.ticker import ScalarFormatter as _ScalarFormatter
+from matplotlib.axis import Axis as _Axis
+class _GermanFormatter(_ScalarFormatter):
+    def __call__(self, x, pos=None):
+        return super().__call__(x, pos).replace(".", ",")
+_original_default_ticks = _Axis._set_scale
+def _german_scale(self, *args, **kwargs):
+    _original_default_ticks(self, *args, **kwargs)
+    if type(self.get_major_formatter()) is _ScalarFormatter:
+        self.set_major_formatter(_GermanFormatter(useMathText=True))
+_Axis._set_scale = _german_scale
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 from matplotlib.figure import Figure
 from matplotlib.patches import Circle
@@ -216,7 +229,7 @@ class FourierDemo:
         groesse = max(np.ptp(self.z.real), np.ptp(self.z.imag), 1e-12)
         fehler_rel = 100 * fehler / groesse
         self.info_var.set(
-            f"Komponenten: {k}   |   relativer RMS-Fehler: {fehler_rel:.1f} %"
+            f"Komponenten: {k}   |   relativer RMS-Fehler: {format(fehler_rel, '.1f').replace('.', ',')} %"
         )
 
     def zeichne_frame(self):
@@ -312,7 +325,7 @@ class FourierDemo:
 
         self.ax_funktion.axvline(
             zeit, linewidth=1.4, linestyle="--", color=FARBE_AKTUELL,
-            label=f"aktueller Zeitpunkt t = {zeit:.3f}"
+            label=f"aktueller Zeitpunkt t = {format(zeit, '.3f').replace('.', ',')}"
         )
         self.ax_funktion.scatter(
             [zeit], [self.z_rek.real[frame]], s=30, color=FARBE_X, zorder=4
