@@ -4,12 +4,29 @@
 # Läuft direkt in Python (Thonny/IDLE/VS Code "Run"), ohne Streamlit/Terminal.
 
 import matplotlib
+
+# Deutsches Zahlenformat fuer sichtbare Ausgaben.
+from matplotlib.ticker import ScalarFormatter as _ScalarFormatter
+from matplotlib.axis import Axis as _Axis
+class _GermanFormatter(_ScalarFormatter):
+    def __call__(self, x, pos=None):
+        return super().__call__(x, pos).replace(".", ",")
+_original_default_ticks = _Axis._set_scale
+def _german_scale(self, *args, **kwargs):
+    _original_default_ticks(self, *args, **kwargs)
+    if type(self.get_major_formatter()) is _ScalarFormatter:
+        self.set_major_formatter(_GermanFormatter(useMathText=True))
+_Axis._set_scale = _german_scale
 # Falls Slider in Thonny/Inline nicht sauber laufen: TkAgg erzwingen
 matplotlib.use("TkAgg")
 
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.widgets import Slider, Button
+
+class Slider(Slider):
+    def _format(self, val):
+        return super()._format(val).replace(".", ",")
 from matplotlib.ticker import FuncFormatter
 
 
