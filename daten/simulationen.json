@@ -37,11 +37,11 @@
       "python_url": "https://github.com/KN-RBG/Physik_Magnetfeld",
       "html_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/01_magnetfelder/",
       "webprojekt_url": null,
-      "status": "Python freigegeben; HTML zur Erprobung",
-      "hinweis": "Numerische Modelltests der HTML-Version bestanden; visueller Browser-Praxistest offen.",
+      "status": "Python und HTML vom Nutzer freigegeben",
+      "hinweis": "Python- und HTML-Version praktisch vom Nutzer geprüft und freigegeben.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/01_magnetfelder/magnetfelder.py",
-      "qr_url": null
+      "qr_url": "assets/qr/magnetfelder.svg"
     },
     {
       "id": "wellenueberlagerung",
