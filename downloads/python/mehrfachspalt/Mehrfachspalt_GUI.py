@@ -3,6 +3,19 @@ from tkinter import ttk, messagebox
 
 import numpy as np
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg, NavigationToolbar2Tk
+
+# Deutsches Zahlenformat fuer sichtbare Ausgaben.
+from matplotlib.ticker import ScalarFormatter as _ScalarFormatter
+from matplotlib.axis import Axis as _Axis
+class _GermanFormatter(_ScalarFormatter):
+    def __call__(self, x, pos=None):
+        return super().__call__(x, pos).replace(".", ",")
+_original_default_ticks = _Axis._set_scale
+def _german_scale(self, *args, **kwargs):
+    _original_default_ticks(self, *args, **kwargs)
+    if type(self.get_major_formatter()) is _ScalarFormatter:
+        self.set_major_formatter(_GermanFormatter(useMathText=True))
+_Axis._set_scale = _german_scale
 from matplotlib.figure import Figure
 
 
