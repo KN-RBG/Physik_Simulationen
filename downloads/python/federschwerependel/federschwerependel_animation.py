@@ -3,6 +3,27 @@ import matplotlib.pyplot as plt
 from matplotlib.animation import FuncAnimation
 from matplotlib.widgets import Button, Slider, CheckButtons
 
+# Einheitliches deutsches Anzeigeformat; numerische Werte bleiben unverändert.
+from matplotlib.widgets import Slider as _BaseSlider
+from matplotlib.ticker import ScalarFormatter as _ScalarFormatter
+class Slider(_BaseSlider):
+    def _format(self, val):
+        return super()._format(val).replace(".", ",")
+class _GermanFormatter(_ScalarFormatter):
+    def _set_format(self):
+        super()._set_format()
+        # Matplotlib-Formatstring bleibt numerisch; Ausgabe wird separat lokalisiert.
+    def __call__(self, x, pos=None):
+        return super().__call__(x, pos).replace(".", ",")
+from matplotlib.axis import Axis as _Axis
+_original_default_ticks = _Axis._set_scale
+def _german_scale(self, *args, **kwargs):
+    _original_default_ticks(self, *args, **kwargs)
+    old = self.get_major_formatter()
+    if type(old) is _ScalarFormatter:
+        self.set_major_formatter(_GermanFormatter(useMathText=True))
+_Axis._set_scale = _german_scale
+
 # ------------------------------------------------------------
 # Federschwerependel – animierte Darstellung
 # ------------------------------------------------------------
@@ -332,16 +353,16 @@ def update(frame):
     info_lines = [
         "Aktuelle Werte",
         "",
-        rf"$D = {D:.1f}\,\mathrm{{N/m}}$",
-        rf"$m = {m:.2f}\,\mathrm{{kg}}$",
+        rf"$D = {format(D, '.1f').replace('.', ',')}\,\mathrm{{N/m}}$",
+        rf"$m = {format(m, '.2f').replace('.', ',')}\,\mathrm{{kg}}$",
         "",
         rf"$s = {s * 100:+.1f}\,\mathrm{{cm}}$",
     ]
 
     if show_individual_forces:
         info_lines.extend([
-            rf"$F_{{\mathrm{{G}}}} = {Fg:.2f}\,\mathrm{{N}}$",
-            rf"$F_{{\mathrm{{F}}}} = {Ff:.2f}\,\mathrm{{N}}$",
+            rf"$F_{{\mathrm{{G}}}} = {format(Fg, '.2f').replace('.', ',')}\,\mathrm{{N}}$",
+            rf"$F_{{\mathrm{{F}}}} = {format(Ff, '.2f').replace('.', ',')}\,\mathrm{{N}}$",
         ])
 
     if show_resultant_force:
