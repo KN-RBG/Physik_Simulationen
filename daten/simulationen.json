@@ -64,6 +64,26 @@
       "qr_url": "assets/qr/lorentzkraft.svg"
     },
     {
+      "id": "parallele-leiter",
+      "titel": "Kräfte zwischen parallelen stromdurchflossenen Leitern",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Berechnete Magnetfeldlinien, Anziehung und Abstoßung, Fremdfeld des anderen Leiters und vier Kraftdiagramme.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Magnetfeld",
+      "html_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/03_parallele_leiter/",
+      "webprojekt_url": null,
+      "status": "HTML zur Erprobung",
+      "hinweis": "Browser-Praxistest offen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/03_parallele_leiter/parallele_leiter.py",
+      "qr_url": "assets/qr/parallele-leiter.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
