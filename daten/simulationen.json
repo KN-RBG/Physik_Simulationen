@@ -24,6 +24,26 @@
       "qr_url": "assets/qr/elektrische-feldlinien.svg"
     },
     {
+      "id": "magnetfelder",
+      "titel": "Magnetfelder und Feldlinien",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Stabmagnete, gerade Leiter, Leiterschleifen und Spulen mit berechneten Feldlinien, überlagerten Einzelfeldern und verschiebbarem Kompass.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Magnetfeld",
+      "html_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/01_magnetfelder/",
+      "webprojekt_url": null,
+      "status": "Python freigegeben; HTML zur Erprobung",
+      "hinweis": "Numerische Modelltests der HTML-Version bestanden; visueller Browser-Praxistest offen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/01_magnetfelder/magnetfelder.py",
+      "qr_url": null
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
