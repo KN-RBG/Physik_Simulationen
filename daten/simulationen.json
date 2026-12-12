@@ -164,6 +164,26 @@
       "qr_url": "assets/qr/hysterese.svg"
     },
     {
+      "id": "elektrisches-laengsfeld",
+      "titel": "Geladene Teilchen im elektrischen Längsfeld",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Beschleunigung, Abbremsen und Bewegungsumkehr mit frei wählbarer Startposition und vier Diagrammen.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Magnetfeld",
+      "html_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/08_elektrisches_laengsfeld/",
+      "webprojekt_url": null,
+      "status": "HTML zur Erprobung",
+      "hinweis": "Elf HTML-Modelltests bestanden; Browser-Praxistest offen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/08_elektrisches_laengsfeld/laengsfeld.py",
+      "qr_url": "assets/qr/elektrisches-laengsfeld.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
