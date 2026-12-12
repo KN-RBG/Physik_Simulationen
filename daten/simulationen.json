@@ -184,6 +184,26 @@
       "qr_url": "assets/qr/elektrisches-laengsfeld.svg"
     },
     {
+      "id": "elektrisches-querfeld",
+      "titel": "Geladene Teilchen im elektrischen Querfeld",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Teilchenbahn im Kondensator und feldfreien Raum, frei wählbare Startposition, Eintrittswinkel und fünf Diagramme.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Magnetfeld",
+      "html_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/09_elektrisches_querfeld/",
+      "webprojekt_url": null,
+      "status": "HTML zur Erprobung",
+      "hinweis": "13 HTML-Modelltests bestanden; Browser-Praxistest offen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/09_elektrisches_querfeld/querfeld.py",
+      "qr_url": "assets/qr/elektrisches-querfeld.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
