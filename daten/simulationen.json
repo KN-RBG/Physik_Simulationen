@@ -144,6 +144,26 @@
       "qr_url": "assets/qr/lange-spule.svg"
     },
     {
+      "id": "hysterese",
+      "titel": "Hysterese und Weiß'sche Bezirke",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Magnetische Bezirke, Neukurve, Hysterese, Remanenz, Koerzitivfeldstärke und Entmagnetisierung für magnetisch harte und weiche Materialien.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Magnetfeld",
+      "html_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/07_hysterese/",
+      "webprojekt_url": null,
+      "status": "HTML zur Erprobung",
+      "hinweis": "Zehn HTML-Modelltests bestanden; Browser-Praxistest offen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/07_hysterese/hysterese.py",
+      "qr_url": "assets/qr/hysterese.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
