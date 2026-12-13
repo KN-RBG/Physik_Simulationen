@@ -67,16 +67,16 @@ class MehrfachspaltApp:
             eingabe, 0, "Anzahl der Spalte:", self.anzahl_var, ""
         )
         self.erzeuge_eingabezeile(
-            eingabe, 1, "Spaltbreite b:", self.spaltbreite_var, "mm"
+            eingabe, 1, "Spaltbreite 𝑏:", self.spaltbreite_var, "mm"
         )
         self.erzeuge_eingabezeile(
-            eingabe, 2, "Spaltabstand g:", self.spaltabstand_var, "mm"
+            eingabe, 2, "Spaltabstand 𝑔:", self.spaltabstand_var, "mm"
         )
         self.erzeuge_eingabezeile(
-            eingabe, 3, "Abstand zum Schirm a:", self.schirmabstand_var, "m"
+            eingabe, 3, "Abstand zum Schirm 𝑎:", self.schirmabstand_var, "m"
         )
         self.erzeuge_eingabezeile(
-            eingabe, 4, "Wellenlänge λ:", self.wellenlaenge_var, "nm"
+            eingabe, 4, "Wellenlänge 𝜆:", self.wellenlaenge_var, "nm"
         )
 
         ttk.Separator(eingabe, orient=tk.HORIZONTAL).grid(
@@ -270,13 +270,13 @@ class MehrfachspaltApp:
 
         self.ax.set_title(
             f"Interferenzbild eines {anzahl_spalte}-fach-Spalts\n"
-            f"λ = {formatiere_deutsch(wellenlaenge_nm, 0)} nm, "
-            f"a = {formatiere_deutsch(schirmabstand_m, 2)} m, "
-            f"b = {formatiere_deutsch(spaltbreite_mm, 3)} mm, "
-            f"g = {formatiere_deutsch(spaltabstand_mm, 3)} mm\n"
+            f"$\\lambda$ = {formatiere_deutsch(wellenlaenge_nm, 0)} nm, "
+            f"$a$ = {formatiere_deutsch(schirmabstand_m, 2)} m, "
+            f"$b$ = {formatiere_deutsch(spaltbreite_mm, 3)} mm, "
+            f"$g$ = {formatiere_deutsch(spaltabstand_mm, 3)} mm\n"
             f"{einzelspalt_text}"
         )
-        self.ax.set_xlabel("Ort auf dem Schirm x in mm")
+        self.ax.set_xlabel("Ort auf dem Schirm $x$ in mm")
         self.ax.set_ylabel("relative Intensität")
         self.ax.set_xlim(schirm_von_mm, schirm_bis_mm)
         self.ax.set_ylim(0, 1.05)
