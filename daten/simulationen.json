@@ -264,6 +264,26 @@
       "qr_url": "assets/qr/fadenstrahlrohr.svg"
     },
     {
+      "id": "magnetische-flasche",
+      "titel": "Magnetische Flasche",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Magnetischer Teilcheneinschluss, kritischer Eintrittswinkel, drehbare 3D-Bahn, Feldprofil und Energieanteile im adiabatischen Modell.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Magnetfeld",
+      "html_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/13_magnetische_flasche/",
+      "webprojekt_url": null,
+      "status": "HTML zur Erprobung",
+      "hinweis": "12 HTML-Modelltests bestanden; Browser-Praxistest offen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/13_magnetische_flasche/magnetische_flasche.py",
+      "qr_url": "assets/qr/magnetische-flasche.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
