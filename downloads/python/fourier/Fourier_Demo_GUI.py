@@ -31,7 +31,7 @@ MAX_SICHTBARE_KREISE = 40
 
 
 # Bewusst getrennte Farben:
-# Gesamtkurve oben links = violett, x(t) = blau, y(t) = grün.
+# Gesamtkurve oben links = violett, $x(t)$ = blau, $y(t)$ = grün.
 FARBE_GESAMTKURVE = "tab:purple"
 FARBE_X = "tab:blue"
 FARBE_Y = "tab:green"
@@ -181,7 +181,7 @@ class FourierDemo:
         merksatz = (
             "Fourier-Idee: Eine komplizierte Kurve lässt sich als Überlagerung vieler einfacher "
             "Schwingungen beschreiben. Radius = Amplitude, Drehgeschwindigkeit = Frequenz, "
-            "Startwinkel = Phase. Die Funktionen x(t) und y(t) ergeben zusammen die gezeichnete Bahn."
+            "Startwinkel = Phase. Die Funktionen $x(t)$ und $y(t)$ ergeben zusammen die gezeichnete Bahn."
         )
         ttk.Label(
             self.root,
@@ -273,8 +273,8 @@ class FourierDemo:
         self.ax_kurve.set_aspect("equal", adjustable="box")
         self.ax_kurve.grid(True, alpha=0.25)
         self.ax_kurve.set_title(f'1. Rekonstruktion: "{wort}" mit {k} Fourier-Komponenten')
-        self.ax_kurve.set_xlabel("x")
-        self.ax_kurve.set_ylabel("y")
+        self.ax_kurve.set_xlabel("$x$")
+        self.ax_kurve.set_ylabel("$y$")
 
         rand = 0.8
         self.ax_kurve.set_xlim(np.min(self.z.real) - rand, np.max(self.z.real) + rand)
@@ -299,33 +299,33 @@ class FourierDemo:
         plt.setp(stems_sel, linewidth=1.8, alpha=0.9, color="tab:purple")
         plt.setp(marker_sel, markersize=5, color="tab:purple")
         self.ax_spektrum.set_title(f"2. Frequenzspektrum – {k} verwendete Komponenten")
-        self.ax_spektrum.set_xlabel("Frequenzindex k")
-        self.ax_spektrum.set_ylabel("Amplitude |cₖ|")
+        self.ax_spektrum.set_xlabel("Frequenzindex $k$")
+        self.ax_spektrum.set_ylabel("Amplitude $|c_k|$")
         self.ax_spektrum.grid(True, alpha=0.25)
 
-        # 3. x(t) und y(t)
+        # 3. $x(t)$ und $y(t)$
         self.ax_funktion.plot(
             self.t, self.z_rek.real, linewidth=1.7,
-            color=FARBE_X, label="x(t) – Fourier-Rekonstruktion"
+            color=FARBE_X, label="$x(t)$ – Fourier-Rekonstruktion"
         )
         self.ax_funktion.plot(
             self.t, self.z_rek.imag, linewidth=1.7,
-            color=FARBE_Y, label="y(t) – Fourier-Rekonstruktion"
+            color=FARBE_Y, label="$y(t)$ – Fourier-Rekonstruktion"
         )
 
         if self.ziel_var.get():
             self.ax_funktion.plot(
                 self.t, self.z.real, linewidth=0.8, alpha=0.3,
-                linestyle="--", color="gray", label="x(t) Ziel"
+                linestyle="--", color="gray", label="$x(t)$ Ziel"
             )
             self.ax_funktion.plot(
                 self.t, self.z.imag, linewidth=0.8, alpha=0.3,
-                linestyle=":", color="black", label="y(t) Ziel"
+                linestyle=":", color="black", label="$y(t)$ Ziel"
             )
 
         self.ax_funktion.axvline(
             zeit, linewidth=1.4, linestyle="--", color=FARBE_AKTUELL,
-            label=f"aktueller Zeitpunkt t = {format(zeit, '.3f').replace('.', ',')}"
+            label=f"aktueller Zeitpunkt $t$ = {format(zeit, '.3f').replace('.', ',')}"
         )
         self.ax_funktion.scatter(
             [zeit], [self.z_rek.real[frame]], s=30, color=FARBE_X, zorder=4
@@ -333,8 +333,8 @@ class FourierDemo:
         self.ax_funktion.scatter(
             [zeit], [self.z_rek.imag[frame]], s=30, color=FARBE_Y, zorder=4
         )
-        self.ax_funktion.set_title("3. Vollständige Fourier-Funktion: x(t) und y(t)")
-        self.ax_funktion.set_xlabel("Parameter t")
+        self.ax_funktion.set_title("3. Vollständige Fourier-Funktion: $x(t)$ und $y(t)$")
+        self.ax_funktion.set_xlabel("Parameter $t$")
         self.ax_funktion.set_ylabel("Funktionswert")
         self.ax_funktion.set_xlim(0, 1)
         self.ax_funktion.grid(True, alpha=0.25)
