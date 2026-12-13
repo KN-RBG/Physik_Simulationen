@@ -46,8 +46,8 @@ class Reflexion:
         self.fig.suptitle('Reflexion einer Welle am Ende', fontsize=16)
         self.ax.set_xlim(0, 16)
         self.ax.set_ylim(-2.35, 2.35)
-        self.ax.set_xlabel('Ort x (Ende bei x = 8)')
-        self.ax.set_ylabel('Auslenkung s / A')
+        self.ax.set_xlabel('Ort $x$ (Ende bei $x = 8$)')
+        self.ax.set_ylabel('Auslenkung $s/A$')
         self.ax.axhline(0, color='#333333', lw=1.2)
         self.ax.axvline(WALL, color='#333333', lw=2.0)
         self.ax.grid(alpha=.16)
@@ -66,7 +66,7 @@ class Reflexion:
         self.slider_t = Slider(self.fig.add_axes([.14, .16, .47, .025]),
                                'Zeit t / T', 0, 2, valinit=0, valstep=1/80)
         self.slider_l = Slider(self.fig.add_axes([.14, .105, .47, .025]),
-                               'Wellenlänge λ', 2, 8, valinit=self.wavelength, valstep=.1)
+                               'Wellenlänge $\\lambda$', 2, 8, valinit=self.wavelength, valstep=.1)
         self.slider_v = Slider(self.fig.add_axes([.14, .05, .47, .025]),
                                'Tempo', .1, 3, valinit=1, valstep=.1)
         self.slider_t.on_changed(self.seek)
