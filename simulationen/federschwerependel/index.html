@@ -51,39 +51,39 @@ main{display:block;max-width:1500px}
 <line id="gleichgewicht" x1="327" x2="610" stroke="#276eaf" stroke-width="2" stroke-dasharray="9 6"/>
 <text id="gleichgewicht-label" x="460" fill="#276eaf" font-size="16">Gleichgewichtslage</text>
 <rect id="masse" width="94" height="48" fill="#419c6a" stroke="#182b36" stroke-width="2" rx="3"/>
-<g id="einzelkraefte"><line id="fg" stroke="#c94343" stroke-width="4" marker-end="url(#arrow-red)"/><text id="fgtext" fill="#b53b3b" font-size="19" text-anchor="end">Fᵍ</text><line id="ff" stroke="#2879b9" stroke-width="4" marker-end="url(#arrow-blue)"/><text id="fftext" fill="#236ca5" font-size="19" text-anchor="end">Fᶠ</text></g>
-<g id="resultierende"><line id="fres" stroke="#d3852b" stroke-width="4" marker-end="url(#arrow-orange)"/><text id="frestext" fill="#bb7624" font-size="18" text-anchor="end">Fᵣₑₛ</text></g>
+<g id="einzelkraefte"><line id="fg" stroke="#c94343" stroke-width="4" marker-end="url(#arrow-red)"/><text id="fgtext" fill="#b53b3b" font-size="19" text-anchor="end">𝐹<tspan baseline-shift="sub" font-size="70%">G</tspan></text><line id="ff" stroke="#2879b9" stroke-width="4" marker-end="url(#arrow-blue)"/><text id="fftext" fill="#236ca5" font-size="19" text-anchor="end">𝐹<tspan baseline-shift="sub" font-size="70%">F</tspan></text></g>
+<g id="resultierende"><line id="fres" stroke="#d3852b" stroke-width="4" marker-end="url(#arrow-orange)"/><text id="frestext" fill="#bb7624" font-size="18" text-anchor="end">𝐹<tspan baseline-shift="sub" font-size="70%">res</tspan></text></g>
 <line id="auslenkung" stroke="#8853a9" stroke-width="2.5" marker-start="url(#arrow-purple)" marker-end="url(#arrow-purple)"/>
-<text id="stext" fill="#8853a9" font-size="19">s</text>
+<text id="stext" fill="#8853a9" font-size="19">𝑠</text>
 </svg></div>
 <div class="time-graph">
 <h2>Zeitdiagramm: Auslenkung, Geschwindigkeit und Beschleunigung</h2>
 <svg id="zeitdiagramm" viewBox="0 0 740 290" role="img" aria-label="Zeitdiagramm von Auslenkung in Metern, Geschwindigkeit in Metern pro Sekunde und Beschleunigung in Metern pro Quadratsekunde, über zwei Perioden mit aktuellen Zeitmarkern"></svg>
 <div class="curve-toggles">
-<label class="fpurple"><input id="kurve-s" type="checkbox" checked> s(t) [m]</label>
-<label class="fblue"><input id="kurve-v" type="checkbox" checked> v(t) [m/s]</label>
-<label class="forange"><input id="kurve-a" type="checkbox" checked> a(t) [m/s²]</label>
+<label class="fpurple"><input id="kurve-s" type="checkbox" checked> 𝑠(𝑡) [m]</label>
+<label class="fblue"><input id="kurve-v" type="checkbox" checked> 𝑣(𝑡) [m/s]</label>
+<label class="forange"><input id="kurve-a" type="checkbox" checked> 𝑎(𝑡) [m/s²]</label>
 </div>
 
 <p class="description">Zwei Perioden; jede Kurve besitzt eine eigene, farblich zugeordnete Skala mit realen Messgrößen. Die gestrichelte Linie kennzeichnet den aktuellen Schwingungszeitpunkt.</p>
 </div></section>
 <div>
 <section class="panel"><h2>Steuerung</h2>
-<label class="control" for="phase"><span>Phase φ (Bogenmaß)</span><input type="range" id="phase" min="0" max="12.566370614359172" step="0.017453292519943295" value="0" aria-label="Phase von 0 bis 4 Pi im Bogenmaß"><span class="phase-ticks"><span>0</span><span>π</span><span>2π</span><span>3π</span><span>4π</span></span></label>
-<label class="control" for="amplitude"><span>Amplitude A <output id="amplitude-out">0,080 m</output></span><input type="range" id="amplitude" min="0.01" max="0.15" step="0.005" value="0.08"></label>
-<label class="control" for="federhaerte"><span>Federhärte D <output id="federhaerte-out">12,0 N/m</output></span><input type="range" id="federhaerte" min="8" max="25" step="0.5" value="12"></label>
-<label class="control" for="masse-regler"><span>Masse m <output id="masse-out">0,25 kg</output></span><input type="range" id="masse-regler" min="0.10" max="0.40" step="0.01" value="0.25"></label>
+<label class="control" for="phase"><span>Phase 𝜑 (Bogenmaß)</span><input type="range" id="phase" min="0" max="12.566370614359172" step="0.017453292519943295" value="0" aria-label="Phase von 0 bis 4 Pi im Bogenmaß"><span class="phase-ticks"><span>0</span><span>π</span><span>2π</span><span>3π</span><span>4π</span></span></label>
+<label class="control" for="amplitude"><span>Amplitude 𝐴 <output id="amplitude-out">0,080 m</output></span><input type="range" id="amplitude" min="0.01" max="0.15" step="0.005" value="0.08"></label>
+<label class="control" for="federhaerte"><span>Federhärte 𝐷 <output id="federhaerte-out">12,0 N/m</output></span><input type="range" id="federhaerte" min="8" max="25" step="0.5" value="12"></label>
+<label class="control" for="masse-regler"><span>Masse 𝑚 <output id="masse-out">0,25 kg</output></span><input type="range" id="masse-regler" min="0.10" max="0.40" step="0.01" value="0.25"></label>
 <fieldset><legend>Kraftdarstellung</legend><label><input type="checkbox" id="einzelkraefte-check" checked> Einzelkräfte</label><label><input type="checkbox" id="resultierende-check" checked> Resultierende Kraft</label></fieldset>
 <div class="action"><button id="play" type="button" aria-pressed="true">⏸ Pause</button><span id="laufstatus" aria-live="polite">Simulation läuft</span></div>
 <p class="description">Verschieben des Phasenreglers pausiert die Animation. Mit „Weiter“ wird die Schwingung ab der gewählten Phase fortgesetzt.</p>
 </section>
 <section class="panel"><h2>Aktuelle Werte</h2><dl>
-<dt>Federhärte D</dt><dd id="wert-d">12,0 N/m</dd>
-<dt>Masse m</dt><dd id="wert-m">0,25 kg</dd>
-<dt>Auslenkung s</dt><dd id="wert-s" class="fpurple">+8,0 cm</dd>
-<dt id="titel-fg" class="fred">Gewichtskraft Fᵍ</dt><dd id="wert-fg" class="fred">2,45 N</dd>
-<dt id="titel-ff" class="fblue">Federkraft Fᶠ</dt><dd id="wert-ff" class="fblue">1,49 N</dd>
-<dt id="titel-fres" class="forange">Resultierende Kraft Fᵣₑₛ</dt><dd id="wert-fres" class="forange">+0,96 N</dd>
+<dt>Federhärte 𝐷</dt><dd id="wert-d">12,0 N/m</dd>
+<dt>Masse 𝑚</dt><dd id="wert-m">0,25 kg</dd>
+<dt>Auslenkung 𝑠</dt><dd id="wert-s" class="fpurple">+8,0 cm</dd>
+<dt id="titel-fg" class="fred">Gewichtskraft <i>F</i><sub>G</sub></dt><dd id="wert-fg" class="fred">2,45 N</dd>
+<dt id="titel-ff" class="fblue">Federkraft <i>F</i><sub>F</sub></dt><dd id="wert-ff" class="fblue">1,49 N</dd>
+<dt id="titel-fres" class="forange">Resultierende Kraft <i>F</i><sub>res</sub></dt><dd id="wert-fres" class="forange">+0,96 N</dd>
 </dl></section>
 
 </div></main><footer><a href="../../downloads/python/federschwerependel/federschwerependel_animation.py" download>Python-Version herunterladen</a> · <a href="../../index.html">Alle Simulationen</a></footer>
