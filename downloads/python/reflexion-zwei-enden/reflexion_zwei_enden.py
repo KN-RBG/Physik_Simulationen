@@ -57,7 +57,7 @@ class Simulation:
         self.fig = plt.figure(figsize=(13.5, 8.2))
         self.fig.suptitle("Reflexion an zwei Enden – Eigenschwingungen entdecken", fontsize=15)
         self.ax = self.fig.add_axes([.075, .40, .66, .48])
-        self.ax.set_xlabel("Ort x")
+        self.ax.set_xlabel("Ort $x$")
         self.ax.set_ylabel("Auslenkung (relative Einheiten)")
         self.ax.axhline(0, color=INK, lw=1)
         self.ax.grid(alpha=.14)
@@ -92,7 +92,7 @@ class Simulation:
         self.reset_button.on_clicked(self.reset)
 
         self.lambda_slider = Slider(self.fig.add_axes([.17, .165, .46, .027]),
-                                    "Wellenlänge λ", 1.0, 48, valinit=self.lam,
+                                    "Wellenlänge $\\lambda$", 1.0, 48, valinit=self.lam,
                                     valstep=.01)
         self.length_slider = Slider(self.fig.add_axes([.17, .107, .46, .027]),
                                     "Länge l", 2, 12, valinit=self.L, valstep=.05)
@@ -103,7 +103,7 @@ class Simulation:
                                     "", initial=f"{format(self.lam, '.2f').replace('.', ',')}")
         self.length_input = TextBox(self.fig.add_axes([.685, .100, .065, .039]),
                                     "", initial=f"{format(self.L, '.2f').replace('.', ',')}")
-        self.fig.text(.77, .465, "Direkte Eingabe: Werte für l und λ\nrechts neben dem Regler eingeben\nund mit Enter bestätigen.", fontsize=10, va="top")
+        self.fig.text(.77, .465, "Direkte Eingabe: Werte für $l$ und $\\lambda$\nrechts neben dem Regler eingeben\nund mit Enter bestätigen.", fontsize=10, va="top")
         self.lambda_input.on_submit(self.enter_lambda)
         self.length_input.on_submit(self.enter_length)
         self.lambda_slider.on_changed(self.change_lambda)
@@ -210,7 +210,7 @@ class Simulation:
             else:
                 line.set_visible(False)
 
-        self.status.set_text(f"l = {format(L, '.2f').replace('.', ',')} m     λ = {format(self.lam, '.2f').replace('.', ',')} m     "
+        self.status.set_text(f"$l$ = {format(L, '.2f').replace('.', ',')} m     $\\lambda$ = {format(self.lam, '.2f').replace('.', ',')} m     "
                              f"f = {format(C/self.lam, '.4f').replace('.', ',')} Hz     (c = {format(C, '.1f').replace('.', ',')} m/s)")
         self.fig.canvas.draw_idle()
 
