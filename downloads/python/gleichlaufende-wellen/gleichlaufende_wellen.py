@@ -101,7 +101,7 @@ def make_slider(x0, y, label, minimum, maximum, initial, step):
 fig.text(0.08, 0.31, "Positionen", weight="bold")
 listener = make_slider(0.08, 0.25, r"$x_H/\lambda_0$", 0, X_MAX, INITIAL_LISTENER_X, 0.05)
 distance = make_slider(0.08, 0.19, r"$\delta/\lambda_0$", 0, 3, 0.25, 0.01)
-fig.text(0.08, 0.15, "Gangunterschied", fontsize=9)
+fig.text(0.08, 0.15, "Gangunterschied $\\delta$", fontsize=9)
 fig.text(0.40, 0.31, "Amplituden und Frequenzen", weight="bold")
 amp1 = make_slider(0.40, 0.25, r"$A_1$", 0, 2, 1, 0.05)
 amp2 = make_slider(0.40, 0.19, r"$A_2$", 0, 2, 1, 0.05)
