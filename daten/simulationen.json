@@ -204,6 +204,26 @@
       "qr_url": "assets/qr/elektrisches-querfeld.svg"
     },
     {
+      "id": "braunsche-roehre",
+      "titel": "Braun’sche Röhre",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Elektronenbeschleunigung, unabhängige horizontale und vertikale Ablenkspannung, 3D-Ansicht und Lissajous-Figuren.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Magnetfeld",
+      "html_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/10_braunsche_roehre/",
+      "webprojekt_url": null,
+      "status": "HTML zur Erprobung",
+      "hinweis": "13 HTML-Modelltests bestanden; Browser-Praxistest offen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/10_braunsche_roehre/braunsche_roehre.py",
+      "qr_url": "assets/qr/braunsche-roehre.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
