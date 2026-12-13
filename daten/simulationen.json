@@ -224,6 +224,26 @@
       "qr_url": "assets/qr/braunsche-roehre.svg"
     },
     {
+      "id": "kreis-schraubenbahnen",
+      "titel": "Kreis- und Schraubenbahnen",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Geladene Teilchen im homogenen Magnetfeld: drehbare 3D-Bahn, Projektionen, Eintrittswinkel mit Schnellwahl, Bahnradius, Umlaufdauer und Ganghöhe.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Magnetfeld",
+      "html_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/11_kreis_schraubenbahnen/",
+      "webprojekt_url": null,
+      "status": "HTML zur Erprobung",
+      "hinweis": "14 HTML-Modelltests bestanden; Browser-Praxistest offen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/11_kreis_schraubenbahnen/kreis_schraubenbahnen.py",
+      "qr_url": "assets/qr/kreis-schraubenbahnen.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
