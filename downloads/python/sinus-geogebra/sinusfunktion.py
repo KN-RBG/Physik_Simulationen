@@ -39,8 +39,8 @@ fig.canvas.manager.set_window_title("Sinus- und Cosinusfunktionen")
 fig.subplots_adjust(left=0.075, right=0.77, top=0.88, bottom=0.39)
 
 ax.set_title("Sinus- und Cosinusfunktionen interaktiv", fontsize=15)
-ax.set_xlabel("x")
-ax.set_ylabel("f(x)")
+ax.set_xlabel("$x$")
+ax.set_ylabel("$f(x)$")
 ax.set_xlim(-2 * np.pi, 2 * np.pi)
 ax.set_ylim(-4, 4)
 ax.set_xticks(np.pi * np.arange(-2, 2.01, 0.5))
@@ -87,10 +87,10 @@ for y, explanation in explanations:
 
 # Ranges and steps match the original GeoGebra program.
 slider_specs = [
-    ("a", "Amplitude a", -3.0, 3.0, 1.0, 0.1, 0.270),
-    ("b", "Faktor b", 0.1, 4.0, 1.0, 0.1, 0.207),
-    ("c", "Verschiebung c", -6.3, 6.3, 0.0, 0.1, 0.144),
-    ("d", "Verschiebung d", -3.0, 3.0, 0.0, 0.1, 0.081),
+    ("a", "Amplitude $a$", -3.0, 3.0, 1.0, 0.1, 0.270),
+    ("b", "Faktor $b$", 0.1, 4.0, 1.0, 0.1, 0.207),
+    ("c", "Verschiebung $c$", -6.3, 6.3, 0.0, 0.1, 0.144),
+    ("d", "Verschiebung $d$", -3.0, 3.0, 0.0, 0.1, 0.081),
 ]
 sliders = {}
 for key, label, minimum, maximum, initial, step, y in slider_specs:
