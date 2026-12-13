@@ -1,5 +1,5 @@
 "use strict";
-// Parity with Python: v=0.60 λ₀/s, 0<=x<=10 λ₀, f=0.2..1.5 Hz.
+// Parity with Python: v=0.60 𝜆₀/s, 0<=x<=10 𝜆₀, f=0.2..1.5 Hz.
 // For both the image and the optional audible proxy, sources move to the right.
 const SPEED=0.60,XMAX=10,YMAX=4.2,CARRIER=400,GAIN=.12;
 const $=id=>document.getElementById(id);
@@ -51,7 +51,7 @@ function draw(){
     ctx.fillStyle="#455f75";ctx.textAlign="right";ctx.fillText(String(y),L-11,Y(y));ctx.textAlign="center";
   }
   ctx.strokeStyle="#9bafbd";ctx.lineWidth=1;ctx.strokeRect(L,T,width,height);
-  ctx.fillStyle="#253d53";ctx.font="17px system-ui,sans-serif";ctx.fillText("Ort x / λ₀",(L+R)/2,H-23);
+  ctx.fillStyle="#253d53";ctx.font="17px system-ui,sans-serif";ctx.fillText("Ort 𝑥 / 𝜆₀",(L+R)/2,H-23);
   ctx.save();ctx.translate(23,(T+B)/2);ctx.rotate(-Math.PI/2);ctx.fillText("Auslenkung (relative Einheiten)",0,0);ctx.restore();
   const curves=[{id:"show1",color:"#1976d2",source:1},{id:"show2",color:"#e59b20",source:2},{id:"showSum",color:"#208c54",source:3}];
   for(const c of curves){
@@ -78,7 +78,7 @@ function draw(){
   ctx.fillStyle="#7a3eb1";ctx.beginPath();ctx.moveTo(X(p.xh),Y(hearY)-9);ctx.lineTo(X(p.xh)+9,Y(hearY));ctx.lineTo(X(p.xh),Y(hearY)+9);ctx.lineTo(X(p.xh)-9,Y(hearY));ctx.closePath();ctx.fill();
   drawPhasors(p);
   const l1=SPEED/p.f1,l2=SPEED/p.f2,df=Math.abs(p.f1-p.f2);
-  $("info").textContent="λ₁ = "+fmt(l1)+" λ₀     λ₂ = "+fmt(l2)+" λ₀     v = "+fmt(SPEED)+" λ₀/s     "+(df<1e-9?"gleiche Frequenz":"fSchwebung = "+fmt(df)+" Hz");
+  $("info").textContent="𝜆₁ = "+fmt(l1)+" 𝜆₀     𝜆₂ = "+fmt(l2)+" 𝜆₀     𝑣 = "+fmt(SPEED)+" 𝜆₀/s     "+(df<1e-9?"gleiche Frequenz":"𝑓Schwebung = "+fmt(df)+" Hz");
 }
 function outputs(){
   for(const id of ["listener","distance","amp1","amp2","freq1","freq2","volume"])$(id+"-out").textContent=fmt(N(id));
