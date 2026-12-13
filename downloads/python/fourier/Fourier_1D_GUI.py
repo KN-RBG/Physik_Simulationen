@@ -257,8 +257,8 @@ class Fourier1DDemo:
             )
 
         self.ax_signal.set_title(f"1. {art}: Original und Fourier-Näherung")
-        self.ax_signal.set_xlabel("x")
-        self.ax_signal.set_ylabel("y")
+        self.ax_signal.set_xlabel("$x$")
+        self.ax_signal.set_ylabel("$y$")
         self.ax_signal.set_xlim(0, 2 * np.pi)
         self.ax_signal.set_xticks(
             [0, np.pi / 2, np.pi, 3 * np.pi / 2, 2 * np.pi],
@@ -312,7 +312,7 @@ class Fourier1DDemo:
                 )
                 self.ax_komponenten.plot(
                     self.x, beitrag, linewidth=1.0, alpha=0.8,
-                    label=f"Komponente {i}: f={int(f)}"
+                    label=f"Komponente {i}: $f$={int(f)}"
                 )
 
         if self.summe_var.get():
@@ -322,7 +322,7 @@ class Fourier1DDemo:
             )
 
         self.ax_komponenten.set_title("3. Einzelne Fourier-Komponenten und ihre Summe")
-        self.ax_komponenten.set_xlabel("x")
+        self.ax_komponenten.set_xlabel("$x$")
         self.ax_komponenten.set_ylabel("Beitrag")
         self.ax_komponenten.set_xlim(0, 2 * np.pi)
         self.ax_komponenten.set_xticks(
