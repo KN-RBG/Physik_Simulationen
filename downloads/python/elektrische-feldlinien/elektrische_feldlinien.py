@@ -674,7 +674,7 @@ class FieldLineApp:
     def charge_label(q):
         sign = "+" if q > 0 else "−"
         mag = abs(q)
-        return f"{sign}Q" if mag == 1 else f"{sign}{mag:g}Q"
+        return f"{sign}𝑄" if mag == 1 else f"{sign}{mag:g}𝑄"
 
     def draw_charge(self, charge, selected=False):
         face = "#d62728" if charge["q"] > 0 else "#1f77b4"
