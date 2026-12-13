@@ -138,8 +138,8 @@ function draw(){
   line(margins.left,margins.top,margins.left,margins.top+ph,palette.axis,1.2);
   line(Xpx(L),margins.top,Xpx(L),margins.top+ph,palette.axis,1.2);
   ctx.fillStyle="#263a4f";ctx.textBaseline="alphabetic";ctx.textAlign="center";
-  ctx.fillText("Ort x in m",margins.left+pw/2,h-8);
-  ctx.save();ctx.translate(18,margins.top+ph/2);ctx.rotate(-Math.PI/2);ctx.fillText("Auslenkung y in m",0,0);ctx.restore();
+  ctx.fillText("Ort 𝑥 in m",margins.left+pw/2,h-8);
+  ctx.save();ctx.translate(18,margins.top+ph/2);ctx.rotate(-Math.PI/2);ctx.fillText("Auslenkung 𝑦 in m",0,0);ctx.restore();
   ctx.save();ctx.beginPath();ctx.rect(margins.left,margins.top,pw,ph);ctx.clip();
   // Linien mit NaN-Lücken entsprechen aktiven Bereichen der Python-Plots.
   for(let j=0;j<2;j++){
@@ -158,8 +158,8 @@ function draw(){
     return a.active&&b.active?a.y+b.y:null;
   });
   ctx.restore();
-  $("plot-title").textContent="Ausbreitung und Überlagerung – t = "+fmt(t)+" s";
-  $("zeit-label").textContent="t = "+fmt(t)+" s   |   "+Math.round(progress)+" %";
+  $("plot-title").textContent="Ausbreitung und Überlagerung – 𝑡 = "+fmt(t)+" s";
+  $("zeit-label").textContent="𝑡 = "+fmt(t)+" s   |   "+Math.round(progress)+" %";
   const legend=$("legende");legend.replaceChildren();
   for(const [index,col] of [[0,palette.one],[1,palette.two],[2,palette.sum]]){
     if(index<2&&!$("zeige"+(index+1)).checked||index===2&&!$("summe").checked)continue;
