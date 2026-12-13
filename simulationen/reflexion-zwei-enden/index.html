@@ -8,14 +8,14 @@
 <p class="status" id="status"></p>
 <p class="hint">Hinweis: Grünes Wellenbild und Amplitude 3: Eigenschwingung erreicht.</p>
 <div class="actions"><button id="play">Pause</button><button id="reset">Neu starten</button></div>
-<div class="setting"><label for="lambda">Wellenlänge λ</label><input id="lambda" type="range" min="1" max="48" step=".01" value="16"><input id="lambdaNumber" type="text" inputmode="decimal" min="1" max="48" step="any" value="16" aria-label="Wellenlänge direkt eingeben"></div>
-<div class="setting"><label for="length">Länge l</label><input id="length" type="range" min="2" max="12" step=".05" value="8"><input id="lengthNumber" type="text" inputmode="decimal" min="2" max="12" step="any" value="8" aria-label="Länge direkt eingeben"></div>
+<div class="setting"><label for="lambda">Wellenlänge 𝜆</label><input id="lambda" type="range" min="1" max="48" step=".01" value="16"><input id="lambdaNumber" type="text" inputmode="decimal" min="1" max="48" step="any" value="16" aria-label="Wellenlänge direkt eingeben"></div>
+<div class="setting"><label for="length">Länge 𝑙</label><input id="length" type="range" min="2" max="12" step=".05" value="8"><input id="lengthNumber" type="text" inputmode="decimal" min="2" max="12" step="any" value="8" aria-label="Länge direkt eingeben"></div>
 <div class="setting"><label for="speed">Tempo</label><input id="speed" type="range" min=".25" max="12" step=".25" value="3"><output class="value" id="speedValue">3,00</output></div>
-<p class="help">Direkte Eingabe: Länge l und Wellenlänge λ können rechts neben den Schiebereglern eingegeben und mit Enter bestätigt werden.</p>
+<p class="help">Direkte Eingabe: Länge 𝑙 und Wellenlänge 𝜆 können rechts neben den Schiebereglern eingegeben und mit Enter bestätigt werden.</p>
 </section><aside class="panel">
 <fieldset><legend>Randbedingungen</legend><label><input type="radio" name="case" value="ff" checked> fest–fest</label><label><input type="radio" name="case" value="ll"> lose–lose</label><label><input type="radio" name="case" value="fl"> fest–lose</label></fieldset>
 <fieldset><legend>Beobachtung</legend><label><input id="trails" type="checkbox" checked> Nachleuchten</label></fieldset>
-<p class="legend">Blau: übrige Wellenbilder<br>Grün: Eigenschwingung<br>Blass: frühere Wellenbilder</p><p class="help">Bei einer Parameteränderung wird der eingeschwungene Zustand direkt angezeigt. Versuche, die Eigenschwingungen durch Variation von l und λ zu entdecken.</p>
+<p class="legend">Blau: übrige Wellenbilder<br>Grün: Eigenschwingung<br>Blass: frühere Wellenbilder</p><p class="help">Bei einer Parameteränderung wird der eingeschwungene Zustand direkt angezeigt. Versuche, die Eigenschwingungen durch Variation von 𝑙 und 𝜆 zu entdecken.</p>
 </aside></div></main>
 <script>
 "use strict";
@@ -51,7 +51,7 @@ function recompute(){
  for(let i=0;i<sampleCount;i++){let re=0,im=0;for(const m of modes){const phi=kind==="ll"?Math.cos(m.k*L*x[i]):Math.sin(m.k*L*x[i]);re+=m.re*phi;im+=m.im*phi}profileR[i]=re*scale;profileI[i]=im*scale}
  // The Python version starts after the transient has decayed.
  t=7/gamma;trail=[];lastTrail=-1e30;
- $("status").textContent="l = "+L.toFixed(2).replace(".",",")+" m     λ = "+lambda.toFixed(2).replace(".",",")+" m     f = "+(C/lambda).toFixed(4).replace(".",",")+" Hz     (c = 1,0 m/s)";
+ $("status").textContent="𝑙 = "+L.toFixed(2).replace(".",",")+" m     𝜆 = "+lambda.toFixed(2).replace(".",",")+" m     𝑓 = "+(C/lambda).toFixed(4).replace(".",",")+" Hz     (𝑐 = 1,0 m/s)";
  draw();
 }
 function displacement(){const a=Math.cos(omega*t),b=Math.sin(omega*t);const y=new Float64Array(sampleCount);for(let i=0;i<sampleCount;i++)y[i]=profileR[i]*a-profileI[i]*b;return y}
@@ -63,7 +63,7 @@ function draw(){
  for(let j=-4;j<=4;j++){ctx.beginPath();ctx.moveTo(pad.left,py(j));ctx.lineTo(W-pad.right,py(j));ctx.stroke()}
  ctx.strokeStyle="#27394b";ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(pad.left,py(0));ctx.lineTo(W-pad.right,py(0));ctx.stroke();
  ctx.fillStyle="#27394b";ctx.font="18px system-ui";ctx.textAlign="center";
- ctx.fillText("Ort x",pad.left+w/2,H-12);
+ ctx.fillText("Ort 𝑥",pad.left+w/2,H-12);
  ctx.save();ctx.translate(20,pad.top+h/2);ctx.rotate(-Math.PI/2);ctx.fillText("Auslenkung (relative Einheiten)",0,0);ctx.restore();
  ctx.font="15px system-ui";ctx.textAlign="right";
  for(let j=-4;j<=4;j+=2)ctx.fillText(String(j),pad.left-12,py(j)+5);
