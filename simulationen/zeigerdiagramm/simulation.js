@@ -45,7 +45,7 @@ const omegaRadius=1.14;
 const omega=[];
 for(let i=0;i<=24;i++){const angle=(72+(145-72)*i/24)*Math.PI/180;omega.push((i?"L":"M")+" "+CX(omegaRadius*Math.cos(angle)).toFixed(2)+" "+CY(omegaRadius*Math.sin(angle)).toFixed(2))}
 path(omega.join(" "),{stroke:"#1c2732","stroke-width":1.8,"marker-end":"url(#arrow-black)"});
-text(CX(-.51),CY(1.2),"ω",{"text-anchor":"middle","font-size":20});
+text(CX(-.51),CY(1.2),"ω",{"font-style":"italic","text-anchor":"middle","font-size":20});
 // Rechtes Diagramm, Winkelachse 0..720°, Auslenkung -1,35..1,35
 text((C.left+C.right)/2,23,"Entstehung der Sinuskurve",{"font-weight":650,"text-anchor":"middle"});
 for(let y=-1.25;y<=1.25+1e-9;y+=.25){
@@ -113,7 +113,7 @@ function redraw(){
   angleText.setAttribute("y",C.cy-35*Math.sin(mid));
   slider.value=String(deg);
   output.textContent=deg+"°";
-  display.textContent="α = "+deg+"°   |   α = "+fmt(deg/360)+" · 2π";
+  display.textContent="𝛼 = "+deg+"°   |   𝛼 = "+fmt(deg/360)+" · 2π";
 }
 function stop(){running=false;lastFrame=null;accum=0;if(frame)cancelAnimationFrame(frame);frame=0;play.textContent="▶ Start";play.setAttribute("aria-pressed","false")}
 function tick(timestamp){
