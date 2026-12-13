@@ -38,8 +38,8 @@ function draw(){
   }
   ctx.strokeStyle="#bdcdd9";ctx.lineWidth=1;ctx.strokeRect(left,top,right-left,bottom-top);
   ctx.font="17px system-ui,sans-serif";ctx.fillStyle="#284358";ctx.textAlign="center";
-  ctx.fillText("x",W/2,H-15);
-  ctx.save();ctx.translate(17,(top+bottom)/2);ctx.rotate(-Math.PI/2);ctx.fillText("f(x)",0,0);ctx.restore();
+  ctx.fillText("𝑥",W/2,H-15);
+  ctx.save();ctx.translate(17,(top+bottom)/2);ctx.rotate(-Math.PI/2);ctx.fillText("𝑓(𝑥)",0,0);ctx.restore();
   const curves=[
     {visible:$("showSin").checked,color:"#235ab4",calc:x=>a*Math.sin(b*(x-c))+d},
     {visible:$("showCos").checked,color:"#c26c20",calc:x=>a*Math.cos(b*(x-c))+d}
