@@ -74,7 +74,7 @@ function plot(p,data){
     ctx.fillStyle="#445c6d";ctx.textAlign="center";ctx.fillText(deutsch(val,1),xx,B+23);
   }
   ctx.strokeStyle="#8595a4";ctx.strokeRect(L,T,w,h);
-  ctx.fillStyle="#223d51";ctx.textAlign="center";ctx.fillText("Ort auf dem Schirm x in mm",(L+R)/2,651);
+  ctx.fillStyle="#223d51";ctx.textAlign="center";ctx.fillText("Ort auf dem Schirm 𝑥 in mm",(L+R)/2,651);
   ctx.save();ctx.translate(30,(T+B)/2);ctx.rotate(-Math.PI/2);ctx.fillText("relative Intensität",0,0);ctx.restore();
   function drawCurve(values,color,width){
     ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();
@@ -96,7 +96,7 @@ function update(){
     current={p,calculated};
     plot(p,calculated);
     $("chart-title").textContent="Interferenzbild eines "+p.n+"-fach-Spalts";
-    $("chart-subtitle").textContent="λ = "+deutsch(p.lambda,0)+" nm, a = "+deutsch(p.a,2)+" m, b = "+deutsch(p.b,3)+" mm, g = "+deutsch(p.g,3)+" mm";
+    $("chart-subtitle").textContent="𝜆 = "+deutsch(p.lambda,0)+" nm, 𝑎 = "+deutsch(p.a,2)+" m, 𝑏 = "+deutsch(p.b,3)+" mm, 𝑔 = "+deutsch(p.g,3)+" mm";
     $("chart-mode").textContent=$("singleSlit").checked?"mit Einzelspalt-Beugung":"ohne Einzelspalt-Beugung";
     $("envelope-legend").hidden=!$("envelope").checked;
     $("error").textContent="";
