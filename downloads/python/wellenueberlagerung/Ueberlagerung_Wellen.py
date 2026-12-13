@@ -120,16 +120,16 @@ class WellenApp:
 
         ttk.Label(
             allgemein,
-            text="Der Abstand legt den dargestellten\nOrtsbereich von x = 0 bis x = L fest.",
+            text="Der Abstand legt den dargestellten\nOrtsbereich von 𝑥 = 0 bis 𝑥 = 𝐿 fest.",
         ).pack(anchor="w", pady=(6, 0))
 
         # Welle 1
         frame1 = ttk.LabelFrame(controls, text="Welle 1", padding=10)
         frame1.pack(fill=tk.X, pady=5)
 
-        self.eingabefeld(frame1, "Amplitude A₁", self.A1, "m")
-        self.eingabefeld(frame1, "Wellenlänge λ₁", self.lambda1, "m")
-        self.eingabefeld(frame1, "Frequenz f₁", self.f1, "Hz")
+        self.eingabefeld(frame1, "Amplitude 𝐴₁", self.A1, "m")
+        self.eingabefeld(frame1, "Wellenlänge 𝜆₁", self.lambda1, "m")
+        self.eingabefeld(frame1, "Frequenz 𝑓₁", self.f1, "Hz")
 
         ttk.Label(frame1, text="Ausbreitung:").pack(anchor="w", pady=(8, 2))
         ttk.Radiobutton(
@@ -174,9 +174,9 @@ class WellenApp:
         frame2 = ttk.LabelFrame(controls, text="Welle 2", padding=10)
         frame2.pack(fill=tk.X, pady=5)
 
-        self.eingabefeld(frame2, "Amplitude A₂", self.A2, "m")
-        self.eingabefeld(frame2, "Wellenlänge λ₂", self.lambda2, "m")
-        self.eingabefeld(frame2, "Frequenz f₂", self.f2, "Hz")
+        self.eingabefeld(frame2, "Amplitude 𝐴₂", self.A2, "m")
+        self.eingabefeld(frame2, "Wellenlänge 𝜆₂", self.lambda2, "m")
+        self.eingabefeld(frame2, "Frequenz 𝑓₂", self.f2, "Hz")
 
         ttk.Label(frame2, text="Ausbreitung:").pack(anchor="w", pady=(8, 2))
         ttk.Radiobutton(
@@ -477,8 +477,8 @@ class WellenApp:
                     linewidth=2,
                     label=(
                         "Welle 1   "
-                        f"f={self.de_zahl(f1)} Hz, "
-                        f"v={self.de_zahl(v1)} m/s"
+                        f"$f$={self.de_zahl(f1)} Hz, "
+                        f"$v$={self.de_zahl(v1)} m/s"
                     ),
                 )
 
@@ -489,8 +489,8 @@ class WellenApp:
                     linewidth=2,
                     label=(
                         "Welle 2   "
-                        f"f={self.de_zahl(f2)} Hz, "
-                        f"v={self.de_zahl(v2)} m/s"
+                        f"$f$={self.de_zahl(f2)} Hz, "
+                        f"$v$={self.de_zahl(v2)} m/s"
                     ),
                 )
 
@@ -535,8 +535,8 @@ class WellenApp:
             self.ax.xaxis.set_major_formatter(formatter)
             self.ax.yaxis.set_major_formatter(formatter)
 
-            self.ax.set_xlabel("Ort x in m")
-            self.ax.set_ylabel("Auslenkung y in m")
+            self.ax.set_xlabel("Ort $x$ in m")
+            self.ax.set_ylabel("Auslenkung $y$ in m")
             self.ax.set_title(
                 "Ausbreitung und Überlagerung – "
                 f"t = {self.de_zahl(self.t)} s"
