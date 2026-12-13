@@ -92,7 +92,7 @@ function drawSignal(){
   const g=canvasSpace("signal-plot"),{ctx}=g;let bound=1.25;
   for(let n=0;n<N;n++)bound=Math.max(bound,Math.abs(signal[n]),Math.abs(reconstruction[n]));
   bound=Math.max(1.25,Math.ceil(bound*2)/2);
-  g.axes=grid(g,2*PI,-bound,bound,"x","y");
+  g.axes=grid(g,2*PI,-bound,bound,"𝑥","𝑦");
   if(get("original").checked)strokeArray(g,signal,colors.signal,1.5,true);
   if(get("sum").checked)strokeArray(g,reconstruction,colors.sum,2.4);
   if(get("signal").value==="Rechteck"&&num("components")>=5){
@@ -135,7 +135,7 @@ function drawParts(){
   const g=canvasSpace("parts-plot");let bound=1.25;
   for(let n=0;n<N;n++)bound=Math.max(bound,Math.abs(reconstruction[n]));
   bound=Math.max(1.25,Math.ceil(bound*2)/2);
-  g.axes=grid(g,2*PI,-bound,bound,"x","Beitrag");
+  g.axes=grid(g,2*PI,-bound,bound,"𝑥","Beitrag");
   if(get("individual").checked){
     const palette=["#208eab","#cb6d2a","#3f9782","#b262a3","#687fc4","#b48e3c","#6ca66b","#9d7373"];
     selected.slice(0,12).forEach((k,i)=>{
