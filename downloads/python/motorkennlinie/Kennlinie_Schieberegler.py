@@ -103,23 +103,23 @@ fig, ax_n = plt.subplots(figsize=(12, 7))
 fig.subplots_adjust(left=0.52, bottom=0.33)
 
 ax_n.set_title("Motorkennlinie – Schieberegler (alle y-Achsen links)")
-ax_n.set_xlabel("Drehmoment M [Nm]")
-ax_n.set_ylabel("Drehzahl n [1/s]")
+ax_n.set_xlabel("Drehmoment $M$ [N·m]")
+ax_n.set_ylabel("Drehzahl $n$ [1/s]")
 ax_n.grid(True)
 
-ln_n, = ax_n.plot(M, n, lw=2, color="tab:blue", label="Drehzahl n [1/s]")
+ln_n, = ax_n.plot(M, n, lw=2, color="tab:blue", label="Drehzahl $n$ [1/s]")
 
 ax_I = left_axis(ax_n, -0.18)
-ax_I.set_ylabel("Strom I [A]")
-ln_I, = ax_I.plot(M, I, lw=2, color="tab:green", label="Strom I [A]")
+ax_I.set_ylabel("Strom $I$ [A]")
+ln_I, = ax_I.plot(M, I, lw=2, color="tab:green", label="Strom $I$ [A]")
 
 ax_P = left_axis(ax_n, -0.36)
-ax_P.set_ylabel("mechanische Leistung P [W]")
-ln_P, = ax_P.plot(M, P_mech, lw=2, color="tab:red", label="P_mech [W]")
+ax_P.set_ylabel("mechanische Leistung $P$ [W]")
+ln_P, = ax_P.plot(M, P_mech, lw=2, color="tab:red", label="$P_{\\mathrm{mech}}$ [W]")
 
 ax_eta = left_axis(ax_n, -0.54)
-ax_eta.set_ylabel("Wirkungsgrad η [-]")
-ln_eta, = ax_eta.plot(M, eta, lw=2, color="tab:purple", label="η")
+ax_eta.set_ylabel("Wirkungsgrad $\\eta$ [-]")
+ln_eta, = ax_eta.plot(M, eta, lw=2, color="tab:purple", label="$\\eta$")
 
 # Komma auf Achsen
 ax_n.xaxis.set_major_formatter(comma_formatter(2))   # Drehmoment
@@ -154,11 +154,11 @@ ax_I0   = plt.axes([0.15, 0.15, 0.70, 0.03], facecolor=axcolor)
 ax_Imax = plt.axes([0.15, 0.11, 0.70, 0.03], facecolor=axcolor)
 ax_U    = plt.axes([0.15, 0.07, 0.70, 0.03], facecolor=axcolor)
 
-s_Mmax = Slider(ax_Mmax, "M_max [Nm]", 0.05, 1.0,   valinit=M_max0)
-s_n0   = Slider(ax_n0,   "n0 [1/s]",   1.0, 300.0,  valinit=n00)
-s_I0   = Slider(ax_I0,   "I0 [A]",     0.0, 5.0,   valinit=I_00)
-s_Imax = Slider(ax_Imax, "I_max [A]",  0.1, 5.0,  valinit=I_max0)
-s_U    = Slider(ax_U,    "U [V]",      1.0, 12.0,   valinit=U0)
+s_Mmax = Slider(ax_Mmax, "$M_{\\mathrm{max}}$ [N·m]", 0.05, 1.0,   valinit=M_max0)
+s_n0   = Slider(ax_n0,   "$n_0$ [1/s]",   1.0, 300.0,  valinit=n00)
+s_I0   = Slider(ax_I0,   "$I_0$ [A]",     0.0, 5.0,   valinit=I_00)
+s_Imax = Slider(ax_Imax, "$I_{\\mathrm{max}}$ [A]",  0.1, 5.0,  valinit=I_max0)
+s_U    = Slider(ax_U,    "$U$ [V]",      1.0, 12.0,   valinit=U0)
 
 
 # ===============================
