@@ -364,6 +364,26 @@
       "qr_url": "assets/qr/experimentierbaukasten.svg"
     },
     {
+      "id": "feldueberlagerung",
+      "titel": "Überlagerung magnetischer Felder",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Frei kombinierbare Leiter, Stabmagnete und homogene Magnetfelder. Analytische Einzelfeldlinien, Vektoraddition an der Messsonde, Neutralpunkte und Übungsmodus.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Magnetfeld",
+      "html_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/18_feldueberlagerung/",
+      "webprojekt_url": null,
+      "status": "HTML zur Erprobung",
+      "hinweis": "18 HTML-Modelltests bestanden; Browser-Praxistest offen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/18_feldueberlagerung/feldueberlagerung.py",
+      "qr_url": "assets/qr/feldueberlagerung.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
