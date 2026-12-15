@@ -324,6 +324,26 @@
       "qr_url": "assets/qr/massenspektrometer.svg"
     },
     {
+      "id": "zyklotron",
+      "titel": "Zyklotron",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Teilchenbeschleunigung und Resonanz, dynamischer Bahnzoom, Energie-, Geschwindigkeits- und Radiusdiagramme, idealisierte tangentiale Auskopplung.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Magnetfeld",
+      "html_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/16_zyklotron/",
+      "webprojekt_url": null,
+      "status": "HTML zur Erprobung",
+      "hinweis": "18 HTML-Modelltests bestanden; Browser-Praxistest offen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/16_zyklotron/zyklotron.py",
+      "qr_url": "assets/qr/zyklotron.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
