@@ -304,6 +304,26 @@
       "qr_url": "assets/qr/wien-filter.svg"
     },
     {
+      "id": "massenspektrometer",
+      "titel": "Massenspektrometer",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Geschwindigkeitsselektion, Isotopentrennung, Filter-Detailansicht, dynamisches Detektorspektrum und Massenbestimmung mit CSV-Messwertaufnahme.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Magnetfeld",
+      "html_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/15_massenspektrometer/",
+      "webprojekt_url": null,
+      "status": "HTML zur Erprobung",
+      "hinweis": "20 HTML-Modelltests bestanden; Browser-Praxistest offen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/15_massenspektrometer/massenspektrometer.py",
+      "qr_url": "assets/qr/massenspektrometer.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
