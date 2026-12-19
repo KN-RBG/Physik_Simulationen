@@ -44,6 +44,26 @@
       "qr_url": "assets/qr/elektrische-feldlinien.svg?v=20261219"
     },
     {
+      "id": "leiter-influenz",
+      "titel": "Leiter, Influenz und elektrische Abschirmung",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Faradayscher Käfig, leerer oder geladener Hohlraum, geerdeter und isolierter Leiter, Oberflächenladungsdichte, verschiebbare Feldsonde und Vergleich mit einem ohmschen Leiter.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/03_leiter_influenz_abschirmung/",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Analytisches 2D-Zylindermodell, Feldvektoren, Äquipotenziallinien, synchronisierte Zahlenfelder; Modell- und Eingabetests bestanden.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/03_leiter_influenz_abschirmung/leiter_influenz.py",
+      "qr_url": "assets/qr/leiter-influenz.svg"
+    },
+    {
       "id": "magnetfelder",
       "titel": "Magnetfelder und Feldlinien",
       "thema": "Elektrische und magnetische Felder",
