@@ -84,6 +84,26 @@
       "qr_url": "assets/qr/feldstaerke-kraftmessung.svg"
     },
     {
+      "id": "spannung-ueberfuehrungsarbeit",
+      "titel": "Elektrische Spannung und Überführungsarbeit",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Überführungsarbeit und Feldarbeit auf drei vorgegebenen und einem frei definierbaren Weg mit Wegpunkten; angeschlossener und isolierter Plattenkondensator mit Spannungs-, Feldstärke- und Ladungsdiagrammen.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/05_spannung_ueberfuehrungsarbeit/",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Wegpunkte setzen, verschieben und entfernen; synchronisierte Zahlenfelder; je 15 Tests und 100 numerische Python/HTML-Vergleichsfälle.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/05_spannung_ueberfuehrungsarbeit/spannung_ueberfuehrungsarbeit.py",
+      "qr_url": "assets/qr/spannung-ueberfuehrungsarbeit.svg"
+    },
+    {
       "id": "magnetfelder",
       "titel": "Magnetfelder und Feldlinien",
       "thema": "Elektrische und magnetische Felder",
