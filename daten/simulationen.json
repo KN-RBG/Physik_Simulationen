@@ -144,6 +144,26 @@
       "qr_url": "assets/qr/potenziale-schaltungen.svg"
     },
     {
+      "id": "flaechenladungsdichte",
+      "titel": "Flächenladungsdichte und Feldstärke im Kondensator",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Ladungsentnahme per Ladungslöffel, Zusammenhang Q(A), Q(U), Q(d), Q(1/d) und Flächenladungsdichte in Abhängigkeit von der Feldstärke; Bestimmung von ε₀.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/08_flaechenladungsdichte/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "12 HTML-Modelltests, simulierte Bedienprüfung und 160 Python/HTML-Vergleichsfälle mit je sechs Diagrammen bestanden.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/08_flaechenladungsdichte/flaechenladungsdichte.py",
+      "qr_url": "assets/qr/flaechenladungsdichte.svg"
+    },
+    {
       "id": "magnetfelder",
       "titel": "Magnetfelder und Feldlinien",
       "thema": "Elektrische und magnetische Felder",
