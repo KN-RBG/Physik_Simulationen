@@ -22,5 +22,5 @@ function openQr(s){
   el("qr-target").textContent=target.href;
   dialog.showModal();
 }
-async function start(){el("qr-close").addEventListener("click",()=>el("qr-dialog").close());el("qr-dialog").addEventListener("click",event=>{if(event.target===el("qr-dialog"))el("qr-dialog").close()});for(const input of document.querySelectorAll("input,select"))input.addEventListener("input",render);try{const r=await fetch("daten/simulationen.json",{cache:"no-cache"});if(!r.ok)throw Error("HTTP "+r.status);katalog=(await r.json()).simulationen;render()}catch(e){el("ergebnisse").textContent="Der Simulationskatalog konnte nicht geladen werden. Bitte die Seite über einen Webserver öffnen."}}
+async function start(){el("qr-close").addEventListener("click",()=>el("qr-dialog").close());el("qr-dialog").addEventListener("click",event=>{if(event.target===el("qr-dialog"))el("qr-dialog").close()});for(const input of document.querySelectorAll("input,select"))input.addEventListener("input",render);try{const r=await fetch("daten/simulationen.json",{cache:"no-store"});if(!r.ok)throw Error("HTTP "+r.status);katalog=(await r.json()).simulationen;render()}catch(e){el("ergebnisse").textContent="Der Simulationskatalog konnte nicht geladen werden. Bitte die Seite über einen Webserver öffnen."}}
 start();
