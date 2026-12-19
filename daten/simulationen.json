@@ -1,27 +1,47 @@
 {
   "version": 1,
-  "stand": "2026-11-24",
+  "stand": "2026-12-19",
   "hinweis": "Bestehende Physik-Simulationen sind derzeit G8 zugeordnet. Die Kursstufe wird einheitlich als „Kursstufe JG1/JG2“ geführt, ohne Trennung nach Jahrgangsstufen. Fachfremde Projekte bleiben ausgeblendet und ohne Zuordnung.",
   "simulationen": [
     {
-      "id": "elektrische-feldlinien",
-      "titel": "Elektrische Feldlinien",
+      "id": "stromstaerke-ladung",
+      "titel": "Stromstärke und Ladung",
       "thema": "Elektrische und magnetische Felder",
-      "beschreibung": "Punktladungen und Feldlinien",
+      "beschreibung": "Konstante, pulsierende, sinusförmige und frei einstellbare Ströme; Stromstärke- und Ladungsdiagramme, Integralflächen, Sekante, Tangente und Steigungsdreiecke.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
       ],
       "bildungsgaenge": [
         "G8"
       ],
-      "python_url": "https://github.com/KN-RBG/elektrische_Feldlinien",
-      "html_url": "simulationen/elektrische-feldlinien/index.html",
+      "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/02_stromstaerke_ladung/",
       "webprojekt_url": null,
-      "status": "Browser-Prototyp zur Erprobung",
-      "hinweis": "Erste interaktive HTML-Version mit Punktladungen, Plattenkondensator und Platte mit Punktladung vorhanden. Numerische Feldlinien und Darstellung noch fachlich sowie auf Endgeräten zu prüfen. Python-Version unverändert.",
-      "python_public": false,
-      "python_download_url": "downloads/python/elektrische-feldlinien/elektrische_feldlinien.py",
-      "qr_url": "assets/qr/elektrische-feldlinien.svg"
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Synchronisierte Schieberegler und direkte Zahleneingabe; Netto-Ladung und mittlere bzw. momentane Stromstärke.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/02_stromstaerke_ladung/stromstaerke_ladung.py",
+      "qr_url": "assets/qr/stromstaerke-ladung.svg"
+    },
+    {
+      "id": "elektrische-feldlinien",
+      "titel": "Elektrische Feldlinien",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Punktladungen, Plattenkondensator mit Randfeldern und Punktladung vor leitender Platte; elektrische Feldlinien und verschiebbare Feldsonde.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/01_elektrische_feldlinien/",
+      "webprojekt_url": null,
+      "status": "Python und HTML vom Nutzer freigegeben",
+      "hinweis": "Aktuelle Version aus dem Elektrisches-Feld-Projekt; die frühere Portalversion wird nicht mehr gepflegt.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/01_elektrische_feldlinien/elektrische_feldlinien.py",
+      "qr_url": "assets/qr/elektrische-feldlinien.svg?v=20261219"
     },
     {
       "id": "magnetfelder",
