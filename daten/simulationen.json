@@ -145,9 +145,9 @@
     },
     {
       "id": "flaechenladungsdichte",
-      "titel": "Flächenladungsdichte und Feldstärke im Kondensator",
+      "titel": "Plattenkondensator – Ladung, Feldstärke und Kapazität",
       "thema": "Elektrische und magnetische Felder",
-      "beschreibung": "Ladungsentnahme per Ladungslöffel, Zusammenhang Q(A), Q(U), Q(d), Q(1/d) und Flächenladungsdichte in Abhängigkeit von der Feldstärke; Bestimmung von ε₀.",
+      "beschreibung": "Ladungslöffel, Zusammenhänge zwischen Ladung, Fläche, Spannung und Abstand; elektrische Feldkonstante sowie Kapazitätsvergleich von bis zu drei Plattenkondensatoren im Q-U-Diagramm.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
       ],
@@ -158,7 +158,7 @@
       "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/08_flaechenladungsdichte/simulation.html",
       "webprojekt_url": null,
       "status": "Python und HTML verfügbar; HTML-Praxistest offen",
-      "hinweis": "12 HTML-Modelltests, simulierte Bedienprüfung und 160 Python/HTML-Vergleichsfälle mit je sechs Diagrammen bestanden.",
+      "hinweis": "Sieben Untersuchungsmodi einschließlich Kapazitätsvergleich. Modelltests, simulierte Bedienprüfung und je 160 Python/HTML-Vergleichsfälle für die ursprünglichen Diagramme sowie den Kapazitätsmodus bestanden.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/08_flaechenladungsdichte/flaechenladungsdichte.py",
       "qr_url": "assets/qr/flaechenladungsdichte.svg"
