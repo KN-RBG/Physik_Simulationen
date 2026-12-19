@@ -135,7 +135,7 @@
         "G8"
       ],
       "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
-      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/07_potenziale_schaltungen/",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/07_potenziale_schaltungen/simulation.html",
       "webprojekt_url": null,
       "status": "Python und HTML verfügbar; HTML-Praxistest offen",
       "hinweis": "Freie Start-/Endknotenwahl, Wegrichtung, Umläufe und Übungsmodus; 17 HTML-Modelltests und 200 Python/HTML-Vergleichsfälle bestanden.",
