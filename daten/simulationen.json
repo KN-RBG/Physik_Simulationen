@@ -104,6 +104,26 @@
       "qr_url": "assets/qr/spannung-ueberfuehrungsarbeit.svg"
     },
     {
+      "id": "potenzial-aequipotenzial",
+      "titel": "Potenzial, Äquipotenziallinien und Potenzialsonden",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Flammensonde, Wasserwanne, Punktladungen und Dipole; frei verschiebbarer Bezugspunkt und zwei Potenzialsonden, Potenzialprofile, Äquipotenziallinien und drehbare 3D-Potenziallandschaft.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/06_potenzial_aequipotenzial/",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Messrichtung A → B; synchronisierte Zahlenfelder; 16 HTML-Modell-/Eingabetests und 120 numerische Python/HTML-Vergleichsfälle.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/06_potenzial_aequipotenzial/potenzial_aequipotenzial.py",
+      "qr_url": "assets/qr/potenzial-aequipotenzial.svg"
+    },
+    {
       "id": "magnetfelder",
       "titel": "Magnetfelder und Feldlinien",
       "thema": "Elektrische und magnetische Felder",
