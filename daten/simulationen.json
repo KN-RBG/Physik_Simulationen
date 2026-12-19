@@ -64,6 +64,26 @@
       "qr_url": "assets/qr/leiter-influenz.svg"
     },
     {
+      "id": "feldstaerke-kraftmessung",
+      "titel": "Elektrische Feldstärke und Kraftmessung",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Geladene Pendelkugel im homogenen Feld und Randfeld, Kräfteparallelogramm, Kraft-Ladungs-Diagramm und Auslenkung mit Kleinwinkelnäherung.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/04_feldstaerke_kraftmessung/",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Synchronisierte Eingabefelder; elf Modelltests je Version, 80 numerische Python/HTML-Vergleichsfälle.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/04_feldstaerke_kraftmessung/feldstaerke_kraft.py",
+      "qr_url": "assets/qr/feldstaerke-kraftmessung.svg"
+    },
+    {
       "id": "magnetfelder",
       "titel": "Magnetfelder und Feldlinien",
       "thema": "Elektrische und magnetische Felder",
