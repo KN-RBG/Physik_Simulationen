@@ -224,6 +224,26 @@
       "qr_url": "assets/qr/kondensatorenergie.svg"
     },
     {
+      "id": "kondensatorkraft-spannungswaage",
+      "titel": "Kondensatorkraft und Kirchhoffsche Spannungswaage",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Kraftgesetz idealer Luftplatten mit fünf Kraftdiagrammen und tarierte Nullwaage zur Bestimmung einer unbekannten Spannung über das Drehmomentgleichgewicht.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/13_kondensatorkraft_spannungswaage/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "6 Python-Testgruppen, 400 Python/HTML-Vergleichsfälle, 8 Eingabetests und simulierte DOM-Bedienprüfung bestanden.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/13_kondensatorkraft_spannungswaage/kondensatorkraft_spannungswaage.py",
+      "qr_url": "assets/qr/kondensatorkraft-spannungswaage.svg"
+    },
+    {
       "id": "magnetfelder",
       "titel": "Magnetfelder und Feldlinien",
       "thema": "Elektrische und magnetische Felder",
