@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "stand": "2026-12-19",
+  "stand": "2026-12-20",
   "hinweis": "Bestehende Physik-Simulationen sind derzeit G8 zugeordnet. Die Kursstufe wird einheitlich als „Kursstufe JG1/JG2“ geführt, ohne Trennung nach Jahrgangsstufen. Fachfremde Projekte bleiben ausgeblendet und ohne Zuordnung.",
   "simulationen": [
     {
@@ -162,6 +162,26 @@
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/08_flaechenladungsdichte/flaechenladungsdichte.py",
       "qr_url": "assets/qr/flaechenladungsdichte.svg"
+    },
+    {
+      "id": "dielektrikum-polarisation",
+      "titel": "Dielektrikum und Polarisation",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Einfüllfaktor 0–100 %, Einschub parallel oder senkrecht zu den Platten, Vergleich bei konstanter Spannung und konstanter Ladung, Polarisation, Gegenfeld und lokale Feldstärken.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/10_dielektrikum_polarisation/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "15 Python-Tests, 12 HTML-Modelltests, simulierte Bedienprüfung und 240 Python/HTML-Vergleichsfälle mit beiden Diagrammachsen bestanden.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/10_dielektrikum_polarisation/dielektrikum_polarisation.py",
+      "qr_url": "assets/qr/dielektrikum-polarisation.svg"
     },
     {
       "id": "magnetfelder",
