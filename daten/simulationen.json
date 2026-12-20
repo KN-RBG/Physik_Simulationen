@@ -324,6 +324,26 @@
       "qr_url": "assets/qr/kondensator-rc.svg"
     },
     {
+      "id": "kapazitaet-spannungsrampe",
+      "titel": "Kapazitätsbestimmung bei linearer Spannungsänderung",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Ansteigende und abfallende Spannungsrampe, Einzel-, Reihen- und Parallelschaltung, Steigungsdreieck, Strommessung sowie Kapazitätsbestimmung aus dem Messintervall.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/18_kapazitaet_spannungsrampe/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Python und HTML implementiert; 7 Python-Testgruppen, 2400 Python/HTML-Vergleichsfälle, simulierte Bedienprüfung der Zeitmarken und Grafik-Grenzfälle bestanden; HTML-Praxistest offen",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/18_kapazitaet_spannungsrampe/kapazitaet_spannungsrampe.py",
+      "qr_url": "assets/qr/kapazitaet-spannungsrampe.svg"
+    },
+    {
       "id": "magnetfelder",
       "titel": "Magnetfelder und Feldlinien",
       "thema": "Elektrische und magnetische Felder",
