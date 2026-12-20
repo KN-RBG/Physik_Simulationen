@@ -204,6 +204,26 @@
       "qr_url": "assets/qr/kondensatorschaltungen.svg"
     },
     {
+      "id": "kondensatorenergie",
+      "titel": "Energie im Kondensatorfeld",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Herleitung über die Fläche im U-Q-Diagramm; Energiedichte und Energiebilanz beim Verändern des Plattenabstands oder des Dielektrikums bei konstantem U bzw. Q.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/12_kondensatorenergie/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "8 Python-Testgruppen, 400 Python/HTML-Vergleichsfälle, 20 Parametersperr- und 8 Eingabetests sowie simulierte DOM-Bedienprüfung bestanden.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/12_kondensatorenergie/kondensatorenergie.py",
+      "qr_url": "assets/qr/kondensatorenergie.svg"
+    },
+    {
       "id": "magnetfelder",
       "titel": "Magnetfelder und Feldlinien",
       "thema": "Elektrische und magnetische Felder",
