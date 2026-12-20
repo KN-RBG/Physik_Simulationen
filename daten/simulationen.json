@@ -264,6 +264,26 @@
       "qr_url": "assets/qr/millikan.svg"
     },
     {
+      "id": "coulomb-feld-kraft",
+      "titel": "Radiales Coulomb-Feld und Coulomb-Kraft",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Feld einer geladenen leitenden Kugel mit verschiebbarer Sonde, Kraft zwischen zwei Punktladungen, Vorzeichen und Vektoren sowie Diagramme zum Abstandsgesetz.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/15_coulomb_feld_kraft/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Python und HTML implementiert; 7 Python-Testgruppen, 400 Python/HTML-Vergleichsfälle, alle 8 Diagramme und simulierte DOM-Bedienprüfung bestanden; HTML-Praxistest offen",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/15_coulomb_feld_kraft/coulomb_feld_kraft.py",
+      "qr_url": "assets/qr/coulomb-feld-kraft.svg"
+    },
+    {
       "id": "magnetfelder",
       "titel": "Magnetfelder und Feldlinien",
       "thema": "Elektrische und magnetische Felder",
