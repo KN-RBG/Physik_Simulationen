@@ -184,6 +184,26 @@
       "qr_url": "assets/qr/dielektrikum-polarisation.svg"
     },
     {
+      "id": "kondensatorschaltungen",
+      "titel": "Reihen- und Parallelschaltung von Kondensatoren",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Zwei bis vier Kondensatoren in Reihen-, Parallel- und gemischten Schaltungen. Ladungsbeträge, Teilspannungen und Ersatzkapazität im Vergleich; Übungsmodus.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/11_kondensatorschaltungen/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "5 Python-Testgruppen, 400 Python/HTML-Vergleichsfälle, 8 Eingabetests und simulierte DOM-Bedienprüfung bestanden. Browser-Praxistest offen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/11_kondensatorschaltungen/kondensatorschaltungen.py",
+      "qr_url": "assets/qr/kondensatorschaltungen.svg"
+    },
+    {
       "id": "magnetfelder",
       "titel": "Magnetfelder und Feldlinien",
       "thema": "Elektrische und magnetische Felder",
