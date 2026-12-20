@@ -304,6 +304,26 @@
       "qr_url": "assets/qr/elektrische-feldueberlagerung.svg"
     },
     {
+      "id": "kondensator-rc",
+      "titel": "Laden und Entladen eines Kondensators",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Animierter RC-Kreis mit Zeitverläufen von Spannung, Strom und Ladung, Kapazitätsbestimmung anhand von Halbwertszeit und Zeitkonstante sowie Leistungs- und Energiebilanz.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/17_kondensator_rc/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Python und HTML implementiert; 8 Python-Testgruppen, 800 Python/HTML-Vergleichsfälle (400 Parametersätze für beide Vorgänge), beide Zeitverfahren, simulierte Bedienprüfung einschließlich Animation und Grafik-Grenzfälle bestanden; HTML-Praxistest offen",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/17_kondensator_rc/kondensator_rc.py",
+      "qr_url": "assets/qr/kondensator-rc.svg"
+    },
+    {
       "id": "magnetfelder",
       "titel": "Magnetfelder und Feldlinien",
       "thema": "Elektrische und magnetische Felder",
