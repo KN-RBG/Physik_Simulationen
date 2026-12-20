@@ -1,0 +1,536 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[OT1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[ngerman,provide=*]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=23mm,headheight=15pt]{geometry}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\definecolor{navy}{HTML}{153D56}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=navy,
+pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
+\raggedright
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=2pt,parsep=0pt}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{Physik-Simulationen}
+\rhead{Kursstufe JG1/JG2}
+\cfoot{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\newcommand{\Abschnitt}[1]{\par\medskip{\large\color{navy}\bfseries #1}\par\smallskip}
+% Neue Kapitel mit \section, neue Simulationen mit \Simulation ergänzen.
+% Argumente: Titel, HTML-URL, Lernziel, Bedienung, Arbeitsblatt, Erkenntnisse, Modellgrenzen.
+\newif\ifchapterstart
+\newcommand{\Simulation}[7]{%
+\ifchapterstart\chapterstartfalse\else\clearpage\fi
+\subsection{#1}
+\href{#2}{Online-Simulation öffnen}\par
+\Abschnitt{Lernziel}
+#3
+\Abschnitt{Kurzanleitung}
+\begin{enumerate}#4\end{enumerate}
+\Abschnitt{Ideen für ein Schülerarbeitsblatt}
+\begin{enumerate}#5\end{enumerate}
+\Abschnitt{Erwartete Erkenntnisse (Lehrkraft)}
+#6
+\Abschnitt{Modellgrenzen}
+#7
+}
+\begin{document}
+\thispagestyle{empty}
+\vspace*{25mm}
+{\large\color{navy}\textbf{KN-RBG \ensuremath{\cdot} Physik \ensuremath{\cdot} Kursstufe JG1/JG2}}\par
+\vspace{8mm}
+{\Huge\bfseries Physik-Simulationen}\par
+\vspace{3mm}
+{\LARGE Handbuch für Unterricht und Selbststudium}\par
+\vspace{10mm}
+{\large Elektrisches Feld und Magnetfeld}\par
+\vspace{4mm}
+Stand: 20. Dezember 2026 \ensuremath{\cdot} 35 Simulationen\par
+\vspace{15mm}
+\textbf{Zweck des Handbuchs}\par
+Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
+\par
+Die Aufgaben sind Bausteine für eigene Arbeitsblätter, keine vollständigen Arbeitsblätter. Erwartete Erkenntnisse dienen der Lehrkraft; sie können bei selbstständiger Erarbeitung zunächst zurückgehalten werden.
+\par
+\textbf{Allgemeine Bedienhinweise}\par
+Die verlinkten HTML-Versionen laufen im Browser. Für umfangreiche Diagramme und interaktive Feldansichten empfiehlt sich ein PC oder Laptop. Python-Versionen sind über das Portal bzw. GitHub verfügbar. Messwerte können in eigenen Tabellen festgehalten werden; ein CSV-Export ist keine Voraussetzung.
+\par
+Bei Abhängigkeitsuntersuchungen möglichst nur eine Größe ändern, andere konstant halten und die Ergebnisse mit Einheiten dokumentieren. Simulierte Modellwerte sind keine realen Experimentaldaten.
+\par
+\href{https://kn-rbg.github.io/Physik_Simulationen/}{Simulationsportal} \quad \ensuremath{\cdot} \quad
+\href{https://github.com/KN-RBG/Physik_Simulationen}{GitHub-Projekt}
+\clearpage
+{\small\setlength{\parskip}{0pt}\tableofcontents}
+
+\clearpage
+\section{Elektrisches Feld}
+\chapterstarttrue
+17 Simulationen: Ladung, elektrische Felder, Potenzial und Kondensatoren.
+
+% stromstaerke-ladung
+\Simulation{Stromstärke und Ladung}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/02_stromstaerke_ladung/}
+{Stromstärke als zeitliche Änderungsrate der Ladung und Stromintegral verstehen.}
+{\item Wähle einen konstanten, gepulsten, sinusförmigen oder freien Stromverlauf. Verändere die Parameter; im freien Verlauf Stützpunkte ziehen.
+\item Stelle Anfangsladung, Zeitintervall und Messzeitpunkt ein. Blende Integralflächen, Sekante, Tangente und Steigungsdreiecke ein.
+\item Vergleiche den Stromwert mit der Tangentensteigung und den Mittelwert mit der Sekantensteigung.}
+{\item Untersuche zunächst zwei konstante Ströme bei gleicher Zeit; berechne $\Delta$Q.
+\item Wähle einen sinusförmigen Verlauf: Markiere Zeitpunkte mit maximaler und minimaler Ladung und begründe sie anhand des Stroms.
+\item Bestimme mittlere Stromstärke für ein Intervall mit positiven und negativen Anteilen; vergleiche Flächen und Steigungsdreieck.}
+{$I=\mathrm{d}Q/\mathrm{d}t$, $\Delta Q=\int_{t_1}^{t_2}I(t)\,\mathrm{d}t$ und $\bar I=\Delta Q/\Delta t$. Negative Stromstärke vermindert Q.}
+{Idealisierte Verläufe; an Stromsprüngen ist Q nicht differenzierbar. Keine Messdatenspeicherung.}
+
+% elektrische-feldlinien
+\Simulation{Elektrische Feldlinien}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/01_elektrische_feldlinien/}
+{Feldlinien als Darstellung von Richtung und Struktur elektrischer Felder lesen.}
+{\item Wähle Punktladungen, Plattenkondensator oder Ladung vor geerdeter Platte. Verwende eine Vorlage oder ordne Punktladungen selbst an; verschiebe sie mit der Maus.
+\item Platziere die Feldsonde, schalte zwischen positiver und negativer Probeladung um und beobachte den Kraftpfeil.
+\item Vergleiche beim Kondensator homogenes Feld und Randfelder.}
+{\item Skizziere die Feldlinien zu +Q, einem Dipol und zwei gleichnamigen Ladungen. Markiere die Richtung.
+\item Vergleiche +Q und \ensuremath{-}3Q: Begründe Verlauf und mögliche Endpunkte am Bildrand.
+\item Erkläre, weshalb Feldlinien am Rand eines Kondensators gekrümmt sind und warum die Kraft auf eine negative Ladung entgegen der Feldrichtung zeigt.}
+{Feldlinien beginnen an positiven und enden an negativen Ladungen bzw. am Unendlichen; sie schneiden sich nicht. Die Feldrichtung entspricht der Kraft auf eine positive Probeladung.}
+{Ebener Schnitt, relative Modellgrößen, qualitative Dichte und Pfeillängen; Feldlinien sind keine Teilchenbahnen.}
+
+% leiter-influenz
+\Simulation{Leiter, Influenz und elektrische Abschirmung}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/03_leiter_influenz_abschirmung/}
+{Influenz, Abschirmung und Feld im ohmschen Leiter unterscheiden.}
+{\item Wähle Influenz mit leerem Hohlraum, Hohlraum mit Linienladung oder homogenen ohmschen Leiter.
+\item Verändere Außenfeld, Ladung und Position bzw. Spannung und Leitfähigkeit. Verschiebe die violette Sonde und blende Feldvektoren, Äquipotenziallinien und Oberflächenladung ein.
+\item Vergleiche geerdeten und isolierten Leiter sowie die Ladungsdichtekurve.}
+{\item Vermesse E außerhalb, im Leiter und im leeren Hohlraum bei mehreren Außenfeldern.
+\item Setze eine Ladung in den Hohlraum: Skizziere die Influenzladungen und erkläre, was sich innen und außen ändert.
+\item Wechsle zum ohmschen Leiter und untersuche den Zusammenhang zwischen U, E und Stromdichte.}
+{Elektrostatisch gilt E=0 im Leiter und im unbeladenen geschlossenen Hohlraum. Beim ohmschen Leiter gilt $E_x=U/L$, $J_x=\kappa E_x$.}
+{2D-Querschnitt eines langen Hohlzylinders, Innenladung ist eine Linienladung. Geerdet und neutral isoliert können ohne Innenladung dasselbe Feldbild ergeben.}
+
+% feldstaerke-kraftmessung
+\Simulation{Elektrische Feldstärke und Kraftmessung}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/04_feldstaerke_kraftmessung/}
+{Elektrische Feldstärke aus Kraft und Ladung bestimmen; Kräftegleichgewicht analysieren.}
+{\item Wähle homogenes Feld oder Randfeld. Stelle Ladung, Masse, Fadenlänge und Feldstärke ein.
+\item Blende Kraftvektoren, Kräfteparallelogramm und Kleinwinkelnäherung ein. Im Randfeld kann die Quelle vertikal verschoben werden.
+\item Lies elektrische Kraft und Auslenkung ab; nutze die Diagramme gegen die Ladung.}
+{\item Verändere q bei konstantem E: Erstelle eine Tabelle mit q, horizontaler Kraft und Auslenkung.
+\item Bestimme E aus der Steigung des Kraft-Ladungs-Diagramms; wiederhole mit umgekehrtem Ladungsvorzeichen.
+\item Vergleiche exakte Auslenkung und Kleinwinkelnäherung und beschreibe den Einfluss einer vertikalen Feldkomponente im Randfeld.}
+{$\vec F_{\mathrm{el}}=q\vec E$; im horizontalen Feld $F_{\mathrm{el},x}=mg\tan\alpha$, $s=l\sin\alpha$.}
+{Statisches Kräftegleichgewicht, keine Pendelschwingung. Randfeld ist eine idealisierte Streifenanordnung; keine exakte endliche Metallplatte.}
+
+% spannung-ueberfuehrungsarbeit
+\Simulation{Elektrische Spannung und Überführungsarbeit}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/05_spannung_ueberfuehrungsarbeit/}
+{Wegunabhängigkeit der elektrostatischen Arbeit und Zusammenhang zwischen E und U erkennen.}
+{\item Wähle Überführungsarbeit, setze E, q und Endpunkte A/B. Vergleiche gerade, rechtwinklige und umwegige Pfade.
+\item Im freien Weg Zwischenpunkte anklicken, ziehen oder entfernen. Verschiebe den Fortschritt; vergleiche Feldarbeit und äußere Arbeit.
+\item Wechsle zu Platten auseinanderziehen; variiere d bei angeschlossener Quelle und isoliertem Kondensator.}
+{\item Zeichne zwei unterschiedlich lange Wege mit gleichen Endpunkten und vergleiche die Endwerte der Arbeit.
+\item Verändere q und das Vorzeichen von E; erkläre die Spannung als Potenzialdifferenz.
+\item Verdopple d gegenüber dem Ausgangswert und protokolliere U, E und Q in beiden Randbedingungen.}
+{$\Delta\varphi=-E_x\Delta x$, $W_{\mathrm{ext}}=q\Delta\varphi=-W_{\mathrm{el}}$. Bei Q konstant bleibt E konstant; bei U konstant gilt $E=U/d$.}
+{Quasistatische Bewegung ohne Rückwirkung der Ladung, homogenes Feld. Bei q=0 ist W/q nicht definiert.}
+
+% potenzial-aequipotenzial
+\Simulation{Potenzial, Äquipotenziallinien und Potenzialsonden}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/06_potenzial_aequipotenzial/}
+{Potenzial als bezugsabhängige Größe von der Spannung unterscheiden.}
+{\item Wähle Flammensonde, Wasserwanne oder Punktladungen. Verändere Spannung bzw. Ladungen.
+\item Verschiebe den Bezugspunkt R und die Sonden A/B. Schalte Potenzialfarben, Äquipotenziallinien und Feldvektoren zu.
+\item Betrachte Potenzialprofil oder drehbare 3D-Potenziallandschaft; im Flammensondenmodus Flamme zuschalten.}
+{\item Bestimme die Spannung zwischen zwei festen Sonden bei zwei verschiedenen Bezugspunkten.
+\item Verschiebe eine Sonde entlang einer Äquipotenziallinie und vergleiche die Messwerte.
+\item Skizziere Potenzialprofil im homogenen Feld und beim Dipol; gib die Feldrichtung anhand fallender Potenziale an.}
+{$U_{AB}=\varphi_B-\varphi_A$; die Bezugspunktwahl ändert Einzelpotenziale, nicht ihre Differenz. E steht senkrecht zu Äquipotenzialflächen.}
+{Idealisiertes Messmodell ohne Randeffekte; bei Punktladungen ist der Nahbereich ausgeblendet.}
+
+% potenziale-schaltungen
+\Simulation{Potenziale und Spannungen in Schaltungen}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/07_potenziale_schaltungen/simulation.html}
+{Potenzialverlauf in Schaltungen und Spannungsmessung mit einem Multimeter verstehen.}
+{\item Wähle eine der fünf Schaltungen. Verändere Quellen, Polung, Widerstände, Schalter bzw. Abgriff.
+\item Setze Masse, Multimeter A (COM, blau) und B (V, rot) per Knotenauswahl oder Klick. Vertausche die Anschlüsse.
+\item Wähle im Potenzialdiagramm einen Knotenweg oder vollständigen Umlauf; nutze bei Bedarf den Übungsmodus.}
+{\item Miss an zwei Reihenwiderständen Teilspannungen und Gesamtspannung.
+\item Ändere den Massepunkt bei unveränderten Messpunkten. Vergleiche Einzelpotenziale und Multimeteranzeige.
+\item Prüfe die Summe der Potenzialänderungen auf einem geschlossenen Weg; erkläre, wann ein Potenzial wegen eines getrennten Schaltungsteils unbestimmt ist.}
+{$U_{AB}=\varphi_B-\varphi_A$. Die Summe der Potenzialänderungen in einem Umlauf ist null; ein anderer Massepunkt verschiebt nur den Nullwert.}
+{Ideale Quellen, Leitungen, Schalter und unbelastetes Voltmeter. Frei schwebende Schaltungsteile haben kein bestimmtes Potenzial zur Masse.}
+
+% flaechenladungsdichte
+\Simulation{Plattenkondensator -- Ladung, Feldstärke und Kapazität}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/08_flaechenladungsdichte/simulation.html}
+{Gesetzmäßigkeiten des Plattenkondensators und Kapazität als Steigung einer Q-U-Geraden erarbeiten.}
+{\item Wähle Ladungslöffel, eine Abhängigkeitsuntersuchung oder Kapazitätsvergleich. Verändere Fläche A, U, d und gegebenenfalls Teilfläche des Ladungslöffels.
+\item Nutze Q(A), Q(U), Q(d), Q(1/d) und $\sigma$(E), während die anderen Größen konstant bleiben.
+\item Vergleiche bis zu drei Kondensatoren im Q-U-Diagramm; blende das Steigungsdreieck ein.}
+{\item Bestimme in drei Messreihen den Einfluss von A, U und d auf Q; linearisiere die Abstandsabhängigkeit.
+\item Ermittle die Feldkonstante aus einer $\sigma$-E-Gerade bzw. dem Quotienten.
+\item Vergleiche die Q-U-Steigungen bei veränderter Geometrie und leite die Kapazitätsgleichung ab.}
+{$\sigma=\varepsilon_0 E$, $E=U/d$, $C=Q/U=\varepsilon_0 A/d$ für U ungleich null; C ist auch bei U=0 definiert.}
+{Ideale Luftplatten, angeschlossene Quelle, Ladungslöffel rückwirkungsfrei. Keine Randfelder; simulierte Werte sind keine Labor-Messgenauigkeit.}
+
+% dielektrikum-polarisation
+\Simulation{Dielektrikum und Polarisation}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/10_dielektrikum_polarisation/simulation.html}
+{Einfluss von Polarisation und Einfüllgeometrie auf C, Q, U und E analysieren.}
+{\item Wähle Einschub parallel zu den Platten (Teilflächen) oder senkrecht (Teildicken). Stelle Permittivität und Einfüllfaktor 0 bis 100 Prozent ein.
+\item Vergleiche konstante Spannung und konstante Ladung. Beobachte Dipole, freie und gebundene Ladungszeichen, Feldvektoren.
+\item Betrachte Diagramme gegen Einfüllfaktor oder Permittivität und lokale Feldstärken bei Teildicken.}
+{\item Vergleiche Luft, halbe und vollständige Füllung bei festem U sowie danach bei festem Q.
+\item Stelle bei jeweils halber Füllung die beiden Einschubrichtungen gegenüber; erkläre das unterschiedliche C.
+\item Erkläre, warum bei Teildicken die lokale Feldstärke in Luft und Material verschieden ist.}
+{$C/C_0=1-f+\varepsilon_r f$ (Teilflächen), $C/C_0=(1-f+f/\varepsilon_r)^{-1}$ (Teildicken). Bei U konstant steigt Q, bei Q konstant sinkt U.}
+{Umschalten startet vom selben Luftreferenzzustand, kein zeitlicher Schaltvorgang. Ideale lineare Materialien; keine Randfelder an der Grenzfläche.}
+
+% kondensatorschaltungen
+\Simulation{Reihen- und Parallelschaltung von Kondensatoren}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/11_kondensatorschaltungen/simulation.html}
+{Ersatzkapazität und Verteilung von Ladungsbeträgen und Teilspannungen bestimmen.}
+{\item Wähle zwei bis vier Kondensatoren in Reihen-, Parallel- oder gemischter Schaltung. Stelle C-Werte und Quellenspannung ein.
+\item Lies Schaltbild, Ersatzschaltung, Teilspannungen und Ladungsbeträge ab. Schalte Balkendiagramm zwischen C, U und Q um.
+\item Nutze den Übungsmodus zur Überprüfung eigener Rechnungen.}
+{\item Vergleiche zwei gleiche Kondensatoren in Reihe und parallel; berechne die Ersatzkapazität vor dem Ablesen.
+\item Untersuche zwei ungleiche Kondensatoren: Welcher trägt die größere Spannung in Reihe und welcher den größeren Ladungsbetrag parallel?
+\item Berechne eine gemischte Schaltung und prüfe das Ergebnis in der Simulation.}
+{Reihe: $1/C_{\mathrm{ges}}=\sum_i1/C_i$, gleiche Ladungsbeträge. Parallel: $C_{\mathrm{ges}}=\sum_iC_i$, gleiche Spannung.}
+{Ideale ursprünglich ungeladene Kondensatoren im Gleichgewicht; Gesamtladung ist die Anschlussladung der Ersatzkapazität, nicht die Summe aller Teilbeträge.}
+
+% kondensatorenergie
+\Simulation{Energie im Kondensatorfeld}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/12_kondensatorenergie/simulation.html}
+{Gespeicherte Energie und Energiebilanz beim Verändern eines Kondensators verstehen.}
+{\item Wähle Energie beim Aufladen; verändere Geometrie im ungeladenen Zustand. Mit positiver Spannung zeigt das U-Q-Diagramm die Energiefläche.
+\item Für Geometrie- oder Dielektrikumänderung speichere einen Ausgangszustand mit positiver Spannung. Ändere d oder Einfüllfaktor bei U konstant bzw. Q konstant.
+\item Vergleiche Feldenergie, Quellenarbeit und äußere mechanische Arbeit.}
+{\item Bestimme die Dreiecksfläche im U-Q-Diagramm und vergleiche zwei Spannungen bei gleicher Kapazität.
+\item Verdopple den Plattenabstand aus demselben Ausgangszustand in beiden Randbedingungen und bilanziere die Energien.
+\item Untersuche den seitlichen Dielektrikumeinzug; erkläre das Vorzeichen der mechanischen Arbeit.}
+{$W_C=\tfrac12 QU=\tfrac12 CU^2=Q^2/(2C)$. Energieänderung entspricht zugeführter Quellenarbeit plus äußerer Arbeit.}
+{Quasistatisch, keine Verluste oder Randfelder. Die U-Q-Fläche ist nicht die gesamte Quellenarbeit eines RC-Ladevorgangs.}
+
+% kondensatorkraft-spannungswaage
+\Simulation{Kondensatorkraft und Kirchhoffsche Spannungswaage}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/13_kondensatorkraft_spannungswaage/simulation.html}
+{Kondensatorkraft als Funktion von Spannung und Geometrie sowie Messung mit einer Nullwaage untersuchen.}
+{\item Wähle Kraftgesetz; stelle Plattenfläche, Abstand und Spannung ein. Vergleiche die fünf Kraftdiagramme.
+\item Wechsle zur Kirchhoffschen Spannungswaage. Stelle Hebelarme ein und tariere das Gegengewicht bis zum Nullsignal.
+\item Im Messmodus mit unbekannter Spannung Rückrechnung ablesen; bei Bedarf Modellwert aufdecken.}
+{\item Prüfe die Abhängigkeit F(U\ensuremath{^2}) und F(1/d\ensuremath{^2}) bei konstanten übrigen Größen.
+\item Erkläre, weshalb bei der Kraft das Feld der anderen Platte statt des gesamten Felds eingesetzt wird.
+\item Bestimme eine unbekannte Spannung aus Massenmessung und Drehmomentgleichgewicht.}
+{$F=\tfrac12\varepsilon_0 A(U/d)^2$; im Gleichgewicht sind die entgegengesetzten Drehmomente gleich groß.}
+{Ideale Luftplatten, tarierte statische Waage, Nulltoleranz. Keine Anleitung für einen realen Hochspannungsversuch.}
+
+% millikan
+\Simulation{Millikan-Versuch -- Bestimmung der Elementarladung}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/14_millikan/simulation.html}
+{Elementarladung aus Sinkgeschwindigkeit und Schwebezustand bestimmen.}
+{\item Im Modellmodus Radius, Ladungszahl, Plattenabstand und Spannung verändern; Feld abschalten oder einschalten und Kräfte beobachten.
+\item Im Messmodus unbekanntes Tröpfchen wählen, Sinkgeschwindigkeit bei abgeschaltetem Feld übernehmen und Radius bestimmen.
+\item Schwebespannung einstellen, Ladung bestimmen und zur Messreihe hinzufügen; Raster der Elementarladung optional anzeigen.}
+{\item Erstelle die Kräftebilanz beim gleichförmigen Sinken und beim Schweben.
+\item Bestimme für mehrere Tröpfchen Radius und Ladungsbetrag; erkläre den Einfluss des Auftriebs.
+\item Untersuche die Messreihe auf ganzzahlige Vielfache eines gemeinsamen Ladungsbetrags.}
+{$6\pi\eta r v_s=(\rho_{\text{Öl}}-\rho_{\mathrm{Luft}})Vg$; beim Schweben $|q|E=F_G-F_A$.}
+{Stokes-Modell, keine Brown'sche Bewegung oder Cunningham-Korrektur; Sinkmesswert ist idealer Endwert, Schwebezustand mit Toleranz.}
+
+% coulomb-feld-kraft
+\Simulation{Radiales Coulomb-Feld und Coulomb-Kraft}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/15_coulomb_feld_kraft/simulation.html}
+{Radiales Coulomb-Feld und Abstandsgesetz für die Kraft verstehen.}
+{\item Wähle das Feld einer geladenen Kugel oder Kraft zwischen Punktladungen. Verändere Ladung, Radius oder zweite Ladung und verschiebe die Sonde.
+\item Blende Feldlinien oder Vektoren ein, lies Radialkomponente und Betrag ab.
+\item Vergleiche Diagramme gegen r, 1/r\ensuremath{^2}, Ladung und im Feldmodus Kugelradius.}
+{\item Untersuche E im Inneren, an der Oberfläche und außerhalb einer leitenden Kugel.
+\item Erstelle eine Messreihe für E(r) außerhalb und überprüfe die Linearisierung gegen 1/r\ensuremath{^2}.
+\item Vergleiche Anziehung und Abstoßung bei zwei Ladungen; verdopple r und prüfe die Kraft.}
+{$E_r=Q/(4\pi\varepsilon_0r^2)$ außerhalb; $E=0$ im Leiter. $F=|Q_1Q_2|/(4\pi\varepsilon_0r^2)$.}
+{Isolierte ideale Kugel, an Oberfläche Außenwert. Zweite Untersuchung ideale Punktladungen; Vektoren normiert.}
+
+% elektrische-feldueberlagerung
+\Simulation{Überlagerung elektrischer Felder}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/16_feldueberlagerung/simulation.html}
+{Resultierende Feldstärke als Vektorsumme konstruieren und Neutralpunkte erklären.}
+{\item Wähle eine Anordnung mit zwei bis vier Ladungen. Stelle Ladungen und Positionen ein oder ziehe sie im Feldbild.
+\item Verschiebe die grüne Messsonde. Schalte Einzelvektoren und Resultierende ein; wähle Pfeilkette bzw. bei zwei Ladungen Parallelogramm.
+\item Blende Neutralpunkte ein und fahre einen mit der Sonde an.}
+{\item Konstruiere aus zwei Einzelvektoren die Summe zeichnerisch und vergleiche die Komponenten mit der Tabelle.
+\item Vergleiche den Mittelpunkt zweier gleicher und zweier entgegengesetzter Ladungen.
+\item Verändere eine Ladung und begründe die Verschiebung eines Neutralpunkts.}
+{$\vec E_{\mathrm{ges}}=\sum_i\vec E_i$. Am Neutralpunkt ist die Vektorsumme null, nicht zwangsläufig jedes Einzelfeld.}
+{Gemeinsamer automatischer Pfeilmaßstab; numerische Neutralpunktsuche bei drei oder vier Ladungen ohne Vollständigkeitsgarantie.}
+
+% kondensator-rc
+\Simulation{Laden und Entladen eines Kondensators}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/17_kondensator_rc/simulation.html}
+{Lade- und Entladevorgänge im RC-Kreis sowie Zeitkonstante und Energie nachvollziehen.}
+{\item Wähle Laden oder Entladen, stelle U, R und C ein. Starte die zeitgeraffte Animation oder verschiebe die Zeitmarke.
+\item Vergleiche $U_{C}$(t), I(t) und Q(t). Im Messmodus Halbwertszeit oder Zeitkonstante wählen und theoretische Lösung ausblenden.
+\item Im Energiemodus Fläche unter der Widerstandsleistung und Energien vergleichen.}
+{\item Vergleiche zwei Widerstände bei gleicher Kapazität. Bestimme $\tau$ aus der Spannungskurve.
+\item Bestimme C grafisch über die Halbwertszeit und rechne mit R nach.
+\item Erkläre das negative I beim Entladen und die stets positive Widerstandsleistung.}
+{$\tau=RC$, $t_{1/2}=\tau\ln2$, $C=\tau/R$. $W_R=\int P_R\,\mathrm dt$ und $P_R=RI^2$.}
+{Ideale Bauteile; Lade- und Entlademodus starten aus unterschiedlichen Anfangszuständen. Zeitachse reicht bis 6$\tau$.}
+
+% kapazitaet-spannungsrampe
+\Simulation{Kapazitätsbestimmung bei linearer Spannungsänderung}
+{https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/18_kapazitaet_spannungsrampe/simulation.html}
+{Kapazität aus Strom und Spannungsänderung bestimmen.}
+{\item Wähle Einzel-, Reihen- oder Parallelschaltung, stelle Kapazitäten, Maximalspannung und Rampendauer T ein.
+\item Wähle ansteigende oder abfallende Rampe; verschiebe violette und rote Zeitmarke.
+\item Lies $\Delta$t, $\Delta$U, I und C ab. Vergleiche Steigungsdreieck und markierte Stromfläche, blende theoretischen Wert nach Bedarf aus.}
+{\item Bestimme C für zwei unterschiedlich steile Rampen am selben Kondensator.
+\item Zeige durch eine fallende Rampe, weshalb C positiv bleibt.
+\item Wiederhole mit zwei Kondensatoren in Reihe und parallel; vergleiche mit der errechneten Ersatzkapazität.}
+{$I=C\,\mathrm dU/\mathrm dt$, $C=I\Delta t/\Delta U$, $\Delta Q=I\Delta t$.}
+{Idealer Spannungsgenerator, keine parasitären Widerstände. Bei identischen Zeitmarken keine Kapazitätsbestimmung.}
+
+\clearpage
+\section{Magnetfeld und Teilchenbewegung in Feldern}
+\chapterstarttrue
+18 Simulationen: magnetische Felder, magnetische Kräfte und Bewegung geladener Teilchen.
+
+% magnetfelder
+\Simulation{Magnetfelder und Feldlinien}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/01_magnetfelder/}
+{Magnetfelder verschiedener Quellen vergleichen und die Feldrichtung bestimmen.}
+{\item Wähle Stabmagnet, gerade Leiter, Leiterschleife oder Spule. Verändere Anordnung und Strom bzw. Magnetstärke.
+\item Schalte Einzelfelder und Feldlinien zu; verschiebe den Kompass durch Ziehen oder Anklicken.
+\item Lies Flussdichte und Kompassrichtung an mehreren Positionen ab.}
+{\item Skizziere einen Stabmagneten und einen stromdurchflossenen Leiter mit Feldrichtung.
+\item Untersuche die Stromumkehr und wende die Rechte-Hand-Regel an.
+\item Vergleiche bei Schleife/Spule Innen- und Außenfeld und den Einfluss der Windungszahl.}
+{Magnetische Feldlinien sind geschlossen; der Kompass richtet sich nach dem lokalen Gesamtfeld. Umkehr des Stroms kehrt die Feldrichtung um.}
+{Stabmagnete idealisierte Dipole; Leiter unendlich lang, Schleife und Spule im axialen Schnitt. Feldpfeile sind normiert.}
+
+% lorentzkraft
+\Simulation{Lorentzkraft und Dreifingerregel}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/02_lorentzkraft/}
+{Richtung und Betrag der Lorentzkraft bestimmen.}
+{\item Wähle Dreifingerregel; stelle die Richtungen von v und B sowie das Ladungsvorzeichen ein. Drehe die 3D-Ansicht und blende die Kraft ein oder aus.
+\item Im Übungsmodus Richtung vorhersagen und prüfen.
+\item Im Betragsmodus v, B und Winkel verändern; passende Kraftkurve wählen.}
+{\item Bestimme für drei Achsenpaare die Kraftrichtung bei positivem bzw. negativem q.
+\item Untersuche Winkel 0\ensuremath{^\circ}, 90\ensuremath{^\circ} und 180\ensuremath{^\circ}.
+\item Erstelle anhand der Diagramme je eine Aussage zum Einfluss von v und B.}
+{$\vec F_L=q(\vec v\times\vec B)$, $F_L=|q|vB\sin\alpha$. Bei parallelen Vektoren ist die Kraft null.}
+{Homogenes Feld, momentane Kraft; Pfeillängen in der 3D-Ansicht zeigen Richtung, nicht den Betrag.}
+
+% parallele-leiter
+\Simulation{Kräfte zwischen parallelen stromdurchflossenen Leitern}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/03_parallele_leiter/}
+{Anziehung und Abstoßung zweier stromdurchflossener Leiter durch das Fremdfeld erklären.}
+{\item Verändere beide Ströme, Leiterabstand und wirksame Länge. Schalte Einzelfelder, Fremdfeldvektoren und Kraftpfeile zu.
+\item Vergleiche gleich- und gegenläufige Ströme im Querschnitt.
+\item Wähle eines der Kraftdiagramme; beachte die Vorzeichenkonvention.}
+{\item Sage vor dem Umschalten voraus, ob sich die Leiter anziehen oder abstoßen.
+\item Verdopple Strom bzw. Abstand bei sonst gleichen Größen; halte die Kraftwerte fest.
+\item Erkläre die entgegengesetzten Kräfte auf beide Leiter anhand des jeweils anderen Magnetfelds.}
+{$F/l=\mu_0|I_1I_2|/(2\pi d)$. Gleichgerichtete Ströme ziehen sich an, gegenläufige stoßen sich ab.}
+{Unendlich lange parallele Leiter; Endeffekte vernachlässigt. Positiver Kraftparameter bedeutet Anziehung.}
+
+% kraft-stromleiter
+\Simulation{Kraft auf einen stromdurchflossenen Leiter}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/04_kraft_stromleiter/}
+{Kraftgesetz am stromdurchflossenen Leiter herleiten.}
+{\item Stelle Magnetfeld, Stromstärke, wirksame Leiterlänge und Winkel ein. Drehe bei Bedarf die 3D-Ansicht.
+\item Blende Kraft und andere Vektoren ein, kehre den Strom um.
+\item Betrachte die Diagramme gegen B, I, l und $\alpha$.}
+{\item Miss F bei verschiedenen I und B, während die übrigen Größen gleich bleiben.
+\item Vergleiche 0\ensuremath{^\circ}, 90\ensuremath{^\circ} und 180\ensuremath{^\circ} und erkläre die Winkelabhängigkeit.
+\item Zeichne die Kraftrichtung vor und nach Stromumkehr.}
+{$\vec F=I\vec l\times\vec B$, $F=B|I|l\sin\alpha$. Umkehr des Stroms kehrt die Kraft um.}
+{Gerader Leiter vollständig im homogenen Magnetfeld. Eingestellter Winkel bezieht sich auf +x; bei negativem I ist der tatsächliche Winkel ergänzend.}
+
+% hall-effekt
+\Simulation{Hall-Effekt -- Ladungstrennung und Hall-Spannung}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/05_hall_effekt/}
+{Hall-Spannung als Folge von Ladungstrennung und Kräftegleichgewicht verstehen.}
+{\item Wähle Ladungsträgerart, Strom, Flussdichte, Ladungsträgerdichte und Plättchendicke; starte oder pausiere die Animation.
+\item Blende Drift, Feld und Kraftvektoren ein; beobachte die entstehende Hall-Spannung.
+\item Wähle die relevanten Diagramme und kehre I oder B um.}
+{\item Skizziere die Ladungstrennung mit Kraftpfeilen für beide Ladungsträgerzeichen.
+\item Prüfe $U_{H}$ gegen I und B und untersuche den Einfluss von n und d.
+\item Erkläre mit der elektrischen Gegenkraft, warum sich die Ladungstrennung begrenzt.}
+{Im Gleichgewicht kompensieren sich elektrische und magnetische Querkraft. In der Modellkonvention $U_H=-IB/(nqd)$.}
+{Ein-Ladungsträger-Modell; normierte didaktische Relaxation, keine reale Zeitmessung. Moderne Mehrträger-Effekte fehlen.}
+
+% lange-spule
+\Simulation{Magnetfeld einer Spule}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/06_lange_spule/}
+{Einfluss von Windungszahl, Strom, Länge und Kern auf das Spulenfeld untersuchen.}
+{\item Wähle endliche Luftspule oder ideale lange Spule mit Kern. Verändere Geometrie, N, I und gegebenenfalls $\mu_r$.
+\item Verschiebe die Hallsonde auf der Achse; blende Flusskonturen ein.
+\item Vergleiche Achsenprofil und die verfügbaren Diagramme, prüfe den Wechsel zurück zur Luftspule.}
+{\item Miss B an mehreren Achsenpositionen; vergleiche Mitte und Spulenende.
+\item Untersuche bei langer idealer Spule die Abhängigkeiten von I, N und l.
+\item Vergleiche B für verschiedene $\mu_r$ und erkläre die Grenze der linearen Näherung.}
+{$B=\mu_0\mu_rNI/l$ im idealen langen Innenfeld; bei endlicher Luftspule treten Randeffekte auf.}
+{Endliche Luftspule numerisch/analytisch, ideales Kernmodell nur im Innenfeld. Keine Sättigung oder Entmagnetisierung.}
+
+% hysterese
+\Simulation{Hysterese und Weiß'sche Bezirke}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/07_hysterese/}
+{Neukurve, Hysterese, Remanenz und Koerzitivfeldstärke interpretieren.}
+{\item Wähle magnetisch weiches oder hartes Modellmaterial. Verändere H und beobachte die Ausrichtung der Weiß'schen Bezirke.
+\item Starte die automatische Hysterese; wechsle zwischen B-H- und M-H-Diagramm.
+\item Führe Entmagnetisierung mit abklingendem Wechselfeld aus.}
+{\item Skizziere Neukurve und Hystereseschleife. Markiere Sättigung, Remanenz und Koerzitivfeldstärke.
+\item Vergleiche beide Materialien anhand der Kurven; begründe Eignung für Elektromagnet bzw. Permanentmagnet.
+\item Erkläre anhand der Bezirke das abklingende Wechselfeld.}
+{Vergangene Magnetisierung beeinflusst den Zustand. Weiches Material besitzt im Modell eine kleinere Koerzitivfeldstärke; $B=\mu_0(H+M)$.}
+{Didaktisches Ensemble bistabiler Bezirke, keine reale Domänenwanddynamik oder materialspezifische Messkurve.}
+
+% elektrisches-laengsfeld
+\Simulation{Geladene Teilchen im elektrischen Längsfeld}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/08_elektrisches_laengsfeld/}
+{Beschleunigung, Abbremsen und Umkehr geladener Teilchen im Längsfeld untersuchen.}
+{\item Wähle Elektron, Proton oder Alpha-Teilchen. Stelle Spannung, Abstand und Anfangsgeschwindigkeit ein.
+\item Verschiebe die Startposition innerhalb der Platten, starte die Bewegung; schalte Feld-, Kraft- und Geschwindigkeitsvektoren ein.
+\item Vergleiche Orts-, Geschwindigkeits- und weitere Diagramme.}
+{\item Sage voraus, welche Spannungspolung ein Elektron nach rechts beschleunigt.
+\item Wähle eine abbremsende Polung und untersuche, ob eine Umkehr vor Plattenkontakt stattfindet.
+\item Vergleiche Beschleunigungen für zwei Teilchenarten bei gleicher Feldstärke; begründe mit q/m.}
+{$a=qU/(md)$ in der Modellkonvention; $\Delta E_{\mathrm{kin}}=q(\varphi_1-\varphi_2)$.}
+{Homogenes Feld, klassische Mechanik; Plattenkontakt beendet Bewegung, Randfelder fehlen. Zeitlupe.}
+
+% elektrisches-querfeld
+\Simulation{Geladene Teilchen im elektrischen Querfeld}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/09_elektrisches_querfeld/}
+{Teilchenablenkung im elektrischen Querfeld und feldfreien Bereich unterscheiden.}
+{\item Wähle Teilchenart, Spannung, Plattengeometrie, Startposition, Eintrittswinkel und Geschwindigkeit.
+\item Starte die Bewegung, blende Bahn und Vektoren ein; betrachte Austritt und Schirmposition.
+\item Vergleiche die synchronisierten Diagramme beim Durchflug.}
+{\item Untersuche bei horizontalem Eintritt die Bahn im Feld und nach Austritt.
+\item Verdopple U oder Eintrittsgeschwindigkeit separat; vergleiche die Ablenkung, sofern kein Plattenkontakt auftritt.
+\item Vergleiche entgegengesetzte Ladungen und begründe die Ablenkrichtung.}
+{Im Feld gilt $a_y=qE_y/m$ bei konstantem $v_x$ (keine elektrische Kraft in x-Richtung); außerhalb geradlinig gleichförmige Bewegung.}
+{Homogenes Feld innerhalb, außerhalb feldfrei; Randfelder fehlen. Bei Plattenkollision kein Schirmtreffer.}
+
+% braunsche-roehre
+\Simulation{Braun'sche Röhre}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/10_braunsche_roehre/}
+{Elektronenbeschleunigung, zweiachsige Ablenkung und Lissajous-Figuren untersuchen.}
+{\item Wähle Gleichspannung, vertikale Wechselspannung oder Lissajous-Modus und Seiten-, Drauf- oder 3D-Ansicht.
+\item Verändere Beschleunigungsspannung, Ablenkspannungen, Frequenzen und Phase. Schalte die Ablenkspannungen einzeln ein oder aus.
+\item Beobachte Leuchtschirm und Spur; lösche die Spur bei neuer Einstellung oder zeige die vollständige Figur.}
+{\item Miss die Schirmablenkung bei verschiedenen Ablenkspannungen und zwei Beschleunigungsspannungen.
+\item Vergleiche unabhängige x- und y-Ablenkungen.
+\item Erzeuge bei gleichem Frequenzverhältnis zunächst eine Gerade und danach eine Ellipse; untersuche anschließend das Verhältnis 1:2.}
+{Ablenkung wächst im Idealmodell mit Ablenkspannung und sinkt mit Beschleunigungsspannung. Frequenzverhältnis und Phase bestimmen die Lissajous-Figur.}
+{Homogene Felder, keine Raumladung/Randfelder. Spannung während eines Durchflugs als konstant angenommen.}
+
+% kreis-schraubenbahnen
+\Simulation{Kreis- und Schraubenbahnen}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/11_kreis_schraubenbahnen/}
+{Kreis-, Geraden- und Schraubenbahnen im Magnetfeld erklären.}
+{\item Wähle Teilchenart und verändere B, v und Eintrittswinkel. Nutze Schnellwahl 0\ensuremath{^\circ}, 90\ensuremath{^\circ}, 180\ensuremath{^\circ}.
+\item Drehe die 3D-Bahn; vergleiche Querschnitt und Seitenprojektion. Schalte Geschwindigkeitskomponenten und Kraft ein.
+\item Lies Radius, Umlaufdauer und Ganghöhe ab.}
+{\item Vergleiche die drei Schnellwahlwinkel und einen schrägen Eintritt.
+\item Verdopple v bzw. B und untersuche den Radius bei festem Winkel.
+\item Prüfe, wie sich Ganghöhe und Umlaufdauer mit dem Eintrittswinkel ändern.}
+{$r=mv\sin\alpha/(|q|B)$, $T=2\pi m/(|q|B)$, Ganghöhe $h=v\cos\alpha\,T$ mit Vorzeichen zur Feldachse.}
+{Homogenes Magnetfeld, klassische Mechanik; Pfeile schematisch. Bei parallelem Eintritt keine Kreisbewegung.}
+
+% fadenstrahlrohr
+\Simulation{Fadenstrahlrohr und spezifische Elektronenladung}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/12_fadenstrahlrohr/}
+{Spezifische Elektronenladung durch Radiusmessung und linearisierte Diagramme bestimmen.}
+{\item Wähle $U_{B}$ und Spulenstrom; stelle den konstanten Parameter vor dem Messmodus ein.
+\item Passe den gelben Radiusmesskreis an die grüne Bahn an, ziehe am Messkreis oder stelle $r_{m}$ ein. Nimm Messwert auf.
+\item Wiederhole und wähle passendes Diagramm: $U_{B}$ gegen $r_{m}$\ensuremath{^2}, $|I|$ gegen 1/$r_{m}$ oder $U_{B}$ gegen $(Br_m)^2$. Schalte Ausgleichsgerade und Ergebnis ein.}
+{\item Nimm eine Messreihe bei festem Spulenstrom mit mindestens fünf sichtbaren Bahnen auf.
+\item Untersuche bei fester Spannung den Zusammenhang zwischen $|I|$ und 1/$r_{m}$.
+\item Bestimme $|e|$/$m_{e}$ aus einer geeigneten Steigung; vergleiche mit Sollwert und diskutiere Ableseabweichungen.}
+{$|e|/m_e=2U_B/(B^2r^2)$. Beim Helmholtzpaar ist B proportional zu I.}
+{Idealisiertes Spulenpaar und homogenes Feld; Radiusablesung manuell. CSV-Export ist vorhanden, aber nicht erforderlich.}
+
+% magnetische-flasche
+\Simulation{Magnetische Flasche}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/13_magnetische_flasche/}
+{Magnetische Spiegelung und Bedingungen für Teilcheneinschluss erklären.}
+{\item Wähle Teilchenart. Stelle $B_{min}$, Spiegelverhältnis, Geschwindigkeit und Eintrittswinkel ein.
+\item Nutze Schnellwahl 0\ensuremath{^\circ}, kritischer Winkel oder 90\ensuremath{^\circ}; drehe die 3D-Bahn und beobachte die Seitenprojektion.
+\item Wechsle vom Feldprofil zur Energieaufteilung, blende Führungszentrum ein.}
+{\item Untersuche je einen Winkel unter und über dem kritischen Winkel.
+\item Erhöhe das Spiegelverhältnis und vergleiche den kritischen Winkel.
+\item Begründe anhand der Energieanteile die Umkehr trotz unveränderter Gesamtenergie.}
+{$\sin^2\alpha_{\mathrm{krit}}=B_{\min}/B_{\max}$; bei ausreichendem Winkel erfolgt Spiegelung. Magnetkraft verrichtet keine Arbeit.}
+{Adiabatisches Führungszentrenmodell mit rekonstruierter Gyrobahn; keine exakte Lorentzbahn, nicht beliebig schnell veränderliches Feld.}
+
+% wien-filter
+\Simulation{Wien'sches Filter}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/14_wien_filter/}
+{Bedingung der Geschwindigkeitsselektion bei gekreuzten Feldern herleiten.}
+{\item Wähle Elektron, Proton oder Alpha-Teilchen. Stelle $E_{y}$, $B_{z}$ und Eintrittsgeschwindigkeit ein.
+\item Blende elektrische Kraft, Lorentzkraft und Resultierende ein. Starte die Bahn, optional als Teilchenstrahl.
+\item Nutze die Schaltfläche $v_{0}$=E/B bei geeigneter Feldorientierung; vergleiche Kraftdiagramm und Austrittsblende.}
+{\item Bestimme bei gleichgerichteten Vorzeichen von $E_{y}$ und $B_{z}$ die Geschwindigkeit ohne Ablenkung.
+\item Untersuche schnellere und langsamere Teilchen; begründe das Vorzeichen der Ablenkung.
+\item Wechsle die Teilchenart bei gleicher Geschwindigkeit und erkläre die Unabhängigkeit der Ideal-Selektion von Masse und Ladungsbetrag.}
+{Bei entgegengesetzten Kräften $|q|E=|q|vB$, daher $v=E/B$ für positive geeignete Beträge. Bei q-Wechsel kehren beide Kräfte um.}
+{Homogene scharf begrenzte Felder, idealisierte Blende; keine Randfelder.}
+
+% massenspektrometer
+\Simulation{Massenspektrometer}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/15_massenspektrometer/}
+{Geschwindigkeitsselektion und massenabhängige magnetische Ablenkung kombinieren.}
+{\item Wähle Probe (Neon, Magnesium, Chlor oder unbekannt), Ladungszustand und Betriebsart. Stelle E, Filter-B, Ablenk-B und Beschleunigungsspannung ein.
+\item Betrachte Filterdetail und Detektorsignale. Auto-Zoom und Messlinie nutzen; Messlinie an einem Signal platzieren.
+\item Nimm Messwerte auf und blende Massenzahlen bei Bedarf aus; CSV ist optional.}
+{\item Untersuche ein Gemisch und identifiziere die getrennten Signale.
+\item Miss für ein gut selektiertes Ion den Detektorabstand und berechne Masse aus q, $B_{A}$ und E/$B_{F}$.
+\item Vergleiche einfach und zweifach positiv geladene Ionen sowie eine Änderung des Ablenkfelds.}
+{$v=E/B_F$, $r=mv/(|q|B_A)$; beim Halbkreis $d_m=2r$. Größere Masse bei gleichem q und v bedeutet größeren Radius.}
+{Halbkreisnäherung; bei schrägem Austritt ist die Massenbestimmung näherungsweise. Signalhöhen schematisch.}
+
+% zyklotron
+\Simulation{Zyklotron}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/16_zyklotron/}
+{Resonante wiederholte Teilchenbeschleunigung und wachsenden Bahnradius erklären.}
+{\item Wähle Proton, Deuteron oder Alpha-Teilchen. Stelle B, Spaltspannung, Frequenz und Phase ein.
+\item Nutze Resonanzfrequenz einstellen, Ein Halbumlauf oder Animation. Verändere Tempo und blende Innen-Zoom ein.
+\item Vergleiche Energie-, Geschwindigkeits- und Radiusdiagramm mit Spaltspannung und Durchgangsmarkierungen.}
+{\item Bestimme den Energiezuwachs je beschleunigendem Spaltdurchgang.
+\item Verändere Frequenz oder Phase gegenüber Resonanz und erkläre Abbremsungen bzw. gestoppte Durchgänge.
+\item Vergleiche Resonanzfrequenzen bei zwei Teilchenarten und begründe die tangentiale Auskopplung.}
+{$f_{\mathrm{res}}=|q|B/(2\pi m)$, $r=mv/(|q|B)$, beim beschleunigenden Durchgang $\Delta E_{\mathrm{kin}}=|q|U$ für die momentane passende Spannung.}
+{Klassisches Modell, ideal schmaler Spalt, feste Injektionsenergie; feldfreie Tangente zur Auskopplung, keine relativistische Frequenzverschiebung.}
+
+% experimentierbaukasten
+\Simulation{Experimentierbaukasten -- Teilchen in Feldern}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/17_experimentierbaukasten/}
+{Eigene Feldanordnungen entwerfen, vorhersagen, simulieren und bewerten.}
+{\item Wähle eine Vorlage oder freien Versuch. Mit Neues Feld Feldart, Stärke und Richtung setzen; Bereich zeichnen, verschieben oder bearbeiten.
+\item Stelle Teilchenart, Startposition, Geschwindigkeit, Winkel und maximale Simulationszeit ein. Berechnen/Start; Wiedergabedauer passend wählen.
+\item Untersuche Bahn, Kraftvektoren sowie v-, a- oder Energie-Diagramm; Anordnung bei Bedarf als JSON speichern.}
+{\item Entwerfe eine elektrische Ablenkung und sage die Richtung vor Berechnung voraus.
+\item Kombiniere gekreuzte E- und B-Felder für geradlinigen Durchflug und begründe die Einstellung.
+\item Entwirf eine Anordnung mit zwei getrennten Feldbereichen, protokolliere Parameter und erkläre Bahn und Energieänderung.}
+{$\vec F=q(\vec E+\vec v\times\vec B)$; Magnetfeld ändert bei alleiniger Wirkung nicht die kinetische Energie.}
+{Klassische 2D-Näherung mit numerischem Boris-Integrator, scharfe Feldgrenzen, maximal drei Feldbereiche.}
+
+% feldueberlagerung
+\Simulation{Überlagerung magnetischer Felder}
+{https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/18_feldueberlagerung/}
+{Magnetische Einzelfelder vektoriell zum Gesamtfeld addieren.}
+{\item Wähle Vorlage oder freien Versuch. Wähle Leiter, Stabmagnet oder homogenes Feld; stelle Position, Stärke und Richtung ein und aktiviere Quellen.
+\item Verschiebe die Messsonde; wähle Pfeilkette oder Parallelogramm, blende Einzelfeldlinien und Gesamtfeldpfeile nach Bedarf ein.
+\item Blende die Resultierende für eigene Konstruktionen aus und Neutralpunkte für den Vergleich ein.}
+{\item Konstruiere an einer Sonde die Summe zweier Feldvektoren und prüfe das Ergebnis.
+\item Vergleiche zwei gleichgerichtete bzw. gegenläufige Leiterströme in der Mitte.
+\item Kombiniere Leiter und homogenes Feld; suche einen Neutralpunkt und begründe seine Lage.}
+{$\vec B_{\mathrm{ges}}=\sum_i\vec B_i$; bei einem Neutralpunkt kompensieren sich die Einzelfelder vektoriell.}
+{Ersatzpolmodell außerhalb des Stabmagneten, logarithmisch komprimiertes Pfeilfeld; numerische Neutralpunktsuche möglicherweise unvollständig.}
+
+\end{document}
