@@ -284,6 +284,26 @@
       "qr_url": "assets/qr/coulomb-feld-kraft.svg"
     },
     {
+      "id": "elektrische-feldueberlagerung",
+      "titel": "Überlagerung elektrischer Felder",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Zwei bis vier bewegliche Punktladungen, Messsonde, maßstäbliche Einzelvektoren und Vektorsumme, Pfeilkette, Parallelogramm und Neutralpunkte.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/16_feldueberlagerung/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Python und HTML implementiert; 9 Python-Testgruppen, 400 Python/HTML-Vektorvergleichsfälle, 105 Neutralpunkt-Konfigurationen und simulierte DOM-Bedienprüfung bestanden; HTML-Praxistest offen",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/16_feldueberlagerung/feldueberlagerung.py",
+      "qr_url": "assets/qr/elektrische-feldueberlagerung.svg"
+    },
+    {
       "id": "magnetfelder",
       "titel": "Magnetfelder und Feldlinien",
       "thema": "Elektrische und magnetische Felder",
