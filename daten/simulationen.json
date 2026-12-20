@@ -244,6 +244,26 @@
       "qr_url": "assets/qr/kondensatorkraft-spannungswaage.svg"
     },
     {
+      "id": "millikan",
+      "titel": "Millikan-Versuch – Bestimmung der Elementarladung",
+      "thema": "Elektrische und magnetische Felder",
+      "beschreibung": "Öltröpfchen im elektrischen Feld, Stokes-Reibung und Auftrieb, Sinkgeschwindigkeit und Schwebezustand, Radius- und Ladungsbestimmung sowie Messreihe zur Ladungsquantelung.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Elektrisches_Feld",
+      "html_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/14_millikan/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "6 Python-Testgruppen, 400 Python/HTML-Vergleichsfälle, 8 Eingabetests, Plattenkontakt und simulierte DOM-Bedienprüfung bestanden.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/14_millikan/millikan.py",
+      "qr_url": "assets/qr/millikan.svg"
+    },
+    {
       "id": "magnetfelder",
       "titel": "Magnetfelder und Feldlinien",
       "thema": "Elektrische und magnetische Felder",
