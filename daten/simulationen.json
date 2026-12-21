@@ -784,6 +784,26 @@
       "qr_url": "assets/qr/induktion-fallender-magnet.svg"
     },
     {
+      "id": "induktion-lenzsche-regel",
+      "titel": "Lenz’sche Regel",
+      "thema": "Induktion",
+      "beschreibung": "Leiterstab auf Schienen und Magnet vor der Spule; offener und geschlossener Stromkreis, magnetische Gegenwirkung und Energiebilanz.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Induktion",
+      "html_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/05_lenzsche_regel/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Induktionsspannung oder Geschwindigkeit, Strom und Bremskraft; Strom- und Feldrichtungen; Selbstinduktion vernachlässigt.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/05_lenzsche_regel/lenzsche_regel.py",
+      "qr_url": "assets/qr/induktion-lenzsche-regel.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
