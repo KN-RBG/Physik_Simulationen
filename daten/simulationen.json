@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "stand": "2026-12-20",
+  "stand": "2026-12-21",
   "hinweis": "Bestehende Physik-Simulationen sind derzeit G8 zugeordnet. Die Kursstufe wird einheitlich als „Kursstufe JG1/JG2“ geführt, ohne Trennung nach Jahrgangsstufen. Fachfremde Projekte bleiben ausgeblendet und ohne Zuordnung.",
   "simulationen": [
     {
@@ -702,6 +702,26 @@
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/18_feldueberlagerung/feldueberlagerung.py",
       "qr_url": "assets/qr/feldueberlagerung.svg"
+    },
+    {
+      "id": "induktion-leiterbewegung",
+      "titel": "Induktion durch Leiterbewegung",
+      "thema": "Induktion",
+      "beschreibung": "Bewegter Leiterstab und Leiterschleife, gleichförmige und beschleunigte Bewegung, synchroner Aufbau von Flächen- und Spannungsdiagrammen.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Induktion",
+      "html_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/01_induktion_leiterbewegung/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Leiterstab auf Schienen, einstellbare konstante Beschleunigung der Leiterschleife; Diagramme bauen sich während der Bewegung auf.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/01_induktion_leiterbewegung/induktion_leiterbewegung.py",
+      "qr_url": "assets/qr/induktion-leiterbewegung.svg"
     },
     {
       "id": "wellenueberlagerung",

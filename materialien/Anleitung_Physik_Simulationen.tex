@@ -49,9 +49,9 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{3mm}
 {\LARGE Handbuch für Unterricht und Selbststudium}\par
 \vspace{10mm}
-{\large Elektrisches Feld und Magnetfeld}\par
+{\large Elektrisches Feld, Magnetfeld und Induktion}\par
 \vspace{4mm}
-Stand: 20. Dezember 2026 \ensuremath{\cdot} 35 Simulationen\par
+Stand: 21. Dezember 2026 \ensuremath{\cdot} 36 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -532,5 +532,22 @@ Bei Abhängigkeitsuntersuchungen möglichst nur eine Größe ändern, andere kon
 \item Kombiniere Leiter und homogenes Feld; suche einen Neutralpunkt und begründe seine Lage.}
 {$\vec B_{\mathrm{ges}}=\sum_i\vec B_i$; bei einem Neutralpunkt kompensieren sich die Einzelfelder vektoriell.}
 {Ersatzpolmodell außerhalb des Stabmagneten, logarithmisch komprimiertes Pfeilfeld; numerische Neutralpunktsuche möglicherweise unvollständig.}
+
+\clearpage
+\section{Elektromagnetische Induktion}
+\chapterstarttrue
+Erste Simulation: Induktion durch Leiterbewegung.
+
+\Simulation{Induktion durch Leiterbewegung}
+{https://kn-rbg.github.io/Physik_Induktion/simulationen/01_induktion_leiterbewegung/simulation.html}
+{Bewegungsinduktion am Leiterstab und Zusammenhang zwischen Änderung der vom Magnetfeld durchsetzten Fläche und Induktionsspannung untersuchen.}
+{\item Wähle bewegten Leiter. Stelle Flussdichte, Leiterlänge und Geschwindigkeit ein. Starte die Bewegung auf den Schienen; vergleiche Ladungstrennung, Kräfte und Abhängigkeitsdiagramme.
+\item Wähle Leiterschleife. Stelle Windungszahl, Geometrie und Geschwindigkeit ein; wähle gleichförmige oder gleichmäßig beschleunigte Bewegung.
+\item Starte den Versuch. Flächen- und Spannungsdiagramm bauen sich bis zur aktuellen Zeit auf. Pausiere oder ziehe die Zeitmarke, um Werte abzulesen.}
+{\item Untersuche am Leiterstab den Einfluss von $B$, $d$ und $v$. Kehre Bewegungs- oder Feldrichtung um und erkläre die Polung.
+\item Vergleiche Ein- und Austauchen sowie Bewegung einer vollständig im Feld befindlichen Schleife. Bestimme aus dem Flächendiagramm die Änderungsrate und berechne die Induktionsspannung.
+\item Untersuche bei konstanter Beschleunigung den Zusammenhang zwischen momentaner Geschwindigkeit, Steigung des Flächendiagramms und Spannung. Vergleiche die Kurven mit gleichförmiger Bewegung.}
+{$|U_{\mathrm{ind}}|=|B|d|v|$ beim senkrecht bewegten Stab. Bei der Schleife gilt in der gewählten Messkonvention $U_{\mathrm{ind}}=nB\,\mathrm d A_{\mathrm S}/\mathrm dt$. Bei gleichförmiger Bewegung entstehen Rechteckimpulse; bei konstanter Beschleunigung ändert sich die Spannung während des Eintauchens und Austauchens linear.}
+{Homogenes Feld mit scharfen Grenzen, ideales Voltmeter, keine Selbstinduktion oder mechanische Rückwirkung. Die gemessene Polung ist durch die dargestellten Anschlüsse definiert.}
 
 \end{document}
