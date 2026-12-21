@@ -744,6 +744,26 @@
       "qr_url": "assets/qr/induktion-flussdichteaenderung.svg"
     },
     {
+      "id": "induktion-magnetischer-fluss",
+      "titel": "Magnetischer Fluss und allgemeines Induktionsgesetz",
+      "thema": "Induktion",
+      "beschreibung": "Einzelne und kombinierte Änderung von Flussdichte, Fläche und Spulenwinkel; Kompensation bei konstantem Fluss.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Induktion",
+      "html_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/03_magnetischer_fluss/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Vier synchron aufgebaute Diagramme; magnetischer Fluss als Messwert, einzeln einblendbare Spannungsbeiträge.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/03_magnetischer_fluss/magnetischer_fluss.py",
+      "qr_url": "assets/qr/induktion-magnetischer-fluss.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
@@ -994,3 +1014,4 @@
     }
   ]
 }
+

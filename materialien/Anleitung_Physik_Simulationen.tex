@@ -51,7 +51,7 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{10mm}
 {\large Elektrisches Feld, Magnetfeld und Induktion}\par
 \vspace{4mm}
-Stand: 21. Dezember 2026 \ensuremath{\cdot} 36 Simulationen\par
+Stand: 21. Dezember 2026 \ensuremath{\cdot} 37 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -536,7 +536,7 @@ Bei Abhängigkeitsuntersuchungen möglichst nur eine Größe ändern, andere kon
 \clearpage
 \section{Elektromagnetische Induktion}
 \chapterstarttrue
-Simulationen zur Bewegungsinduktion und zur zeitlichen Flussdichteänderung.
+Simulationen zu Bewegungsinduktion, Flussdichteänderung und allgemeinem Induktionsgesetz.
 
 \Simulation{Induktion durch Leiterbewegung}
 {https://kn-rbg.github.io/Physik_Induktion/simulationen/01_induktion_leiterbewegung/simulation.html}
@@ -564,4 +564,19 @@ Simulationen zur Bewegungsinduktion und zur zeitlichen Flussdichteänderung.
 {$B=\mu_0\mu_r n_{\mathrm{err}} I_{\mathrm{err}}/l_{\mathrm{err}}$. In der gewählten Messkonvention gilt $U_{\mathrm{ind}}=n_{\mathrm{ind}}A\,\mathrm d B/\mathrm dt$. Bei linearer Rampe ist die Spannung konstant, bei konstanter Flussdichte null. Die Polung hängt vom Vorzeichen der Änderungsrate ab.}
 {Ideale lange Erregerspule, homogenes Innenfeld und lineare Permeabilität; ideales Voltmeter, keine Selbstinduktion oder Rückwirkung.}
 
+
+% induktion-magnetischer-fluss
+\Simulation{Magnetischer Fluss und allgemeines Induktionsgesetz}
+{https://kn-rbg.github.io/Physik_Induktion/simulationen/03_magnetischer_fluss/simulation.html}
+{Die Änderung des magnetischen Flusses als gemeinsame Ursache der Induktion verstehen und die Beiträge von Flussdichte, Fläche und Winkel unterscheiden.}
+{\item Wähle eine Vorlage oder stelle die Verläufe von $B$, $A$ und $\alpha$ individuell ein. $\alpha$ ist der Winkel zwischen Flächennormale und Feld.
+\item Starte oder pausiere den Versuch. Die vier Diagramme bauen sich synchron auf; der magnetische Fluss steht als Momentanwert in der Tabelle.
+\item Blende die Einzelbeiträge zur Induktionsspannung ein. Mit Umschalt-Klick im Diagramm wird der Intervallbeginn gesetzt; Mittelwerte lassen sich optional anzeigen.}
+{\item Vergleiche die Fälle, in denen sich nur $B$ oder nur $A$ ändert, mit der gleichzeitigen Änderung. Erkläre die Beiträge anhand der Produktregel.
+\item Wähle die Vorlage mit konstantem Fluss und erkläre, weshalb $U_{\mathrm{ind}}=0$ trotz veränderlicher Größen gilt.
+\item Drehe die Spule bei konstantem $B$ und $A$. Vergleiche Fluss und Spannung bei $\alpha=0^\circ$, $90^\circ$ und $180^\circ$.}
+{$\Phi=BA\cos\alpha$; in der Messkonvention vor der Lenz'schen Regel gilt $U_{\mathrm{ind}}=n\,\mathrm d\Phi/\mathrm dt$. Bei gleichzeitigen Änderungen addieren sich die Beiträge $nA\cos\alpha\,\dot B$, $nB\cos\alpha\,\dot A$ und $-nBA\sin\alpha\,\dot\alpha$ (Winkelableitung im Bogenmaß). Bei konstantem Fluss kompensieren sich die Beiträge.}
+{Homogenes Feld, vollständig durchsetzte ideale Spulenfläche, keine Selbstinduktion oder Rückwirkung. Seitenansicht und Feldliniendichte dienen der Veranschaulichung.}
+
 \end{document}
+
