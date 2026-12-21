@@ -536,7 +536,7 @@ Bei Abhängigkeitsuntersuchungen möglichst nur eine Größe ändern, andere kon
 \clearpage
 \section{Elektromagnetische Induktion}
 \chapterstarttrue
-Erste Simulation: Induktion durch Leiterbewegung.
+Simulationen zur Bewegungsinduktion und zur zeitlichen Flussdichteänderung.
 
 \Simulation{Induktion durch Leiterbewegung}
 {https://kn-rbg.github.io/Physik_Induktion/simulationen/01_induktion_leiterbewegung/simulation.html}
@@ -549,5 +549,19 @@ Erste Simulation: Induktion durch Leiterbewegung.
 \item Untersuche bei konstanter Beschleunigung den Zusammenhang zwischen momentaner Geschwindigkeit, Steigung des Flächendiagramms und Spannung. Vergleiche die Kurven mit gleichförmiger Bewegung.}
 {$|U_{\mathrm{ind}}|=|B|d|v|$ beim senkrecht bewegten Stab. Bei der Schleife gilt in der gewählten Messkonvention $U_{\mathrm{ind}}=nB\,\mathrm d A_{\mathrm S}/\mathrm dt$. Bei gleichförmiger Bewegung entstehen Rechteckimpulse; bei konstanter Beschleunigung ändert sich die Spannung während des Eintauchens und Austauchens linear.}
 {Homogenes Feld mit scharfen Grenzen, ideales Voltmeter, keine Selbstinduktion oder mechanische Rückwirkung. Die gemessene Polung ist durch die dargestellten Anschlüsse definiert.}
+
+
+% induktion-flussdichteaenderung
+\Simulation{Induktion durch Flussdichteänderung}
+{https://kn-rbg.github.io/Physik_Induktion/simulationen/02_induktion_flussdichteaenderung/simulation.html}
+{Den Zusammenhang zwischen Erregerstrom, magnetischer Flussdichte und Induktionsspannung untersuchen.}
+{\item Wähle die lineare Stromrampe. Stelle Anfangs- und Endstrom, Rampendauer sowie Windungszahlen, Spulenlänge, Permeabilität und Spulenfläche ein.
+\item Starte die Wiedergabe: Die drei Diagramme bauen sich synchron auf. Pausiere oder stelle den Messzeitpunkt direkt ein.
+\item Blende Sekante und Steigungsdreieck ein; Umschalt-Klick im Diagramm setzt den Intervallbeginn. Bei der Rampe bleibt das Dreieck auf den Änderungsabschnitt beschränkt. Vergleiche auch andere Stromverläufe und die Tangente.}
+{\item Vergleiche die Haltephasen mit der Stromrampe. Erkläre, weshalb bei konstantem Magnetfeld keine Induktionsspannung gemessen wird.
+\item Halbiere die Rampendauer bei gleicher Stromänderung. Bestimme $\Delta I_{\mathrm{err}}/\Delta t$ mit dem Steigungsdreieck und vergleiche die Induktionsspannung.
+\item Verändere Windungszahl und Fläche der Induktionsspule jeweils einzeln; formuliere die Proportionalitäten. Untersuche anschließend die Polungsumkehr bei fallendem Strom.}
+{$B=\mu_0\mu_r n_{\mathrm{err}} I_{\mathrm{err}}/l_{\mathrm{err}}$. In der gewählten Messkonvention gilt $U_{\mathrm{ind}}=n_{\mathrm{ind}}A\,\mathrm d B/\mathrm dt$. Bei linearer Rampe ist die Spannung konstant, bei konstanter Flussdichte null. Die Polung hängt vom Vorzeichen der Änderungsrate ab.}
+{Ideale lange Erregerspule, homogenes Innenfeld und lineare Permeabilität; ideales Voltmeter, keine Selbstinduktion oder Rückwirkung.}
 
 \end{document}

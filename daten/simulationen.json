@@ -724,6 +724,26 @@
       "qr_url": "assets/qr/induktion-leiterbewegung.svg"
     },
     {
+      "id": "induktion-flussdichteaenderung",
+      "titel": "Induktion durch Flussdichteänderung",
+      "thema": "Induktion",
+      "beschreibung": "Erreger- und Induktionsspule, verschiedene Stromverläufe, synchroner Aufbau der Strom-, Feld- und Spannungsdiagramme.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Induktion",
+      "html_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/02_induktion_flussdichteaenderung/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Steigungsdreieck auf den Änderungsabschnitt der linearen Stromrampe begrenzt; direkte Zahleneingabe, Sekante und Tangente.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/02_induktion_flussdichteaenderung/induktion_flussdichteaenderung.py",
+      "qr_url": "assets/qr/induktion-flussdichteaenderung.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
