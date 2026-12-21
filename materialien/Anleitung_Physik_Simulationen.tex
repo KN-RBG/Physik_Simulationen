@@ -51,7 +51,7 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{10mm}
 {\large Elektrisches Feld, Magnetfeld und Induktion}\par
 \vspace{4mm}
-Stand: 21. Dezember 2026 \ensuremath{\cdot} 37 Simulationen\par
+Stand: 21. Dezember 2026 \ensuremath{\cdot} 38 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -578,5 +578,20 @@ Simulationen zu Bewegungsinduktion, Flussdichteänderung und allgemeinem Indukti
 {$\Phi=BA\cos\alpha$; in der Messkonvention vor der Lenz'schen Regel gilt $U_{\mathrm{ind}}=n\,\mathrm d\Phi/\mathrm dt$. Bei gleichzeitigen Änderungen addieren sich die Beiträge $nA\cos\alpha\,\dot B$, $nB\cos\alpha\,\dot A$ und $-nBA\sin\alpha\,\dot\alpha$ (Winkelableitung im Bogenmaß). Bei konstantem Fluss kompensieren sich die Beiträge.}
 {Homogenes Feld, vollständig durchsetzte ideale Spulenfläche, keine Selbstinduktion oder Rückwirkung. Seitenansicht und Feldliniendichte dienen der Veranschaulichung.}
 
+
+% induktion-fallender-magnet
+\Simulation{Fallender Magnet durch eine Spule}
+{https://kn-rbg.github.io/Physik_Induktion/simulationen/04_fallender_magnet/simulation.html}
+{Induktionsspannung beim Durchgang eines Stabmagneten durch eine Spule untersuchen; den Einfluss der Geschwindigkeit und der Wicklungsrichtung verstehen.}
+{\item Wähle Einzelspule oder Doppelspule (gleich- oder gegensinnig). Stelle Startabstand, Magnetpolung, Magnet- und Spulenparameter ein.
+\item Wähle freien Fall oder konstante Geschwindigkeit. Starte die Wiedergabe in Zeitlupe; die Diagramme für Geschwindigkeit und Induktionsspannung bauen sich synchron auf.
+\item Pausiere oder ziehe die Zeitmarke und lies Momentan- und Extremwerte ab. Bei der Doppelspule blende die beiden Einzelspannungen ein.}
+{\item Vergleiche bei der Einzelspule die beiden Spannungsspitzen im freien Fall und bei konstanter Geschwindigkeit. Erkläre die Unterschiede anhand der Änderungsrate des Flusses.
+\item Kehre die Magnetpolung um. Vergleiche Vorzeichen und Beträge der Spannungen.
+\item Vergleiche die gleich- und gegensinnig gewickelte Doppelspule bei gleichem Spulenabstand. Erkläre die Gesamtspannung aus den Einzelspannungen und variiere den Spulenabstand.}
+{In der Messkonvention vor der Lenz'schen Regel gilt $U_{\mathrm{ind}}=n\,\mathrm d\Phi/\mathrm dt=n v\,\mathrm d\Phi/\mathrm dz$. Beim Durchgang durch die Spulenmitte wechselt die Änderungsrate ihr Vorzeichen. Beim freien Fall ist der zweite Spannungsimpuls betragsmäßig größer, bei konstanter Geschwindigkeit sind die beiden Spitzen gleich groß. Die Einzelspannungen addieren sich mit ihrem jeweiligen Wicklungsvorzeichen.}
+{Koaxiale Bewegung eines schlanken, axial dipolmodellierten Magneten; endlich lange Spulen mit gleichmäßig verteilten Windungen. Ideales Voltmeter, keine Selbstinduktion, mechanische Rückwirkung oder Luftreibung; Querabmessungen schematisch.}
+
 \end{document}
+
 

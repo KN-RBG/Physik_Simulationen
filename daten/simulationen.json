@@ -764,6 +764,26 @@
       "qr_url": "assets/qr/induktion-magnetischer-fluss.svg"
     },
     {
+      "id": "induktion-fallender-magnet",
+      "titel": "Fallender Magnet durch eine Spule",
+      "thema": "Induktion",
+      "beschreibung": "Freier Fall oder gleichförmige Bewegung durch Einzelspule und gleich- bzw. gegensinnig gewickelte Doppelspule.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Induktion",
+      "html_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/04_fallender_magnet/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Spulen- und Magnetparameter, Polaritätswechsel, synchroner Aufbau der Geschwindigkeits- und Spannungsdiagramme.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/04_fallender_magnet/fallender_magnet.py",
+      "qr_url": "assets/qr/induktion-fallender-magnet.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
