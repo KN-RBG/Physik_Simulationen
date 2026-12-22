@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "stand": "2026-12-21",
+  "stand": "2026-12-22",
   "hinweis": "Bestehende Physik-Simulationen sind derzeit G8 zugeordnet. Die Kursstufe wird einheitlich als „Kursstufe JG1/JG2“ geführt, ohne Trennung nach Jahrgangsstufen. Fachfremde Projekte bleiben ausgeblendet und ohne Zuordnung.",
   "simulationen": [
     {
@@ -804,6 +804,26 @@
       "qr_url": "assets/qr/induktion-lenzsche-regel.svg"
     },
     {
+      "id": "induktion-wirbelstrombremse",
+      "titel": "Wirbelstrombremse und Waltenhofen’sches Pendel",
+      "thema": "Induktion",
+      "beschreibung": "Freie geradlinige Bewegung und Pendel im begrenzten Magnetfeld; massive und geschlitzte Platte im direkten Vergleich.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Induktion",
+      "html_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/06_wirbelstrombremse/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Bremskraft, Geschwindigkeit, Joule-Wärme und Energiebilanz; Ersatzschleifenmodell; keine vorgegebene konstante Geschwindigkeit.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/06_wirbelstrombremse/wirbelstrombremse.py",
+      "qr_url": "assets/qr/induktion-wirbelstrombremse.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
@@ -1054,4 +1074,3 @@
     }
   ]
 }
-
