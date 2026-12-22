@@ -4,11 +4,16 @@
 Jede Simulation erhält **zwei Versionen**: Python (lokal) und HTML/CSS/JavaScript (direkt im Browser). Beide verwenden dieselben physikalischen Gleichungen, Anfangsbedingungen, Parameter, Einheiten und Vorzeichenkonventionen.
 
 ## Themenbereiche
-1. Elektrische und magnetische Felder
-2. Induktion
-3. Mechanische Schwingungen und Wellen
-4. Elektromagnetische Schwingungen und Wellen
-5. Atom- und Quantenphysik
+1. Elektrisches Feld
+2. Magnetisches Feld
+3. Induktion
+4. Mechanische Schwingungen
+5. Mechanische Wellen
+6. Elektromagnetische Schwingungen und Wellen
+7. Interferenz
+8. Atom- und Quantenphysik
+
+Die Kapitel Elektrisches Feld und Magnetisches Feld entsprechen den jeweiligen Fachrepositorien. Mechanische Schwingungen und mechanische Wellen werden als eigene Kapitel gepflegt.
 
 ## Benutzeroberfläche
 - Einfache, konsistente Beschriftungen auf Deutsch.
@@ -33,7 +38,7 @@ Die Portalseite ist ein Grundgerüst, kein Nachweis abgeschlossener Tests.
 ## Zuordnung und Katalog (ab November 2026)
 Die Datei `daten/simulationen.json` verwaltet jede Simulation einmalig. `thema` ist der fachliche Themenbereich; `klassenstufen` ist eine Liste aus 7, 8, 9, 10, JG1, JG2; `bildungsgaenge` eine unabhängige Liste aus G8 und G9. Solange die didaktische Zuordnung nicht geprüft wurde, bleiben die Listen leer und werden **nicht** automatisch erschlossen. `python_url` und `html_url` sind voneinander unabhängige Felder. Für bestehende GeoGebra-Prototypen dient `webprojekt_url` als Verweis, ohne eine geprüfte HTML-Version zu suggerieren.
 
-Neue Themen für die unteren Klassen können später ergänzt werden; die fünf beschlossenen Kursstufen-Themen bleiben bestehen.
+Neue Themen für die unteren Klassen können später ergänzt werden; die oben festgelegten Kursstufen-Themen bleiben bestehen.
 
 ## QR-Codes für Browser-Simulationen
 

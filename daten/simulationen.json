@@ -6,7 +6,7 @@
     {
       "id": "stromstaerke-ladung",
       "titel": "Stromstärke und Ladung",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Konstante, pulsierende, sinusförmige und frei einstellbare Ströme; Stromstärke- und Ladungsdiagramme, Integralflächen, Sekante, Tangente und Steigungsdreiecke.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -26,7 +26,7 @@
     {
       "id": "elektrische-feldlinien",
       "titel": "Elektrische Feldlinien",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Punktladungen, Plattenkondensator mit Randfeldern und Punktladung vor leitender Platte; elektrische Feldlinien und verschiebbare Feldsonde.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -46,7 +46,7 @@
     {
       "id": "leiter-influenz",
       "titel": "Leiter, Influenz und elektrische Abschirmung",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Faradayscher Käfig, leerer oder geladener Hohlraum, geerdeter und isolierter Leiter, Oberflächenladungsdichte, verschiebbare Feldsonde und Vergleich mit einem ohmschen Leiter.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -66,7 +66,7 @@
     {
       "id": "feldstaerke-kraftmessung",
       "titel": "Elektrische Feldstärke und Kraftmessung",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Geladene Pendelkugel im homogenen Feld und Randfeld, Kräfteparallelogramm, Kraft-Ladungs-Diagramm und Auslenkung mit Kleinwinkelnäherung.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -86,7 +86,7 @@
     {
       "id": "spannung-ueberfuehrungsarbeit",
       "titel": "Elektrische Spannung und Überführungsarbeit",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Überführungsarbeit und Feldarbeit auf drei vorgegebenen und einem frei definierbaren Weg mit Wegpunkten; angeschlossener und isolierter Plattenkondensator mit Spannungs-, Feldstärke- und Ladungsdiagrammen.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -106,7 +106,7 @@
     {
       "id": "potenzial-aequipotenzial",
       "titel": "Potenzial, Äquipotenziallinien und Potenzialsonden",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Flammensonde, Wasserwanne, Punktladungen und Dipole; frei verschiebbarer Bezugspunkt und zwei Potenzialsonden, Potenzialprofile, Äquipotenziallinien und drehbare 3D-Potenziallandschaft.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -126,7 +126,7 @@
     {
       "id": "potenziale-schaltungen",
       "titel": "Potenziale und Spannungen in Schaltungen",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Fünf Schaltungsmodelle mit umpolbaren Quellen, Schaltern und Widerständen, Multimeter (COM/V), frei wählbarem Massepunkt, alternativen Wegen und Potenzialdiagramm.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -146,7 +146,7 @@
     {
       "id": "flaechenladungsdichte",
       "titel": "Plattenkondensator – Ladung, Feldstärke und Kapazität",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Ladungslöffel, Zusammenhänge zwischen Ladung, Fläche, Spannung und Abstand; elektrische Feldkonstante sowie Kapazitätsvergleich von bis zu drei Plattenkondensatoren im Q-U-Diagramm.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -166,7 +166,7 @@
     {
       "id": "dielektrikum-polarisation",
       "titel": "Dielektrikum und Polarisation",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Einfüllfaktor 0–100 %, Einschub parallel oder senkrecht zu den Platten, Vergleich bei konstanter Spannung und konstanter Ladung, Polarisation, Gegenfeld und lokale Feldstärken.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -186,7 +186,7 @@
     {
       "id": "kondensatorschaltungen",
       "titel": "Reihen- und Parallelschaltung von Kondensatoren",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Zwei bis vier Kondensatoren in Reihen-, Parallel- und gemischten Schaltungen. Ladungsbeträge, Teilspannungen und Ersatzkapazität im Vergleich; Übungsmodus.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -206,7 +206,7 @@
     {
       "id": "kondensatorenergie",
       "titel": "Energie im Kondensatorfeld",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Herleitung über die Fläche im U-Q-Diagramm; Energiedichte und Energiebilanz beim Verändern des Plattenabstands oder des Dielektrikums bei konstantem U bzw. Q.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -226,7 +226,7 @@
     {
       "id": "kondensatorkraft-spannungswaage",
       "titel": "Kondensatorkraft und Kirchhoffsche Spannungswaage",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Kraftgesetz idealer Luftplatten mit fünf Kraftdiagrammen und tarierte Nullwaage zur Bestimmung einer unbekannten Spannung über das Drehmomentgleichgewicht.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -246,7 +246,7 @@
     {
       "id": "millikan",
       "titel": "Millikan-Versuch – Bestimmung der Elementarladung",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Öltröpfchen im elektrischen Feld, Stokes-Reibung und Auftrieb, Sinkgeschwindigkeit und Schwebezustand, Radius- und Ladungsbestimmung sowie Messreihe zur Ladungsquantelung.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -266,7 +266,7 @@
     {
       "id": "coulomb-feld-kraft",
       "titel": "Radiales Coulomb-Feld und Coulomb-Kraft",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Feld einer geladenen leitenden Kugel mit verschiebbarer Sonde, Kraft zwischen zwei Punktladungen, Vorzeichen und Vektoren sowie Diagramme zum Abstandsgesetz.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -286,7 +286,7 @@
     {
       "id": "elektrische-feldueberlagerung",
       "titel": "Überlagerung elektrischer Felder",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Zwei bis vier bewegliche Punktladungen, Messsonde, maßstäbliche Einzelvektoren und Vektorsumme, Pfeilkette, Parallelogramm und Neutralpunkte.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -306,7 +306,7 @@
     {
       "id": "kondensator-rc",
       "titel": "Laden und Entladen eines Kondensators",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Animierter RC-Kreis mit Zeitverläufen von Spannung, Strom und Ladung, Kapazitätsbestimmung anhand von Halbwertszeit und Zeitkonstante sowie Leistungs- und Energiebilanz.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -326,7 +326,7 @@
     {
       "id": "kapazitaet-spannungsrampe",
       "titel": "Kapazitätsbestimmung bei linearer Spannungsänderung",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Elektrisches Feld",
       "beschreibung": "Ansteigende und abfallende Spannungsrampe, Einzel-, Reihen- und Parallelschaltung, Steigungsdreieck, Strommessung sowie Kapazitätsbestimmung aus dem Messintervall.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -346,7 +346,7 @@
     {
       "id": "magnetfelder",
       "titel": "Magnetfelder und Feldlinien",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Stabmagnete, gerade Leiter, Leiterschleifen und Spulen mit berechneten Feldlinien, überlagerten Einzelfeldern und verschiebbarem Kompass.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -366,7 +366,7 @@
     {
       "id": "lorentzkraft",
       "titel": "Lorentzkraft und Dreifingerregel",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Drehbare 3D-Vektoren, Dreifingerregel mit Übungsmodus und Kraftdiagramme F(v), F(B) und F(α).",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -386,7 +386,7 @@
     {
       "id": "parallele-leiter",
       "titel": "Kräfte zwischen parallelen stromdurchflossenen Leitern",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Berechnete Magnetfeldlinien, Anziehung und Abstoßung, Fremdfeld des anderen Leiters und vier Kraftdiagramme.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -406,7 +406,7 @@
     {
       "id": "kraft-stromleiter",
       "titel": "Kraft auf einen stromdurchflossenen Leiter",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Homogenes Magnetfeld, drehbare 3D-Ansicht und Kraftdiagramme für B, I, l und α.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -426,7 +426,7 @@
     {
       "id": "hall-effekt",
       "titel": "Hall-Effekt – Ladungstrennung und Hall-Spannung",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Animierte Ladungstrennung, Ladungsträgerdichte, Driftgeschwindigkeit, Kräftegleichgewicht und fünf Diagramme.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -446,7 +446,7 @@
     {
       "id": "lange-spule",
       "titel": "Magnetfeld einer Spule",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Endliche Luftspule, ideales Kernmodell, relative Permeabilität, magnetische Flusskonturen, Hallsonde und sechs Diagramme.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -466,7 +466,7 @@
     {
       "id": "hysterese",
       "titel": "Hysterese und Weiß'sche Bezirke",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Magnetische Bezirke, Neukurve, Hysterese, Remanenz, Koerzitivfeldstärke und Entmagnetisierung für magnetisch harte und weiche Materialien.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -486,7 +486,7 @@
     {
       "id": "elektrisches-laengsfeld",
       "titel": "Geladene Teilchen im elektrischen Längsfeld",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Beschleunigung, Abbremsen und Bewegungsumkehr mit frei wählbarer Startposition und vier Diagrammen.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -506,7 +506,7 @@
     {
       "id": "elektrisches-querfeld",
       "titel": "Geladene Teilchen im elektrischen Querfeld",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Teilchenbahn im Kondensator und feldfreien Raum, frei wählbare Startposition, Eintrittswinkel und fünf Diagramme.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -526,7 +526,7 @@
     {
       "id": "braunsche-roehre",
       "titel": "Braun’sche Röhre",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Elektronenbeschleunigung, unabhängige horizontale und vertikale Ablenkspannung, 3D-Ansicht und Lissajous-Figuren.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -546,7 +546,7 @@
     {
       "id": "kreis-schraubenbahnen",
       "titel": "Kreis- und Schraubenbahnen",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Geladene Teilchen im homogenen Magnetfeld: drehbare 3D-Bahn, Projektionen, Eintrittswinkel mit Schnellwahl, Bahnradius, Umlaufdauer und Ganghöhe.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -566,7 +566,7 @@
     {
       "id": "fadenstrahlrohr",
       "titel": "Fadenstrahlrohr und spezifische Elektronenladung",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Helmholtzspulenpaar, manuelle Radiusmessung, drei Messmodi, Messwerttabelle, Ausgleichsgeraden und CSV-Export.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -586,7 +586,7 @@
     {
       "id": "magnetische-flasche",
       "titel": "Magnetische Flasche",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Magnetischer Teilcheneinschluss, kritischer Eintrittswinkel, drehbare 3D-Bahn, Feldprofil und Energieanteile im adiabatischen Modell.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -606,7 +606,7 @@
     {
       "id": "wien-filter",
       "titel": "Wien’sches Filter",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Geschwindigkeitsselektion in gekreuzten Feldern, Kraftvektoren, Teilchenstrahl und Kraftbeträge in Abhängigkeit von der Eintrittsgeschwindigkeit.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -626,7 +626,7 @@
     {
       "id": "massenspektrometer",
       "titel": "Massenspektrometer",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Geschwindigkeitsselektion, Isotopentrennung, Filter-Detailansicht, dynamisches Detektorspektrum und Massenbestimmung mit CSV-Messwertaufnahme.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -646,7 +646,7 @@
     {
       "id": "zyklotron",
       "titel": "Zyklotron",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Teilchenbeschleunigung und Resonanz, dynamischer Bahnzoom, Energie-, Geschwindigkeits- und Radiusdiagramme, idealisierte tangentiale Auskopplung.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -666,7 +666,7 @@
     {
       "id": "experimentierbaukasten",
       "titel": "Experimentierbaukasten – Teilchen in Feldern",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Frei zeichnen, verschieben und kombinieren: elektrische und magnetische Feldbereiche, Teilchenbahnen, Kraftvektoren, Diagramme und speicherbare Versuchsanordnungen.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -686,7 +686,7 @@
     {
       "id": "feldueberlagerung",
       "titel": "Überlagerung magnetischer Felder",
-      "thema": "Elektrische und magnetische Felder",
+      "thema": "Magnetisches Feld",
       "beschreibung": "Frei kombinierbare Leiter, Stabmagnete und homogene Magnetfelder. Analytische Einzelfeldlinien, Vektoraddition an der Messsonde, Neutralpunkte und Übungsmodus.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -986,7 +986,7 @@
     {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
-      "thema": "Mechanische Schwingungen und Wellen",
+      "thema": "Mechanische Wellen",
       "beschreibung": "Überlagerung sinusförmiger Wellen",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -1006,7 +1006,7 @@
     {
       "id": "gleichlaufende-wellen",
       "titel": "Gleichlaufende Wellen",
-      "thema": "Mechanische Schwingungen und Wellen",
+      "thema": "Mechanische Wellen",
       "beschreibung": "Interferenz und Schwebungen",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -1046,7 +1046,7 @@
     {
       "id": "zeigerdiagramm",
       "titel": "Zeigerdiagramm",
-      "thema": "Mechanische Schwingungen und Wellen",
+      "thema": "Mechanische Schwingungen",
       "beschreibung": "Kreisbewegung und Sinusfunktion",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -1066,7 +1066,7 @@
     {
       "id": "federschwerependel",
       "titel": "Federschwerependel",
-      "thema": "Mechanische Schwingungen und Wellen",
+      "thema": "Mechanische Schwingungen",
       "beschreibung": "Mechanische Schwingung einer Feder",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -1106,7 +1106,7 @@
     {
       "id": "fourier",
       "titel": "Fourier-Transformation",
-      "thema": "Mechanische Schwingungen und Wellen",
+      "thema": "Mechanische Schwingungen",
       "beschreibung": "Fourier-Zerlegung periodischer Signale, Frequenzspektrum, Frequenzfilter und einzelne harmonische Komponenten.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -1126,7 +1126,7 @@
     {
       "id": "fourier-epizykel",
       "titel": "Fourier-Epizykel – Rekonstruktion von Wortkonturen",
-      "thema": "Mechanische Schwingungen und Wellen",
+      "thema": "Mechanische Schwingungen",
       "beschreibung": "Wortkonturen durch rotierende Zeiger und Fourier-Epizykel rekonstruieren. Nur als Python-Version verfügbar; keine Browser-Version. Benötigt Python mit Tkinter, NumPy und Matplotlib.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -1175,7 +1175,7 @@
     {
       "id": "sinus-geogebra",
       "titel": "Sinus- und Cosinusfunktionen interaktiv",
-      "thema": "Mechanische Schwingungen und Wellen",
+      "thema": "Mechanische Schwingungen",
       "beschreibung": "Transformation von Sinus und Cosinus mit vier Parametern a, b, c und d",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -1195,7 +1195,7 @@
     {
       "id": "reflexion-wellenende",
       "titel": "Reflexion von Wellen am festen und losen Ende",
-      "thema": "Mechanische Schwingungen und Wellen",
+      "thema": "Mechanische Wellen",
       "beschreibung": "Konstruktion einlaufender, virtueller und reflektierter Wellen sowie ihrer Überlagerung; festes und loses Ende, Sinus und Minus Sinus",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
@@ -1215,7 +1215,7 @@
     {
       "id": "reflexion-zwei-enden",
       "titel": "Reflexion an zwei Enden – Eigenschwingungen",
-      "thema": "Mechanische Schwingungen und Wellen",
+      "thema": "Mechanische Wellen",
       "beschreibung": "Eigenschwingungen bei festen und losen Enden durch Variation von Länge und Wellenlänge entdecken; Resonanz wird grün markiert, mit Nachleuchten und direkter Zahleneingabe.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
