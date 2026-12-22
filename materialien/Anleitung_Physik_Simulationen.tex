@@ -51,7 +51,7 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{10mm}
 {\large Elektrisches Feld, Magnetfeld und Induktion}\par
 \vspace{4mm}
-Stand: 22. Dezember 2026 \ensuremath{\cdot} 42 Simulationen\par
+Stand: 22. Dezember 2026 \ensuremath{\cdot} 43 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -536,7 +536,7 @@ Bei Abhängigkeitsuntersuchungen möglichst nur eine Grö\ss{}e ändern, andere 
 \clearpage
 \section{Elektromagnetische Induktion}
 \chapterstarttrue
-Sieben Simulationen zu Bewegungsinduktion, Flussdichteänderung, allgemeinem Induktionsgesetz, Lenz'scher Regel, Wirbelströmen und Selbstinduktion.
+Acht Simulationen zu Bewegungsinduktion, Flussdichteänderung, allgemeinem Induktionsgesetz, Lenz'scher Regel, Wirbelströmen, Selbstinduktion und Induktivität.
 
 \Simulation{Induktion durch Leiterbewegung}
 {https://kn-rbg.github.io/Physik_Induktion/simulationen/01_induktion_leiterbewegung/simulation.html}
@@ -632,7 +632,21 @@ Sieben Simulationen zu Bewegungsinduktion, Flussdichteänderung, allgemeinem Ind
 {$U_{\mathrm{ind}}=-L\,\mathrm dI_{\mathrm{Sp}}/\mathrm dt$; Einschalten: $\mathrm dI_{\mathrm{Sp}}/\mathrm dt=(U_0-R_{\mathrm{Sp}}I_{\mathrm{Sp}})/L$, $\tau_{\mathrm{ein}}=L/R_{\mathrm{Sp}}$. Ausschalten: $\mathrm dI_{\mathrm{Sp}}/\mathrm dt=-(R_{\mathrm{Sp}}+R_2)I_{\mathrm{Sp}}/L$, $\tau_{\mathrm{aus}}=L/(R_{\mathrm{Sp}}+R_2)$. Die Klemmenspannung ist $U_{\mathrm{Sp}}=R_{\mathrm{Sp}}I_{\mathrm{Sp}}-U_{\mathrm{ind}}$. Beim idealen Umschalten bleibt der Spulenstrom stetig.}
 {Konstante Induktivität und Widerstände, ideale Quelle und Schalter; geschlossener Entladestromkreis über den Parallelwiderstand. Keine parasitären Kapazitäten, Sättigung oder Funkenüberschläge. An der Schaltstelle wird die rechtsseitige Ableitung verwendet.}
 
+% induktion-induktivitaet
+\Simulation{Induktivität einer Spule}
+{https://kn-rbg.github.io/Physik_Induktion/simulationen/08_induktivitaet/simulation.html}
+{Die Abhängigkeit der Induktivität von Windungszahl, Querschnitt, Spulenlänge und relativer Permeabilität untersuchen und die Zusammenhänge durch geeignete Linearisierung überprüfen.}
+{\item Wähle eine Untersuchungsgrö\ss{}e. Verändere nur diese Grö\ss{}e, halte die übrigen Spulengrö\ss{}en konstant und nimm Messpunkte auf.
+\item Vergleiche Wertetabelle und Diagramm. Blende die Modellkurve zur Kontrolle ein; die Formeln lassen sich ausblenden. Bei Windungszahl und Länge kann auf $n^2$ bzw. $1/l$ linearisiert werden.
+\item Wähle die Stromänderungsrate als Untersuchungsgrö\ss{}e und beobachte die Selbstinduktionsspannung. Verändere getrennt davon die momentane Stromstärke und beobachte Feld und Fluss.}
+{\item Bestimme, wie sich $L$ beim Verdoppeln von $n$, $A$, $l$ und $\mu_r$ ändert. Nimm jeweils mehrere Messpunkte auf.
+\item Prüfe die Zusammenhänge $L\propto n^2$ und $L\propto 1/l$ mit linearisierten Diagrammen. Begründe den Vorteil dieser Darstellung.
+\item Untersuche $U_{\mathrm{ind}}$ bei positiver, negativer und verschwindender Stromänderungsrate. Erkläre, weshalb die momentane Stromstärke im linearen Modell keinen Einfluss auf $L$ hat.}
+{$L=\mu_0\mu_r n^2 A/l$, $B=\mu_0\mu_r nI/l$, $\Phi=BA$, $\Psi=n\Phi=LI$ und $U_{\mathrm{ind}}=-L\,\mathrm dI/\mathrm dt$. Die Induktivität ist im linearen Modell eine durch Geometrie und Permeabilität bestimmte Grö\ss{}e; die Steigung des $U_{\mathrm{ind}}$-$\dot I$-Diagramms ist $-L$.}
+{Ideale lange Spule mit homogenem Feld und vollständig gefülltem linearem Kern. Keine Endeffekte, Streufelder, Sättigung oder Hysterese. Bei kurzen Spulen und gro\ss{}en Flussdichten gelten die Modellannahmen nur eingeschränkt. Die Zeichnung ist schematisch; die Werte sind keine realen Messdaten.}
+
 \end{document}
+
 
 
 
