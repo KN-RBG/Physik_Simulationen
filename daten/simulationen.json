@@ -864,6 +864,26 @@
       "qr_url": "assets/qr/induktion-induktivitaet.svg"
     },
     {
+      "id": "induktion-energie-magnetfeld",
+      "titel": "Energie des Magnetfeldes",
+      "thema": "Induktion",
+      "beschreibung": "Auf- und Abbau des Magnetfeldes einer Spule, Energie- und Leistungsbilanz, Integralfläche und Energiedichte.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Induktion",
+      "html_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/09_energie_magnetfeld/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Wählbares Integrationsintervall, Rechtecksumme und Linearisierung über I²; konstante Induktivität und homogenes lineares Magnetfeld.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/09_energie_magnetfeld/energie_magnetfeld.py",
+      "qr_url": "assets/qr/induktion-energie-magnetfeld.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",

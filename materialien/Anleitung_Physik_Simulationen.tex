@@ -1,5 +1,5 @@
 \documentclass[11pt,a4paper]{article}
-\usepackage[T1]{fontenc}
+\usepackage[OT1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage[ngerman,provide=*]{babel}
 \usepackage{amsmath,amssymb}
@@ -51,7 +51,7 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{10mm}
 {\large Elektrisches Feld, Magnetfeld und Induktion}\par
 \vspace{4mm}
-Stand: 22. Dezember 2026 \ensuremath{\cdot} 43 Simulationen\par
+Stand: 22. Dezember 2026 \ensuremath{\cdot} 44 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -645,7 +645,21 @@ Acht Simulationen zu Bewegungsinduktion, Flussdichteänderung, allgemeinem Induk
 {$L=\mu_0\mu_r n^2 A/l$, $B=\mu_0\mu_r nI/l$, $\Phi=BA$, $\Psi=n\Phi=LI$ und $U_{\mathrm{ind}}=-L\,\mathrm dI/\mathrm dt$. Die Induktivität ist im linearen Modell eine durch Geometrie und Permeabilität bestimmte Grö\ss{}e; die Steigung des $U_{\mathrm{ind}}$-$\dot I$-Diagramms ist $-L$.}
 {Ideale lange Spule mit homogenem Feld und vollständig gefülltem linearem Kern. Keine Endeffekte, Streufelder, Sättigung oder Hysterese. Bei kurzen Spulen und gro\ss{}en Flussdichten gelten die Modellannahmen nur eingeschränkt. Die Zeichnung ist schematisch; die Werte sind keine realen Messdaten.}
 
+% induktion-energie-magnetfeld
+\Simulation{Energie des Magnetfeldes}
+{https://kn-rbg.github.io/Physik_Induktion/simulationen/09_energie_magnetfeld/simulation.html}
+{Magnetische Feldenergie als Integral der Feldleistung verstehen; Energieumwandlung beim Auf- und Abbau des Feldes und Energiedichte untersuchen.}
+{\item Wähle Aufbau oder Abbau des Magnetfeldes. Stelle Induktivität, Widerstände und Quellenspannung bzw. Anfangsstromstärke ein. Starte die Messung und pausiere bei Bedarf.
+\item Wähle den Integrationsbeginn $t_1$. Vergleiche die Flächen unter der Leistungskurve mit der Änderung der Feldenergie. Schalte bei Bedarf weitere Leistungen und die Rechtecksumme ein.
+\item Wechsle zur gespeicherten Energie und Energiedichte. Verändere $I$, $L$, $V$ und $\mu_r$; linearisiere bei Bedarf über $I^2$.}
+{\item Vergleiche beim Feldaufbau die Leistung der Quelle mit Feld- und Heizleistung. Wiederhole mit $R_{\mathrm{Sp}}=0$ und erkläre den Unterschied.
+\item Bestimme beim Feldabbau die abgegebene Feldenergie in einem Zeitintervall und vergleiche sie mit der Änderung von $E_{\mathrm{mag}}$. Erhöhe die Anzahl der Rechtecke und beurteile die Näherung.
+\item Untersuche im statischen Modus die Abhängigkeiten $E_{\mathrm{mag}}\propto I^2$ und $E_{\mathrm{mag}}\propto L$. Erkläre anhand der Energiebilanz, wie der Entladewiderstand die Wärmeaufteilung beeinflusst.}
+{$E_{\mathrm{mag}}=\tfrac12 LI^2$; $P_{\mathrm{auf}}=LI\,\mathrm dI/\mathrm dt$, $P_{\mathrm{ab}}=-LI\,\mathrm dI/\mathrm dt$. Die Integralfläche entspricht der aufgenommenen bzw. abgegebenen Feldenergie. Beim Aufbau gilt $W_{\mathrm Q}=E_{\mathrm{mag}}+Q_{\mathrm{Sp}}$, beim Abbau $E_{\mathrm{mag},0}=E_{\mathrm{mag}}+Q_{\mathrm{Sp}}+Q_{\mathrm a}$. Die Energiedichte ist $\rho_{\mathrm{mag}}=E_{\mathrm{mag}}/V=B^2/(2\mu_0\mu_r)$.}
+{Konstante Induktivität, lineares magnetisches Material, idealer geschlossener Entladekreis. Im statischen Modus wird $B$ aus gewähltem $L$, $I$, $V$ und $\mu_r$ berechnet; homogenes Feld, keine Sättigung, Hysterese oder Streufelder.}
+
 \end{document}
+
 
 
 
