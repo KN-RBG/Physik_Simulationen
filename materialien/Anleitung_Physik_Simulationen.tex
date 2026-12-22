@@ -51,7 +51,7 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{10mm}
 {\large Elektrisches Feld, Magnetfeld und Induktion}\par
 \vspace{4mm}
-Stand: 22. Dezember 2026 \ensuremath{\cdot} 48 Simulationen\par
+Stand: 22. Dezember 2026 \ensuremath{\cdot} 49 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -536,7 +536,7 @@ Bei Abhängigkeitsuntersuchungen möglichst nur eine Grö\ss{}e ändern, andere 
 \clearpage
 \section{Elektromagnetische Induktion}
 \chapterstarttrue
-Dreizehn Simulationen zur elektromagnetischen Induktion, Selbstinduktion, magnetischen Feldenergie und zum Wechselstrom.
+Vierzehn Simulationen zur elektromagnetischen Induktion, Selbstinduktion, magnetischen Feldenergie und zum Wechselstrom.
 
 \Simulation{Induktion durch Leiterbewegung}
 {https://kn-rbg.github.io/Physik_Induktion/simulationen/01_induktion_leiterbewegung/simulation.html}
@@ -711,6 +711,19 @@ Dreizehn Simulationen zur elektromagnetischen Induktion, Selbstinduktion, magnet
 \item Variiere jeweils R, L oder C. Untersuche die Lage, Höhe und Breite der Resonanzkurve. Berechne die Resonanzfrequenz für verschiedene Wertepaare.}
 {$X_{\mathrm L}=\omega\,L$, $X_{\mathrm C}=1/(\omega\,C)$, $Z=\sqrt{R^2+(X_{\mathrm L}-X_{\mathrm C})^2}$, $\hat I=\hat U/Z$, $\tan\varphi=(X_{\mathrm L}-X_{\mathrm C})/R$. Bei $f_0=1/(2\pi\,\sqrt{LC})$ gilt $X_{\mathrm L}=X_{\mathrm C}$, $Z=R$, $\varphi=0$, $\hat I_{\max}=\hat U/R$. Die Teilspannungen an L und C sind gleich gro\ss{} und entgegengesetzt. Zunehmendes R verringert und verbreitert das Strommaximum; $f_0$ bleibt bei konstantem L und C unverändert.}
 {Sinusförmiger eingeschwungener Zustand; idealer Kondensator und idealer Induktor mit konstantem ohmschem Gesamtwiderstand. Keine Transienten. Spannungszeiger mit gemeinsamer Skalierung, relativ zur Stromrichtung; Zeitdiagramm mit getrennten Skalen für U und I. Frequenzkurven theoretisch.}
+
+% induktion-sperrkreis
+\Simulation{Sperrkreis und Parallelresonanz}
+{https://kn-rbg.github.io/Physik_Induktion/simulationen/14_sperrkreis/simulation.html}
+{Die frequenzabhängige Stromaufteilung und die Sperrwirkung eines LC-Parallelkreises anhand des Drei-Lampen-Versuchs verstehen.}
+{\item Stelle Scheitelspannung, Frequenz, Kapazität, Induktivität und Widerstände ein. Starte die Messung. Vergleiche die Helligkeit der drei Lampen, die Zeitkurven und die Stromzeiger.
+\item Variiere die Frequenz mit Schieberegler, Eingabefeld oder Klick in die Kennlinien. Bestimme das Minimum des Gesamtstroms.
+\item Schalte auf den idealen Lampenversuch um. Dabei wird die ideale Resonanzfrequenz eingestellt. Blende bei Bedarf Formeln und charakteristische Frequenzen ein.}
+{\item Ermittle bei $L=44\,\mathrm{mH}$ und $C=5\,\mathrm{\mu F}$ die Frequenz geringster Gesamtstromstärke. Beschreibe die Helligkeit der Lampen unterhalb, bei und oberhalb der Sperrfrequenz.
+\item Vergleiche realen und idealen Versuch. Erkläre mit den Stromzeigern, warum im Idealversuch bei Resonanz die Lampe L1 dunkel bleibt, obwohl L2 und L3 leuchten.
+\item Variiere L und C. Überprüfe die berechnete Resonanzfrequenz. Untersuche den Einfluss der ohmschen Zweigwiderstände auf die Sperrwirkung.}
+{$\vec I=\vec I_{\mathrm C}+\vec I_{\mathrm L}$. Bei $f_0=1/(2\pi\,\sqrt{LC})$ sind im idealen Parallelkreis die beiden Zweigströme gleich gro\ss{} und gegenphasig: $\hat I=0$, $Z\to\infty$. Im realen Versuch ist der Gesamtstrom bei minimaler Stromstärke nicht null; die Sperrfrequenz $f_{\mathrm S}$ kann von $f_0$ abweichen.}
+{Stationärer sinusförmiger Wechselstrom. Reale Lampen als konstante ohmsche Widerstände; Helligkeit schematisch aus mittlerer Leistung. Im Idealversuch sind die Zweiglampen verlustfreie virtuelle Stromanzeigen. Keine reale Lampenkennlinie oder Einschaltvorgänge.}
 
 \end{document}
 
