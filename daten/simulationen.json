@@ -964,6 +964,26 @@
       "qr_url": "assets/qr/induktion-rlc-reihenschaltung.svg"
     },
     {
+      "id": "induktion-sperrkreis",
+      "titel": "Sperrkreis und Parallelresonanz",
+      "thema": "Induktion",
+      "beschreibung": "Drei-Lampen-Versuch im realen und idealen LC-Parallelkreis, Stromzeiger, Zeitdiagramm und Frequenzkennlinien.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Induktion",
+      "html_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/14_sperrkreis/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Bei idealer Parallelresonanz bleibt L1 dunkel, während L2 und L3 gleich hell leuchten. Frequenz und Bauteilwerte sind einstellbar.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/14_sperrkreis/sperrkreis.py",
+      "qr_url": "assets/qr/induktion-sperrkreis.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
