@@ -1174,21 +1174,21 @@
     },
     {
       "id": "sinus-geogebra",
-      "titel": "Sinus- und Cosinusfunktionen interaktiv",
+      "titel": "Sinus- und Cosinusfunktionen",
       "thema": "Mechanische Schwingungen",
-      "beschreibung": "Transformation von Sinus und Cosinus mit vier Parametern a, b, c und d",
+      "beschreibung": "Mathematische Transformationen und harmonische Schwingungen: Amplitude, Phase, Frequenz und Periodendauer.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
       ],
       "bildungsgaenge": [
         "G8"
       ],
-      "python_url": null,
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Schwingungen",
       "html_url": "simulationen/sinusfunktion/index.html",
       "webprojekt_url": null,
-      "status": "Browser-Version zur Erprobung",
-      "hinweis": "Eigenständige Python- und HTML-Version mit Sinus- und Cosinuskurven, unabhängig auswählbaren Checkboxen, erklärten Parametern a,b,c,d und Zurücksetzen. Browser- und GUI-Test auf Zielgeräten noch ausstehend.",
-      "python_public": null,
+      "status": "Python freigegeben, HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Zwei Ansichten (Mathematik und Physik), frei einstellbare Parameter, Sinus und Cosinus einzeln oder gleichzeitig, einblendbare Amplituden- und Periodenmarkierungen. HTML-Funktionstest mit JavaScript; visueller Browser-Praxistest offen.",
+      "python_public": true,
       "python_download_url": "downloads/python/sinus-geogebra/sinusfunktion.py",
       "qr_url": "assets/qr/sinusfunktion.svg"
     },
