@@ -924,6 +924,26 @@
       "qr_url": "assets/qr/induktion-effektivwerte.svg"
     },
     {
+      "id": "induktion-wechselstromwiderstaende",
+      "titel": "Widerstand, Kondensator und Spule im Wechselstromkreis",
+      "thema": "Induktion",
+      "beschreibung": "Einzelne Bauteile an sinusförmiger Wechselspannung, rotierende Zeiger, Phasenverschiebung und Frequenzabhängigkeit der Wechselstromwiderstände.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Induktion",
+      "html_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/12_wechselstromwiderstaende/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Ideale und reale Spule, getrennte Spannung- und Stromskalen, mitlaufendes Zeitdiagramm und doppeltlogarithmische Frequenzkennlinien.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/12_wechselstromwiderstaende/wechselstromwiderstaende.py",
+      "qr_url": "assets/qr/induktion-wechselstromwiderstaende.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
