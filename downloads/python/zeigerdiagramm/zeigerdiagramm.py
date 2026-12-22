@@ -1,315 +1,278 @@
+"""03 – Zeigerdiagramm und harmonische Schwingung.
+Voraussetzungen: Python 3, numpy, matplotlib.
+Installation: pip install numpy matplotlib
+Start: python zeigerdiagramm.py
+"""
+import math
+import time
+import re
 import numpy as np
 import matplotlib.pyplot as plt
-from matplotlib.widgets import Slider, Button
-
-# Einheitliches deutsches Anzeigeformat; numerische Werte bleiben unverändert.
-from matplotlib.widgets import Slider as _BaseSlider
-from matplotlib.ticker import ScalarFormatter as _ScalarFormatter
-class Slider(_BaseSlider):
-    def _format(self, val):
-        return super()._format(val).replace(".", ",")
-class _GermanFormatter(_ScalarFormatter):
-    def _set_format(self):
-        super()._set_format()
-        # Matplotlib-Formatstring bleibt numerisch; Ausgabe wird separat lokalisiert.
-    def __call__(self, x, pos=None):
-        return super().__call__(x, pos).replace(".", ",")
-from matplotlib.axis import Axis as _Axis
-_original_default_ticks = _Axis._set_scale
-def _german_scale(self, *args, **kwargs):
-    _original_default_ticks(self, *args, **kwargs)
-    old = self.get_major_formatter()
-    if type(old) is _ScalarFormatter:
-        self.set_major_formatter(_GermanFormatter(useMathText=True))
-_Axis._set_scale = _german_scale
+from matplotlib.widgets import Slider, TextBox, Button, CheckButtons
 from matplotlib.patches import Circle, FancyArrowPatch, Arc, ConnectionPatch
-from matplotlib.path import Path as MplPath
+from matplotlib.ticker import FuncFormatter, MultipleLocator
 
+BLUE="#1759a7"
+RED="#b6383d"
+DARK="#203248"
+MUTED="#536477"
+GRID="#dce4ec"
+DEFAULT={"A":.35,"f":.5,"phi0":0.0}
 
-# ------------------------------------------------------------
-# Interaktives Zeigerdiagramm zur Entstehung einer Sinuskurve
-# Darstellung bewusst nah an der Vorlage aus dem Schulmaterial.
-# ------------------------------------------------------------
+def de(v, digits=3):
+    if abs(v)<.5*10**(-digits):
+        v=0
+    return f"{v:.{digits}f}".rstrip("0").rstrip(".").replace(".", ",")
 
-MAX_ALPHA = 4 * np.pi          # 0 ... 4pi = 0 ... 720 Grad
-RADIUS = 1.0
-ANIMATION_STEP = np.deg2rad(2)
-INTERVAL_MS = 25
+def dm(v, digits=3):
+    return de(v,digits).replace(",", "{,}")
 
+def parse(text):
+    raw=text.strip().replace(",",".").replace(" ","").replace("π","pi").lower()
+    if "pi" not in raw:
+        return float(raw)
+    m=re.fullmatch(r"([+-]?)([0-9]*(?:\.[0-9]+)?)\*?pi(?:/([0-9]+(?:\.[0-9]+)?))?",raw)
+    if not m or float(m[3] or 1)==0:
+        raise ValueError
+    return (-1 if m[1]=="-" else 1)*float(m[2] or 1)*np.pi/float(m[3] or 1)
+
+def pi_label(n):
+    if n==0:
+        return "$0$"
+    if n%2==0:
+        c="" if n==2 else str(n//2)+r"\,"
+        return rf"${c}\pi$"
+    c="" if n==1 else str(n)+r"\,"
+    return rf"$\frac{{{c}\pi}}{{2}}$"
+
+def model(A,f,phi0,t):
+    omega=2*np.pi*f
+    phi=omega*t+phi0
+    return omega,1/f,phi,A*np.cos(phi),A*np.sin(phi)
 
 class Zeigerdiagramm:
     def __init__(self):
-        self.alpha = 0.0
-        self.running = False
+        self.p=DEFAULT.copy()
+        self.t=0.0
+        self.running=False
+        self.syncing=False
+        self.last=0.0
+        self.show_full=False
+        self.show_projection=True
+        self.fig=plt.figure(figsize=(15,9),facecolor="#f5f7fa")
+        self.fig.canvas.manager.set_window_title("03 – Zeigerdiagramm")
+        self.fig.text(.045,.963,"03 – Zeigerdiagramm und harmonische Schwingung",
+                      fontsize=19,weight="bold",color=DARK)
+        self.fig.text(.045,.913,r"$s(t)=A\,\sin\,\left(\omega\,t+\varphi_0\right)$"
+                      r"     $\varphi=\omega\,t+\varphi_0$"
+                      r"     $\omega=2\,\pi\,f$",
+                      fontsize=16,color=DARK)
+        # Beide Diagramme nutzen exakt denselben vertikalen Maßstab.
+        self.circle_ax=self.fig.add_axes([.055,.365,.30,.50],facecolor="white")
+        self.graph_ax=self.fig.add_axes([.395,.365,.57,.50],facecolor="white")
+        self.circle_ax.set_aspect("equal",adjustable="box")
+        self.fig.text(.055,.878,"Kreisbewegung und Projektion",fontsize=12,weight="bold",color=DARK)
+        self.fig.text(.395,.878,"Zeit-Auslenkungs-Diagramm",fontsize=12,weight="bold",color=DARK)
+        self.fig.text(.055,.239,"Einstellungen",fontsize=12,weight="bold",color=DARK)
+        self.fig.text(.67,.239,"Aktuelle Größen",fontsize=12,weight="bold",color=DARK)
+        self.info=self.fig.text(.67,.213,"",fontsize=10.5,color=DARK,va="top",linespacing=1.32)
+        self.sliders={};self.fields={}
+        specs=[("A",r"$A$ / m",.05,.5,.005,.35),("f",r"$f$ / Hz",.2,2,.05,.5),
+               ("phi0",r"$\varphi_0$ / rad",-np.pi,np.pi,None,0),
+               ("t",r"$t$ / s",0,2/self.p["f"],None,0)]
+        for i,(k,label,low,high,step,init) in enumerate(specs):
+            y=.192-i*.039
+            slider_ax=self.fig.add_axes([.16,y,.34,.023])
+            field_ax=self.fig.add_axes([.52,y-.005,.085,.033])
+            slider=Slider(slider_ax,label,low,high,valinit=init,valstep=step,color=BLUE)
+            slider.valtext.set_visible(False);slider.label.set_fontsize(11)
+            field=TextBox(field_ax,"",initial=de(init),color="white",hovercolor="#edf4fc")
+            field.text_disp.set_fontsize(10)
+            slider.on_changed(lambda v,key=k:self.set_value(key,v,False))
+            field.on_submit(lambda text,key=k:self.submit(key,text))
+            self.sliders[k]=slider;self.fields[k]=field
+        checks_ax=self.fig.add_axes([.055,.009,.29,.041],facecolor="#f5f7fa")
+        self.checks=CheckButtons(checks_ax,["Projektion","Vollständige Kurve"],[True,False])
+        for frame in checks_ax.spines.values():frame.set_visible(False)
+        self.checks.on_clicked(self.toggle)
+        self.speed_ax=self.fig.add_axes([.36,.017,.15,.022])
+        self.speed=Slider(self.speed_ax,"Tempo",.25,2,valinit=1,valstep=.25,color=MUTED)
+        self.speed.valtext.set_visible(False)
+        self.speed_display=self.fig.text(.515,.028,"1 ×",va="center",fontsize=9,color=MUTED)
+        self.speed.on_changed(lambda v:self.speed_display.set_text(de(v,2)+" ×"))
+        self.play=Button(self.fig.add_axes([.67,.022,.09,.04]),"Start",color="#e2e8f0",hovercolor="#c8d7e9")
+        self.play.on_clicked(self.toggle_play)
+        self.rewind=Button(self.fig.add_axes([.77,.022,.09,.04]),"Anfang",color="#e2e8f0",hovercolor="#c8d7e9")
+        self.rewind.on_clicked(self.rewind_time)
+        self.reset_button=Button(self.fig.add_axes([.87,.022,.095,.04]),"Reset",color="#e2e8f0",hovercolor="#c8d7e9")
+        self.reset_button.on_clicked(self.reset)
+        self.timer=self.fig.canvas.new_timer(interval=30)
+        self.timer.add_callback(self.tick)
+        self.connection=None
+        self.draw()
 
-        self.fig = plt.figure(figsize=(14.8, 7.0), facecolor="white")
-        self.fig.canvas.manager.set_window_title("Zeigerdiagramm und Sinuskurve")
+    def current(self,k):
+        return self.t if k=="t" else self.p[k]
 
-        # Kreis und Sinusdarstellung haben exakt dieselbe vertikale Lage und Höhe.
-        self.ax_circle = self.fig.add_axes([0.0135, 0.28, 0.3265, 0.64])
-        self.ax_sine = self.fig.add_axes([0.34, 0.28, 0.625, 0.64])
+    def end(self):
+        return 2/self.p["f"]
 
-        # Skalenbereich darunter
-        self.ax_rad = self.fig.add_axes([0.34, 0.195, 0.625, 0.055])
-        self.ax_deg = self.fig.add_axes([0.34, 0.125, 0.625, 0.055])
+    def sync(self,k):
+        # Bei Änderung der Frequenz muss sich der Zeitbereich ebenfalls ändern.
+        if k=="t":
+            self.sliders[k].valmax=self.end()
+            self.sliders[k].ax.set_xlim(0,self.end())
+        self.sliders[k].set_val(self.current(k))
+        self.fields[k].set_val(de(self.current(k)))
 
-        # Regler exakt so lang wie die Sinusdarstellung, also 0 ... 720 Grad.
-        self.ax_slider = self.fig.add_axes([0.34, 0.075, 0.625, 0.03])
+    def submit(self,k,text):
+        if self.syncing:return
+        try:v=parse(text)
+        except (ValueError,OverflowError):v=float("nan")
+        self.set_value(k,v,True)
 
-        # Beschriftung und Buttons deutlich weiter unten, damit nichts den Regler überlagert.
-        self.ax_play = self.fig.add_axes([0.84, 0.012, 0.055, 0.045])
-        self.ax_reset = self.fig.add_axes([0.91, 0.012, 0.055, 0.045])
+    def set_value(self,k,v,typed):
+        if self.syncing:return
+        sl=self.sliders[k];old=self.current(k)
+        if typed and math.isfinite(v):
+            if v<sl.valmin and de(v)==de(sl.valmin):v=sl.valmin
+            if v>sl.valmax and de(v)==de(sl.valmax):v=sl.valmax
+        if not math.isfinite(v) or not sl.valmin<=v<=sl.valmax:v=old
+        self.stop()
+        if k=="t":self.t=v
+        elif k=="f":
+            turns=self.p["f"]*self.t
+            self.p[k]=v
+            self.t=min(self.end(),turns/v)
+        else:self.p[k]=v
+        self.syncing=True
+        try:
+            self.sync(k)
+            if k=="f":self.sync("t")
+        finally:self.syncing=False
+        self.draw()
 
-        self._setup_circle_axis()
-        self._setup_sine_axis()
-        self._setup_scale_axes()
-        self._setup_controls()
-        self._setup_artists()
+    def toggle(self,name):
+        self.show_projection,self.show_full=self.checks.get_status()
+        self.draw()
 
-        self.timer = self.fig.canvas.new_timer(interval=INTERVAL_MS)
-        self.timer.add_callback(self._animation_tick)
-
-        self.update(0.0)
-
-    def _apply_grid_style(self, ax, x_major, x_minor, y_major):
-        ax.set_xticks(x_major)
-        ax.set_xticks(x_minor, minor=True)
-        ax.set_yticks(y_major)
-        ax.grid(True, which="major", linewidth=0.8, color="0.72")
-        ax.grid(True, which="minor", linewidth=0.55, color="0.82")
-        ax.tick_params(which="both", length=0)
-        for spine in ax.spines.values():
-            spine.set_visible(False)
-
-    def _setup_circle_axis(self):
-        ax = self.ax_circle
-        ax.set_aspect("equal", adjustable="box")
-        ax.set_xlim(-1.35, 1.35)
-        ax.set_ylim(-1.35, 1.35)
-
-        self._apply_grid_style(
-            ax,
-            np.arange(-1.25, 1.26, 0.5),
-            np.arange(-1.25, 1.26, 0.25),
-            np.arange(-1.25, 1.26, 0.25),
-        )
-        ax.set_xticklabels([])
-        ax.set_yticklabels([])
-        ax.axhline(0, color="black", linewidth=1.2, linestyle=(0, (5, 3)), zorder=2)
-
-        self.circle = Circle((0, 0), RADIUS, fill=False, color="red", linewidth=2.8, zorder=4)
-        ax.add_patch(self.circle)
-
-        omega_radius = 1.13
-        omega_angles = np.linspace(np.deg2rad(72), np.deg2rad(145), 40)
-        omega_vertices = np.column_stack((
-            omega_radius * np.cos(omega_angles),
-            omega_radius * np.sin(omega_angles)
-        ))
-        omega_codes = [MplPath.MOVETO] + [MplPath.LINETO] * (len(omega_vertices) - 1)
-        omega_path = MplPath(omega_vertices, omega_codes)
-        omega_arrow = FancyArrowPatch(
-            path=omega_path,
-            arrowstyle="-|>",
-            mutation_scale=14,
-            color="black",
-            linewidth=1.8,
-            zorder=7
-        )
-        ax.add_patch(omega_arrow)
-        ax.text(-0.48, 1.20, r"$\omega$", fontsize=13, ha="center", va="center")
-
-    def _setup_sine_axis(self):
-        ax = self.ax_sine
-        ax.set_xlim(0, MAX_ALPHA)
-        ax.set_ylim(-1.35, 1.35)
-
-        major_x = np.arange(0, MAX_ALPHA + 1e-9, np.pi / 2)
-        minor_x = np.arange(0, MAX_ALPHA + 1e-9, np.pi / 8)
-        y_ticks = np.arange(-1.25, 1.26, 0.25)
-        self._apply_grid_style(ax, major_x, minor_x, y_ticks)
-
-        ax.set_xticklabels([])
-        ax.set_yticklabels([])
-        ax.axhline(0, color="black", linewidth=1.9, zorder=3)
-        ax.axhline(1, color="blue", linewidth=1.0, linestyle=(0, (6, 3)), zorder=2)
-        ax.axhline(-1, color="blue", linewidth=1.0, linestyle=(0, (6, 3)), zorder=2)
-
-        ax.annotate(
-            "", xy=(0, 1.12), xytext=(0, -1.0),
-            arrowprops=dict(arrowstyle="->", color="black", linewidth=1.9),
-            annotation_clip=False, zorder=5
-        )
-        ax.text(-0.19, 1.04, r"$y$", fontsize=14, ha="right", va="center")
-
-        ax.annotate(
-            "", xy=(MAX_ALPHA * 0.94, 0), xytext=(0, 0),
-            arrowprops=dict(arrowstyle="->", color="black", linewidth=1.6),
-            annotation_clip=False, zorder=5
-        )
-        ax.text(MAX_ALPHA * 0.935, -0.08, r"$t$", fontsize=13, ha="right", va="top")
-
-    def _setup_scale_axes(self):
-        ax = self.ax_rad
-        ax.set_xlim(0, MAX_ALPHA)
-        ax.set_ylim(0, 1)
-        ax.axis("off")
-        ticks = np.arange(0, MAX_ALPHA + 1e-9, np.pi / 2)
-        labels = [
-            r"$0$", r"$\frac{\pi}{2}$", r"$\pi$", r"$\frac{3\pi}{2}$",
-            r"$2\pi$", r"$\frac{5\pi}{2}$", r"$3\pi$", r"$\frac{7\pi}{2}$", r"$4\pi$"
-        ]
-        ax.annotate("", xy=(MAX_ALPHA, 0.54), xytext=(0, 0.54),
-                    arrowprops=dict(arrowstyle="->", color="red", linewidth=1.4))
-        for x, lab in zip(ticks, labels):
-            ax.plot([x, x], [0.46, 0.62], color="0.25", linewidth=0.8)
-            ax.text(x, 0.15, lab, fontsize=11, ha="center", va="center")
-        ax.text(MAX_ALPHA * 0.995, 0.80, r"$\alpha$ (Bogenmaß)", fontsize=11, ha="right", va="center")
-
-        ax = self.ax_deg
-        ax.set_xlim(0, MAX_ALPHA)
-        ax.set_ylim(0, 1)
-        ax.axis("off")
-        ax.annotate("", xy=(MAX_ALPHA, 0.54), xytext=(0, 0.54),
-                    arrowprops=dict(arrowstyle="->", color="red", linewidth=1.4))
-        for x, deg in zip(ticks, range(0, 721, 90)):
-            ax.plot([x, x], [0.46, 0.62], color="0.25", linewidth=0.8)
-            ax.text(x, 0.15, f"{deg}", fontsize=11, ha="center", va="center")
-        ax.text(MAX_ALPHA * 0.995, 0.80, r"$\alpha$ (Winkel)", fontsize=11, ha="right", va="center")
-
-    def _setup_controls(self):
-        self.slider = Slider(
-            self.ax_slider,
-            "",
-            0,
-            MAX_ALPHA,
-            valinit=0,
-            valstep=np.deg2rad(1),
-            color="0.70"
-        )
-        self.slider.valtext.set_visible(False)
-        self.slider.on_changed(self._slider_changed)
-
-        self.btn_play = Button(self.ax_play, "Start")
-        self.btn_play.on_clicked(self._toggle_animation)
-
-        self.btn_reset = Button(self.ax_reset, "Zurück")
-        self.btn_reset.on_clicked(self._reset)
-
-    def _setup_artists(self):
-        self.phasor_arrow = FancyArrowPatch(
-            posA=(0, 0), posB=(1.03, 0),
-            arrowstyle="-|>", mutation_scale=18,
-            color="red", linewidth=2.8, zorder=9,
-            shrinkA=0, shrinkB=0
-        )
-        self.ax_circle.add_patch(self.phasor_arrow)
-
-        (self.projection_to_baseline,) = self.ax_circle.plot(
-            [], [], color="black", linestyle=":", linewidth=1.25, zorder=6
-        )
-
-        self.alpha_arc = Arc(
-            (0, 0), 0.76, 0.76,
-            angle=0, theta1=0, theta2=0,
-            color="black", linewidth=1.25, zorder=7
-        )
-        self.ax_circle.add_patch(self.alpha_arc)
-        self.alpha_text = self.ax_circle.text(
-            0.22, 0.0, r"$\alpha$", fontsize=13,
-            ha="center", va="center", zorder=8
-        )
-
-        (self.sine_line,) = self.ax_sine.plot([], [], color="blue", linewidth=1.6, zorder=6)
-        (self.sine_dot,) = self.ax_sine.plot([], [], "o", color="red", markersize=5.5, zorder=7)
-
-        (self.vertical_marker,) = self.ax_sine.plot(
-            [], [], color="black", linestyle=":", linewidth=1.65, alpha=0.85, zorder=5
-        )
-
-        self.projection_to_sine = ConnectionPatch(
-            xyA=(1, 0), coordsA="data", axesA=self.ax_circle,
-            xyB=(0, 0), coordsB="data", axesB=self.ax_sine,
-            color="black", linestyle=":", linewidth=1.15,
-            zorder=5, clip_on=False
-        )
-        self.fig.add_artist(self.projection_to_sine)
-
-        # Beschriftung links von den Buttons und unterhalb des Reglers.
-        self.angle_text = self.fig.text(0.81, 0.034, "", fontsize=10.5, ha="right", va="center")
-
-    def _slider_changed(self, value):
-        self.alpha = float(value)
-        self.update(self.alpha)
-
-    def _toggle_animation(self, _event):
-        self.running = not self.running
-        self.btn_play.label.set_text("Stopp" if self.running else "Start")
-        if self.running:
-            self.timer.start()
-        else:
-            self.timer.stop()
-        self.fig.canvas.draw_idle()
-
-    def _reset(self, _event):
-        self.running = False
+    def stop(self):
+        self.running=False
         self.timer.stop()
-        self.btn_play.label.set_text("Start")
-        self.slider.set_val(0)
+        self.play.label.set_text("Start")
 
-    def _animation_tick(self):
-        if not self.running:
-            return
-        new_alpha = self.alpha + ANIMATION_STEP
-        if new_alpha > MAX_ALPHA:
-            new_alpha = 0.0
-        self.slider.set_val(new_alpha)
+    def toggle_play(self,_event):
+        if self.running:self.stop()
+        else:
+            if self.t>=self.end()-1e-9:self.t=0
+            self.running=True
+            self.last=time.monotonic()
+            self.play.label.set_text("Pause")
+            self.timer.start()
+        self.draw()
 
-    def update(self, alpha):
-        x = np.cos(alpha)
-        y = np.sin(alpha)
+    def tick(self):
+        if not self.running:return
+        now=time.monotonic()
+        dt=max(0,now-self.last)*self.speed.val
+        self.last=now
+        self.t=min(self.end(),self.t+dt)
+        self.syncing=True
+        try:self.sync("t")
+        finally:self.syncing=False
+        if self.t>=self.end()-1e-9:self.stop()
+        self.draw()
 
-        arrow_factor = 1.03
-        arrow_x = arrow_factor * x
-        arrow_y = arrow_factor * y
-        self.phasor_arrow.set_positions((0, 0), (arrow_x, arrow_y))
+    def rewind_time(self,_event):
+        self.set_value("t",0,False)
 
-        self.projection_to_baseline.set_data([x, x], [y, 0])
-        self.projection_to_sine.xy1 = (x, y)
-        self.projection_to_sine.xy2 = (alpha, y)
+    def reset(self,_event):
+        self.stop();self.p=DEFAULT.copy();self.t=0
+        self.syncing=True
+        try:
+            for k in self.sliders:self.sync(k)
+            self.speed.set_val(1)
+        finally:self.syncing=False
+        for i,state in enumerate((True,False)):
+            if self.checks.get_status()[i]!=state:self.checks.set_active(i)
+        self.draw()
 
-        angle_deg = np.degrees(alpha) % 360.0
-        if np.isclose(angle_deg, 0.0) and alpha > 0:
-            angle_deg = 360.0
-
-        self.alpha_arc.theta1 = 0
-        self.alpha_arc.theta2 = angle_deg
-
-        middle_deg = angle_deg / 2.0 if angle_deg > 0 else 8.0
-        r_text = 0.245
-        self.alpha_text.set_position((
-            r_text * np.cos(np.deg2rad(middle_deg)),
-            r_text * np.sin(np.deg2rad(middle_deg))
-        ))
-
-        n = max(2, int(1400 * alpha / MAX_ALPHA))
-        xs = np.linspace(0, alpha, n)
-        ys = np.sin(xs)
-        self.sine_line.set_data(xs, ys)
-        self.sine_dot.set_data([alpha], [y])
-        self.vertical_marker.set_data([alpha, alpha], [y, 0])
-
-        deg = np.degrees(alpha)
-        alpha_2pi = alpha / (2 * np.pi)
-        self.angle_text.set_text(
-            rf"$\alpha={format(deg, '.0f').replace('.', ',')}^\circ$   |   $\alpha={format(alpha_2pi, '.2f').replace('.', ',')}\cdot 2\pi$"
-        )
-
+    def draw(self):
+        A,f,phi0=(self.p[k] for k in ("A","f","phi0"))
+        omega,T,phi,x,s=model(A,f,phi0,self.t)
+        c,g=self.circle_ax,self.graph_ax
+        if self.connection is not None:
+            self.connection.remove();self.connection=None
+        c.clear();g.clear()
+        lim=.62
+        for ax in (c,g):
+            ax.set_ylim(-lim,lim)
+            ax.yaxis.set_major_locator(MultipleLocator(.2))
+            ax.yaxis.set_major_formatter(FuncFormatter(lambda y,_:de(y,2)))
+            ax.grid(True,color=GRID,linewidth=.7)
+            ax.axhline(0,color=MUTED,lw=1)
+            for spine in ax.spines.values():spine.set_color("#bac8d5")
+        c.set_xlim(-lim,lim);c.set_aspect("equal",adjustable="box")
+        c.xaxis.set_major_locator(MultipleLocator(.2))
+        c.xaxis.set_major_formatter(FuncFormatter(lambda x,_:de(x,2)))
+        c.tick_params(labelbottom=False)
+        c.axvline(0,color=MUTED,lw=1)
+        c.set_ylabel(r"$s$ / m",fontsize=11)
+        c.text(.96,.04,r"$x$ / m",transform=c.transAxes,ha="right",color=MUTED,fontsize=11)
+        c.add_patch(Circle((0,0),A,fill=False,color=RED,lw=1.8,zorder=3))
+        c.add_patch(FancyArrowPatch((0,0),(x,s),arrowstyle="-|>",mutation_scale=17,shrinkA=0,shrinkB=0,color=RED,lw=2.3,zorder=6))
+        c.plot([x],[s],"o",color=RED,ms=5,zorder=7)
+        c.text(.55*x-.038*np.sin(phi),.55*s+.038*np.cos(phi),r"$A$",color=RED,fontsize=11,ha="center",va="center",zorder=8)
+        ang=(np.degrees(phi)%360) if phi>=0 else -(abs(np.degrees(phi))%360)
+        ar=.47*A
+        if abs(ang)>1e-6:
+            c.add_patch(Arc((0,0),2*ar,2*ar,theta1=min(0,ang),theta2=max(0,ang),color=DARK,lw=1.2,zorder=4))
+            mid=np.radians(ang/2)
+            c.text((ar+.043)*np.cos(mid),(ar+.043)*np.sin(mid),r"$\varphi$",fontsize=11,ha="center",va="center",color=DARK)
+        # Drehsinn; für jede Frequenz ist omega positiv.
+        ra=min(A+.065,.56)
+        th=np.radians(np.linspace(73,132,35))
+        c.plot(ra*np.cos(th),ra*np.sin(th),color=MUTED,lw=1.5)
+        c.annotate("",(ra*np.cos(th[-1]),ra*np.sin(th[-1])),
+                   (ra*np.cos(th[-3]),ra*np.sin(th[-3])),
+                   arrowprops=dict(arrowstyle="->",color=MUTED,lw=1.5))
+        c.text(0,ra+.025,r"$\omega$",ha="center",fontsize=11,color=MUTED)
+        g.set_xlim(0,self.end())
+        ticks=np.arange(9)*T/4
+        g.set_xticks(ticks)
+        g.set_xticklabels([de(v,2) for v in ticks])
+        g.yaxis.tick_right()
+        g.text(.99,.96,r"$s$ / m",transform=g.transAxes,ha="right",fontsize=10,color=MUTED)
+        # Drei korrespondierende Skalen: Zeit, durchlaufener Winkel im Bogen- und Gradmaß.
+        g.text(-.025,-.033,r"$t$ / s",transform=g.transAxes,ha="right",va="center",fontsize=10,color=MUTED)
+        g.text(-.025,-.13,r"$\omega\,t$ / rad",transform=g.transAxes,ha="right",va="center",fontsize=10,color=MUTED)
+        g.text(-.025,-.198,r"$\omega\,t$ / °",transform=g.transAxes,ha="right",va="center",fontsize=10,color=MUTED)
+        for i in range(9):
+            g.text(i/8,-.13,pi_label(i),transform=g.transAxes,ha="center",va="center",fontsize=10,color=MUTED)
+            g.text(i/8,-.198,str(90*i),transform=g.transAxes,ha="center",va="center",fontsize=10,color=MUTED)
+        for val in (-A,A):g.axhline(val,color=BLUE,lw=.9,ls=":",alpha=.7)
+        if self.show_full:
+            tt=np.linspace(0,self.end(),1200)
+            g.plot(tt,A*np.sin(omega*tt+phi0),color=BLUE,lw=1.5,alpha=.27)
+        tt=np.linspace(0,self.t,max(2,int(1200*self.t/self.end())))
+        g.plot(tt,A*np.sin(omega*tt+phi0),color=BLUE,lw=2.5,zorder=5)
+        g.plot([self.t],[s],"o",color=RED,ms=6,zorder=8)
+        g.plot([self.t,self.t],[0,s],ls=":",color=MUTED,lw=1.2)
+        if self.show_projection:
+            c.plot([x,0],[s,s],ls="--",color=BLUE,lw=1.3,zorder=4)
+            c.plot([0,0],[0,s],color=BLUE,lw=2.5,zorder=5)
+            c.plot([0],[s],"o",color=BLUE,ms=5,zorder=6)
+            self.connection=ConnectionPatch(xyA=(x,s),coordsA=c.transData,
+                xyB=(self.t,s),coordsB=g.transData,color=BLUE,ls=":",lw=1.05,alpha=.8,zorder=3,clip_on=False)
+            self.fig.add_artist(self.connection)
+        self.info.set_text(
+            rf"$t={dm(self.t)}\,\mathrm{{s}}$     $s={dm(s)}\,\mathrm{{m}}$"+"\n"+
+            rf"$T={dm(T)}\,\mathrm{{s}}$     $\omega={dm(omega)}\,\mathrm{{rad/s}}$"+"\n"+
+            rf"$\varphi={dm(phi)}\,\mathrm{{rad}}={dm(np.degrees(phi),1)}^\circ$"+"\n"+
+            r"$\omega\,t$ = durchlaufener Winkel; $\varphi$ = Phase."+"\n"+
+            "Kreisbogen: Phase modulo 360°.")
         self.fig.canvas.draw_idle()
 
-    def show(self):
-        plt.show()
-
-
-if __name__ == "__main__":
-    Zeigerdiagramm().show()
+if __name__=="__main__":
+    app=Zeigerdiagramm()
+    plt.show()
