@@ -51,7 +51,7 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{10mm}
 {\large Elektrisches Feld, Magnetfeld und Induktion}\par
 \vspace{4mm}
-Stand: 22. Dezember 2026 \ensuremath{\cdot} 47 Simulationen\par
+Stand: 22. Dezember 2026 \ensuremath{\cdot} 48 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -536,7 +536,7 @@ Bei Abhängigkeitsuntersuchungen möglichst nur eine Grö\ss{}e ändern, andere 
 \clearpage
 \section{Elektromagnetische Induktion}
 \chapterstarttrue
-Zwölf Simulationen zur elektromagnetischen Induktion, Selbstinduktion, magnetischen Feldenergie und zum Wechselstrom.
+Dreizehn Simulationen zur elektromagnetischen Induktion, Selbstinduktion, magnetischen Feldenergie und zum Wechselstrom.
 
 \Simulation{Induktion durch Leiterbewegung}
 {https://kn-rbg.github.io/Physik_Induktion/simulationen/01_induktion_leiterbewegung/simulation.html}
@@ -697,6 +697,20 @@ Zwölf Simulationen zur elektromagnetischen Induktion, Selbstinduktion, magnetis
 \item Vergleiche die ideale mit der realen Spule bei unverändertem $L$ und $f$. Erkläre den Einfluss eines zunehmenden Wicklungswiderstands auf die Phasenverschiebung.}
 {$U(t)=\hat U\sin(\omega t)$, $I(t)=\hat I\sin(\omega t-\varphi)$, $\omega=2\pi\,f$, $\varphi=\omega\,\Delta t$. Für den ohmschen Widerstand gilt $Z=R$, $\varphi=0$; für den Kondensator $X_{\mathrm C}=1/(\omega\,C)$, $\varphi=-90^\circ$; für die ideale Spule $X_{\mathrm L}=\omega\,L$, $\varphi=90^\circ$. Reale Spule: $Z_{\mathrm L}=\sqrt{R_{\mathrm L}^2+(\omega\,L)^2}$ und $\tan\varphi=\omega\,L/R_{\mathrm L}$ bei $R_{\mathrm L}>0$.}
 {Sinusförmiger eingeschwungener Zustand; keine Einschaltvorgänge. Reale Spule als idealer Induktor mit konstantem Serienwiderstand. Zeiger und Zeitkurven mit getrennten Ma\ss{}stäben; Frequenzkurven theoretisch und doppeltlogarithmisch.}
+
+
+% induktion-rlc-reihenschaltung
+\Simulation{RLC-Reihenschaltung und Resonanz}
+{https://kn-rbg.github.io/Physik_Induktion/simulationen/13_rlc_reihenschaltung/simulation.html}
+{Den Zusammenhang zwischen Scheinwiderstand, Stromstärke, Phasenverschiebung und Resonanzfrequenz in einer RLC-Reihenschaltung verstehen.}
+{\item Stelle Scheitelspannung, Frequenz, ohmschen Gesamtwiderstand, Kapazität und Induktivität ein. Starte die Messung. Vergleiche Zeitdiagramm und Spannungszeiger.
+\item Verändere die Frequenz mit Schieberegler, Eingabefeld oder per Klick in die Kennlinien. Beobachte den Scheinwiderstand, den Differenzblindwiderstand und die Scheitelstromstärke.
+\item Blende die Teilspannungen im Zeitdiagramm sowie die Formeln und Resonanzfrequenz ein. Mit der Schaltfläche für die Resonanzfrequenz kannst du die zuvor ermittelte Frequenz überprüfen.}
+{\item Verwende $L=44\,\mathrm{mH}$ und $C=5\,\mathrm{\mu F}$. Ermittle die Frequenz maximaler Stromstärke. Begründe die Resonanz anhand des Zeigerdiagramms und der Widerstandskurven.
+\item Untersuche die Phasenverschiebung und die Teilspannungen unterhalb, bei und oberhalb der Resonanzfrequenz. Erkläre, weshalb die Scheitelspannungen an L und C bei Resonanz grö\ss{}er als die Quellenscheitelspannung sein können.
+\item Variiere jeweils R, L oder C. Untersuche die Lage, Höhe und Breite der Resonanzkurve. Berechne die Resonanzfrequenz für verschiedene Wertepaare.}
+{$X_{\mathrm L}=\omega\,L$, $X_{\mathrm C}=1/(\omega\,C)$, $Z=\sqrt{R^2+(X_{\mathrm L}-X_{\mathrm C})^2}$, $\hat I=\hat U/Z$, $\tan\varphi=(X_{\mathrm L}-X_{\mathrm C})/R$. Bei $f_0=1/(2\pi\,\sqrt{LC})$ gilt $X_{\mathrm L}=X_{\mathrm C}$, $Z=R$, $\varphi=0$, $\hat I_{\max}=\hat U/R$. Die Teilspannungen an L und C sind gleich gro\ss{} und entgegengesetzt. Zunehmendes R verringert und verbreitert das Strommaximum; $f_0$ bleibt bei konstantem L und C unverändert.}
+{Sinusförmiger eingeschwungener Zustand; idealer Kondensator und idealer Induktor mit konstantem ohmschem Gesamtwiderstand. Keine Transienten. Spannungszeiger mit gemeinsamer Skalierung, relativ zur Stromrichtung; Zeitdiagramm mit getrennten Skalen für U und I. Frequenzkurven theoretisch.}
 
 \end{document}
 

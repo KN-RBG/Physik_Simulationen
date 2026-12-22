@@ -944,6 +944,26 @@
       "qr_url": "assets/qr/induktion-wechselstromwiderstaende.svg"
     },
     {
+      "id": "induktion-rlc-reihenschaltung",
+      "titel": "RLC-Reihenschaltung und Resonanz",
+      "thema": "Induktion",
+      "beschreibung": "Siebkette mit Spannungszeigern, dynamischen Strom- und Spannungskurven, Frequenzabhängigkeit der Wechselstromwiderstände und Resonanzkurve.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Induktion",
+      "html_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/13_rlc_reihenschaltung/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Teilspannungen, Phasenverschiebung und Resonanzfrequenz; variabler Gesamtwiderstand sowie Kapazität und Induktivität.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/13_rlc_reihenschaltung/rlc_reihenschaltung.py",
+      "qr_url": "assets/qr/induktion-rlc-reihenschaltung.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
