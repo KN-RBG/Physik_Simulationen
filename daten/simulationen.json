@@ -1045,21 +1045,21 @@
     },
     {
       "id": "zeigerdiagramm",
-      "titel": "Zeigerdiagramm",
+      "titel": "Zeigerdiagramm und harmonische Schwingung",
       "thema": "Mechanische Schwingungen",
-      "beschreibung": "Kreisbewegung und Sinusfunktion",
+      "beschreibung": "Gleichförmige Kreisbewegung, Projektion auf die Schwingungsachse und Zeit-Auslenkungs-Diagramm mit variabler Amplitude, Frequenz und Anfangsphase.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
       ],
       "bildungsgaenge": [
         "G8"
       ],
-      "python_url": "https://github.com/KN-RBG/Zeigerdiagramm",
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Schwingungen",
       "html_url": "simulationen/zeigerdiagramm/index.html",
       "webprojekt_url": null,
-      "status": "Browser-Version zur Erprobung",
-      "hinweis": "Python und HTML verfügbar. Visueller Browser-/Gerätetest und Vergleich der Animation ausstehend; Klassenstufen und G8/G9 noch nicht geprüft. Öffentliche Python-Kopie verfügbar; grafischer Funktionstest und manuelle Freigabe noch ausstehend.",
-      "python_public": false,
+      "status": "Python freigegeben, HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Identischer vertikaler Maßstab, drei korrespondierende Skalen, Animation, Schieberegler und direkte Eingaben, optionale Projektion und vollständige Kurve. JavaScript-Logik und Diagrammrendering getestet; Browser-Praxistest offen.",
+      "python_public": true,
       "python_download_url": "downloads/python/zeigerdiagramm/zeigerdiagramm.py",
       "qr_url": "assets/qr/zeigerdiagramm.svg"
     },
