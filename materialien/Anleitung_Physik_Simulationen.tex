@@ -51,7 +51,7 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{10mm}
 {\large Elektrisches Feld, Magnetfeld und Induktion}\par
 \vspace{4mm}
-Stand: 22. Dezember 2026 \ensuremath{\cdot} 45 Simulationen\par
+Stand: 22. Dezember 2026 \ensuremath{\cdot} 46 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -671,7 +671,21 @@ Acht Simulationen zu Bewegungsinduktion, Flussdichteänderung, allgemeinem Induk
 {$A=2\,r\,d$, $\omega=2\,\pi\,f$, $T=1/f$, $\alpha=\omega\,t$. Mit $v=\omega\,r$ ergibt die Bewegungsinduktion $U_{\mathrm{ind}}=2\,n\,B\,d\,v\,\sin\alpha$. Allgemein gilt $\Phi=B\,A\,\cos\alpha$ und $U_{\mathrm{ind}}=-n\,\mathrm d\Phi/\mathrm dt=n\,B\,A\,\omega\,\sin(\omega\,t)$. Damit $\hat U=n\,B\,A\,\omega$. Maximaler Flussbetrag bedeutet im idealen Modell momentan $U_{\mathrm{ind}}=0$; bei verschwindendem Fluss ist der Spannungsbetrag maximal (für $B>0$).}
 {Homogenes, zeitlich konstantes Feld; gleichförmige Rotation und idealisierte rechteckige Windungen. Schaubilder schematisch, keine Last, Verluste oder magnetische Rückwirkung.}
 
+% induktion-effektivwerte
+\Simulation{Effektivwerte bei Wechselstrom}
+{https://kn-rbg.github.io/Physik_Induktion/simulationen/11_effektivwerte/simulation.html}
+{Den Effektivwert als Gleichspannung gleicher mittlerer Leistungswirkung verstehen und den Zusammenhang von Scheitelwert, Spannungsform und Effektivwert untersuchen.}
+{\item Wähle die Spannungsform, Scheitelspannung, Gleichspannung, Frequenz und den Widerstand der beiden gleichen Lampen. Starte die Messung. Vergleiche Helligkeit sowie Spannungs- und Leistungsdiagramme.
+\item Verändere die Gleichspannung, bis beide Lampen annähernd gleich hell erscheinen. Blende dann die Mittel- und Effektivwerte zur Kontrolle ein.
+\item Schalte die Integralfläche der ersten Periode zu. Vergleiche die Leistungskurve mit dem flächengleichen Rechteck. Die Schaltflächen für gleiche Scheitel- bzw. Effektivspannung dienen zur Kontrolle.}
+{\item Vergleiche die Lampen bei sinusförmiger Wechselspannung zunächst mit $U_{=}=\hat U$. Ermittle anschließend die Gleichspannung gleicher mittlerer Leistung und berechne das Verhältnis $U_{=}/\hat U$.
+\item Begründe, weshalb die Momentanleistung im ohmschen Widerstand trotz wechselnden Spannungsvorzeichens stets nichtnegativ ist. Bestimme aus der Fläche im Leistungsdiagramm die mittlere Leistung.
+\item Vergleiche Sinus, Rechteck, Sägezahn und Dreieck bei gleichem Scheitelwert. Prüfe, wie Frequenz und Widerstand den Effektivwert sowie die mittlere Leistung beeinflussen.}
+{$P(t)=U^2(t)/R$, $\overline P_{\sim}=W(T)/T=U_{\mathrm{eff}}^2/R$ mit $U_{\mathrm{eff}}=\sqrt{\frac1T\,\int_0^T U^2(t)\,\mathrm dt}$. Für Sinus gilt $U_{\mathrm{eff}}=\hat U/\sqrt2$, für symmetrisches Rechteck $\hat U$, für symmetrischen Sägezahn und Dreieck $\hat U/\sqrt3$. Bei $U_{=}=U_{\mathrm{eff}}$ stimmen die mittleren Leistungen beider gleichen Widerstände überein.}
+{Konstante ohmsche Widerstände; Lampenhelligkeit schematisch anhand der mittleren Leistung auf einer gemeinsamen relativen Skala. Keine reale Lampenkennlinie, keine thermische Trägheit, kein Flackern. Ideale symmetrische Spannungsformen ohne Gleichanteil.}
+
 \end{document}
+
 
 
 

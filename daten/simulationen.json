@@ -904,6 +904,26 @@
       "qr_url": "assets/qr/induktion-wechselspannung.svg"
     },
     {
+      "id": "induktion-effektivwerte",
+      "titel": "Effektivwerte bei Wechselstrom",
+      "thema": "Induktion",
+      "beschreibung": "Vergleich zweier ohmscher Lampen an Gleich- und Wechselspannung, Sinus-, Rechteck-, Sägezahn- und Dreieckspannung, Leistungsmittelwert und Effektivwerte.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Induktion",
+      "html_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/11_effektivwerte/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Integralfläche pro Periode, Helligkeitsvergleich über die mittlere Leistung, zuschaltbare Effektivwerte; idealisierte konstante Widerstände.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/11_effektivwerte/effektivwerte.py",
+      "qr_url": "assets/qr/induktion-effektivwerte.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
