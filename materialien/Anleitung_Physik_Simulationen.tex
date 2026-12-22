@@ -51,7 +51,7 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{10mm}
 {\large Elektrisches Feld, Magnetfeld und Induktion}\par
 \vspace{4mm}
-Stand: 22. Dezember 2026 \ensuremath{\cdot} 44 Simulationen\par
+Stand: 22. Dezember 2026 \ensuremath{\cdot} 45 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -658,7 +658,21 @@ Acht Simulationen zu Bewegungsinduktion, Flussdichteänderung, allgemeinem Induk
 {$E_{\mathrm{mag}}=\tfrac12 LI^2$; $P_{\mathrm{auf}}=LI\,\mathrm dI/\mathrm dt$, $P_{\mathrm{ab}}=-LI\,\mathrm dI/\mathrm dt$. Die Integralfläche entspricht der aufgenommenen bzw. abgegebenen Feldenergie. Beim Aufbau gilt $W_{\mathrm Q}=E_{\mathrm{mag}}+Q_{\mathrm{Sp}}$, beim Abbau $E_{\mathrm{mag},0}=E_{\mathrm{mag}}+Q_{\mathrm{Sp}}+Q_{\mathrm a}$. Die Energiedichte ist $\rho_{\mathrm{mag}}=E_{\mathrm{mag}}/V=B^2/(2\mu_0\mu_r)$.}
 {Konstante Induktivität, lineares magnetisches Material, idealer geschlossener Entladekreis. Im statischen Modus wird $B$ aus gewähltem $L$, $I$, $V$ und $\mu_r$ berechnet; homogenes Feld, keine Sättigung, Hysterese oder Streufelder.}
 
+% induktion-wechselspannung
+\Simulation{Erzeugung sinusförmiger Wechselspannung}
+{https://kn-rbg.github.io/Physik_Induktion/simulationen/10_wechselspannung/simulation.html}
+{Den sinusförmigen Verlauf der Induktionsspannung aus der gleichförmigen Rotation einer Leiterschleife im homogenen Magnetfeld erklären und die Scheitelspannung untersuchen.}
+{\item Stelle Windungszahl $n$, Flussdichte $B$, Leiterlänge $d$, Schleifenbreite $2\,r$ und Drehfrequenz $f$ ein. Starte die Messung; beobachte Drehstellung, Zeigerdiagramm und Spannungsverlauf.
+\item Pausiere und untersuche mit den $45^\circ$-Schritten markante Drehstellungen. Schalte Flächenprojektion, Geschwindigkeitskomponenten und bei Bedarf das Flussdiagramm zu.
+\item Wechsle zwischen Zeit und Winkel als horizontale Diagrammachse. Lies Scheitelspannung, Periodendauer und Momentanwerte ab.}
+{\item Beginne bei $\alpha=0$. Erstelle eine Tabelle für $0^\circ$, $45^\circ$, $90^\circ$ bis $360^\circ$ mit $A_\perp$, $\Phi$ und $U_{\mathrm{ind}}$. Begründe die Nullstellen und die Maxima der Spannung.
+\item Vergleiche die vertikale Projektion des Spannungszeigers mit dem Momentanwert im Diagramm. Erkläre den Vorzeichenwechsel nach einer halben Umdrehung.
+\item Verdopple jeweils $n$, $B$, $d$, $2\,r$ bzw. $f$ bei unveränderten übrigen Grö\ss{}en. Untersuche die Änderung der Scheitelspannung und der Periodendauer.}
+{$A=2\,r\,d$, $\omega=2\,\pi\,f$, $T=1/f$, $\alpha=\omega\,t$. Mit $v=\omega\,r$ ergibt die Bewegungsinduktion $U_{\mathrm{ind}}=2\,n\,B\,d\,v\,\sin\alpha$. Allgemein gilt $\Phi=B\,A\,\cos\alpha$ und $U_{\mathrm{ind}}=-n\,\mathrm d\Phi/\mathrm dt=n\,B\,A\,\omega\,\sin(\omega\,t)$. Damit $\hat U=n\,B\,A\,\omega$. Maximaler Flussbetrag bedeutet im idealen Modell momentan $U_{\mathrm{ind}}=0$; bei verschwindendem Fluss ist der Spannungsbetrag maximal (für $B>0$).}
+{Homogenes, zeitlich konstantes Feld; gleichförmige Rotation und idealisierte rechteckige Windungen. Schaubilder schematisch, keine Last, Verluste oder magnetische Rückwirkung.}
+
 \end{document}
+
 
 
 

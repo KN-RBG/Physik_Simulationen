@@ -884,6 +884,26 @@
       "qr_url": "assets/qr/induktion-energie-magnetfeld.svg"
     },
     {
+      "id": "induktion-wechselspannung",
+      "titel": "Erzeugung sinusförmiger Wechselspannung",
+      "thema": "Induktion",
+      "beschreibung": "Rotierende Leiterschleife im homogenen Magnetfeld: Drehstellung, Flächenprojektion, Geschwindigkeitskomponenten und synchrones Zeigerdiagramm mit Spannungskurve.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Induktion",
+      "html_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/10_wechselspannung/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "45°-Einzelschritte, Zeit- oder Winkelachse, optionales Flussdiagramm; gleichförmige Rotation ohne Last.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/10_wechselspannung/wechselspannung.py",
+      "qr_url": "assets/qr/induktion-wechselspannung.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
