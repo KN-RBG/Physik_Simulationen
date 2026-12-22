@@ -40,3 +40,5 @@ Für das **Sternbilder-/LED-Modell** wird zunächst noch kein öffentlicher Pyth
 5. Portal-Metadaten sowie gegebenenfalls erforderliche Hilfsdateien aktualisieren.
 
 Diese öffentlichen Dateien sind keine automatische Spiegelung der privaten Repositories.
+
+Die Python-Datei der Simulation 04 [Bewegungsgleichungen harmonischer Schwingungen](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/04_bewegungsgleichungen/bewegungsgleichungen.py) wird direkt aus dem öffentlichen Kapitel-Repository `Physik_Mechanische_Schwingungen` verlinkt (Pakete: numpy, matplotlib). Es ist keine zusätzliche Kopie im Download-Verzeichnis nötig.

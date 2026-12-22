@@ -49,9 +49,9 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{3mm}
 {\LARGE Handbuch für Unterricht und Selbststudium}\par
 \vspace{10mm}
-{\large Elektrisches Feld, Magnetfeld und Induktion}\par
+{\large Elektrisches Feld, Magnetfeld, Induktion und mechanische Schwingungen (Auswahl)}\par
 \vspace{4mm}
-Stand: 22. Dezember 2026 \ensuremath{\cdot} 49 Simulationen\par
+Stand: 22. Dezember 2026 \ensuremath{\cdot} 50 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -724,6 +724,25 @@ Vierzehn Simulationen zur elektromagnetischen Induktion, Selbstinduktion, magnet
 \item Variiere L und C. Überprüfe die berechnete Resonanzfrequenz. Untersuche den Einfluss der ohmschen Zweigwiderstände auf die Sperrwirkung.}
 {$\vec I=\vec I_{\mathrm C}+\vec I_{\mathrm L}$. Bei $f_0=1/(2\pi\,\sqrt{LC})$ sind im idealen Parallelkreis die beiden Zweigströme gleich gro\ss{} und gegenphasig: $\hat I=0$, $Z\to\infty$. Im realen Versuch ist der Gesamtstrom bei minimaler Stromstärke nicht null; die Sperrfrequenz $f_{\mathrm S}$ kann von $f_0$ abweichen.}
 {Stationärer sinusförmiger Wechselstrom. Reale Lampen als konstante ohmsche Widerstände; Helligkeit schematisch aus mittlerer Leistung. Im Idealversuch sind die Zweiglampen verlustfreie virtuelle Stromanzeigen. Keine reale Lampenkennlinie oder Einschaltvorgänge.}
+
+
+\clearpage
+\section{Mechanische Schwingungen (Auswahl)}
+\chapterstarttrue
+Diese Erweiterung dokumentiert die freigegebene Simulation 04. Die bereits veröffentlichten Simulationen 01--03 und die Fourier-Vertiefungen bleiben über das Simulationsportal erreichbar.
+
+% bewegungsgleichungen
+\Simulation{Bewegungsgleichungen harmonischer Schwingungen}
+{https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/04_bewegungsgleichungen/simulation.html}
+{Auslenkung, Geschwindigkeit und Beschleunigung eines harmonischen Schwingers als zusammenhängende Zeitfunktionen verstehen; Ableitungen und Phasenverschiebungen an Tangenten und Diagrammen erkennen.}
+{\item Wähle die Startform $\sin$, $-\sin$, $\cos$ oder $-\cos$ und verändere bei Bedarf die Anfangsphase $\varphi_0$. Stelle Amplitude, Frequenz und Zeit über Regler oder Eingabefelder ein.
+\item Starte oder pausiere die Wiedergabe. Die drei Kurven werden synchron bis zur Zeitmarke aufgebaut. Klicke in eines der Diagramme oder spule zurück.
+\item Blende Tangenten und Steigungsdreiecke, Phasenvergleich und die Vektoren am Schwinger ein oder aus. Setze die Simulation für eine neue Untersuchung zurück.}
+{\item Stelle $\hat{s}=0{,}20\,\mathrm{m}$ und $f=0{,}50\,\mathrm{Hz}$ ein. Bestimme $s$, $v$ und $a$ bei $t=0$ für alle vier Startformen. Vergleiche mit deinen Rechnungen.
+\item Untersuche die Phasenverschiebungen und ordne die Zeitpunkte maximaler Auslenkung, Geschwindigkeit und Beschleunigung zu. Prüfe an den Steigungsdreiecken die Ableitungen.
+\item Stelle $t=0{,}75\,\mathrm{s}$ und $f=0{,}50\,\mathrm{Hz}$ ein und ändere die Frequenz auf $1{,}00\,\mathrm{Hz}$. Erkläre die angepasste Zeitmarke und vergleiche die durchlaufene Phase.}
+{$s(t)=\hat{s}\,\sin(\omega\,t+\varphi_0)$, $v(t)=\hat{s}\,\omega\,\cos(\omega\,t+\varphi_0)$, $a(t)=-\omega^2\,s(t)$ mit $\omega=2\pi\,f$. Die Geschwindigkeit eilt der Auslenkung um $\pi/2$ voraus; Beschleunigung und Auslenkung sind gegenphasig. Bei $\hat{s}=0{,}20\,\mathrm{m}$, $f=0{,}50\,\mathrm{Hz}$ gilt $\hat v\approx0{,}628\,\mathrm{m/s}$ und $\hat a\approx1{,}974\,\mathrm{m/s^2}$. Die Frequenzänderung bei gleicher durchlaufener Phase führt zu $t=0{,}375\,\mathrm{s}$.}
+{Ideale ungedämpfte eindimensionale harmonische Schwingung. Geschwindigkeit und Beschleunigung sind am Schwinger separat skaliert; Kurven zeigen zwei Perioden. Die Modellwerte sind keine realen Experimentaldaten.}
 
 \end{document}
 

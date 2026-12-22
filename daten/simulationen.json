@@ -1044,26 +1044,6 @@
       "qr_url": "assets/qr/mehrfachspalt.svg"
     },
     {
-      "id": "zeigerdiagramm",
-      "titel": "Zeigerdiagramm und harmonische Schwingung",
-      "thema": "Mechanische Schwingungen",
-      "beschreibung": "Gleichförmige Kreisbewegung, Projektion auf die Schwingungsachse und Zeit-Auslenkungs-Diagramm mit variabler Amplitude, Frequenz und Anfangsphase.",
-      "klassenstufen": [
-        "Kursstufe JG1/JG2"
-      ],
-      "bildungsgaenge": [
-        "G8"
-      ],
-      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Schwingungen",
-      "html_url": "simulationen/zeigerdiagramm/index.html",
-      "webprojekt_url": null,
-      "status": "Python freigegeben, HTML verfügbar; HTML-Praxistest offen",
-      "hinweis": "Identischer vertikaler Maßstab, drei korrespondierende Skalen, Animation, Schieberegler und direkte Eingaben, optionale Projektion und vollständige Kurve. JavaScript-Logik und Diagrammrendering getestet; Browser-Praxistest offen.",
-      "python_public": true,
-      "python_download_url": "downloads/python/zeigerdiagramm/zeigerdiagramm.py",
-      "qr_url": "assets/qr/zeigerdiagramm.svg"
-    },
-    {
       "id": "federschwerependel",
       "titel": "Federschwerependel – Grundlagen",
       "thema": "Mechanische Schwingungen",
@@ -1084,24 +1064,64 @@
       "qr_url": "assets/qr/federschwerependel.svg"
     },
     {
-      "id": "schwingkreis-vergleich",
-      "titel": "Schwingkreis und Federpendel",
-      "thema": "Elektromagnetische Schwingungen und Wellen",
-      "beschreibung": "Vergleich elektrischer und mechanischer Schwingungen",
+      "id": "sinus-geogebra",
+      "titel": "Sinus- und Cosinusfunktionen",
+      "thema": "Mechanische Schwingungen",
+      "beschreibung": "Mathematische Transformationen und harmonische Schwingungen: Amplitude, Phase, Frequenz und Periodendauer.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
       ],
       "bildungsgaenge": [
         "G8"
       ],
-      "python_url": "https://github.com/KN-RBG/schwingkreis_-vergleich",
-      "html_url": "simulationen/schwingkreis-vergleich/index.html",
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Schwingungen",
+      "html_url": "simulationen/sinusfunktion/index.html",
       "webprojekt_url": null,
-      "status": "Browser-Version zur Erprobung",
-      "hinweis": "Erste HTML-Version mit synchronem LC-Schwingkreis und Federschwinger, Energieverteilung, Phasenregler, Tempo und Viertelperiodenschritten. Fachlicher und visueller Vergleichstest mit Python-Version noch ausstehend.",
+      "status": "Python freigegeben, HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Zwei Ansichten (Mathematik und Physik), frei einstellbare Parameter, Sinus und Cosinus einzeln oder gleichzeitig, einblendbare Amplituden- und Periodenmarkierungen. HTML-Funktionstest mit JavaScript; visueller Browser-Praxistest offen.",
       "python_public": true,
-      "python_download_url": "downloads/python/schwingkreis-vergleich/schwingkreis_vergleich.py",
-      "qr_url": "assets/qr/schwingkreis-vergleich.svg"
+      "python_download_url": "downloads/python/sinus-geogebra/sinusfunktion.py",
+      "qr_url": "assets/qr/sinusfunktion.svg"
+    },
+    {
+      "id": "zeigerdiagramm",
+      "titel": "Zeigerdiagramm und harmonische Schwingung",
+      "thema": "Mechanische Schwingungen",
+      "beschreibung": "Gleichförmige Kreisbewegung, Projektion auf die Schwingungsachse und Zeit-Auslenkungs-Diagramm mit variabler Amplitude, Frequenz und Anfangsphase.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Schwingungen",
+      "html_url": "simulationen/zeigerdiagramm/index.html",
+      "webprojekt_url": null,
+      "status": "Python freigegeben, HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Identischer vertikaler Maßstab, drei korrespondierende Skalen, Animation, Schieberegler und direkte Eingaben, optionale Projektion und vollständige Kurve. JavaScript-Logik und Diagrammrendering getestet; Browser-Praxistest offen.",
+      "python_public": true,
+      "python_download_url": "downloads/python/zeigerdiagramm/zeigerdiagramm.py",
+      "qr_url": "assets/qr/zeigerdiagramm.svg"
+    },
+    {
+      "id": "bewegungsgleichungen",
+      "titel": "Bewegungsgleichungen harmonischer Schwingungen",
+      "thema": "Mechanische Schwingungen",
+      "beschreibung": "Synchrone Zeitdiagramme für Auslenkung, Geschwindigkeit und Beschleunigung; vier Startfunktionen, frei einstellbare Anfangsphase, Tangenten und Phasenvergleich.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Schwingungen",
+      "html_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/04_bewegungsgleichungen/simulation.html",
+      "webprojekt_url": null,
+      "status": "HTML freigegeben (22.12.2026); Python-Prototyp/Download verfügbar",
+      "hinweis": "Persönlicher HTML-Praxistest des Nutzers erfolgreich; 77 Prüfgruppen einschließlich 316 Python/JavaScript-Vergleichsfällen und 216 Ableitungsvergleichen bestanden. Python-Gerätetest separat offen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/04_bewegungsgleichungen/bewegungsgleichungen.py",
+      "qr_url": "assets/qr/bewegungsgleichungen.svg"
     },
     {
       "id": "fourier",
@@ -1143,6 +1163,26 @@
       "python_download_url": "downloads/python/fourier/Fourier_Demo_GUI.py"
     },
     {
+      "id": "schwingkreis-vergleich",
+      "titel": "Schwingkreis und Federpendel",
+      "thema": "Elektromagnetische Schwingungen und Wellen",
+      "beschreibung": "Vergleich elektrischer und mechanischer Schwingungen",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/schwingkreis_-vergleich",
+      "html_url": "simulationen/schwingkreis-vergleich/index.html",
+      "webprojekt_url": null,
+      "status": "Browser-Version zur Erprobung",
+      "hinweis": "Erste HTML-Version mit synchronem LC-Schwingkreis und Federschwinger, Energieverteilung, Phasenregler, Tempo und Viertelperiodenschritten. Fachlicher und visueller Vergleichstest mit Python-Version noch ausstehend.",
+      "python_public": true,
+      "python_download_url": "downloads/python/schwingkreis-vergleich/schwingkreis_vergleich.py",
+      "qr_url": "assets/qr/schwingkreis-vergleich.svg"
+    },
+    {
       "id": "motorkennlinie",
       "titel": "Motorkennlinie – Theorie",
       "thema": "Weitere Themen",
@@ -1171,26 +1211,6 @@
       "hinweis": "Python-Download erst nach Prüfung der Astronomie-Abhängigkeiten und Datenabfragen; privates Entwicklungsprojekt.",
       "python_public": false,
       "python_download_url": null
-    },
-    {
-      "id": "sinus-geogebra",
-      "titel": "Sinus- und Cosinusfunktionen",
-      "thema": "Mechanische Schwingungen",
-      "beschreibung": "Mathematische Transformationen und harmonische Schwingungen: Amplitude, Phase, Frequenz und Periodendauer.",
-      "klassenstufen": [
-        "Kursstufe JG1/JG2"
-      ],
-      "bildungsgaenge": [
-        "G8"
-      ],
-      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Schwingungen",
-      "html_url": "simulationen/sinusfunktion/index.html",
-      "webprojekt_url": null,
-      "status": "Python freigegeben, HTML verfügbar; HTML-Praxistest offen",
-      "hinweis": "Zwei Ansichten (Mathematik und Physik), frei einstellbare Parameter, Sinus und Cosinus einzeln oder gleichzeitig, einblendbare Amplituden- und Periodenmarkierungen. HTML-Funktionstest mit JavaScript; visueller Browser-Praxistest offen.",
-      "python_public": true,
-      "python_download_url": "downloads/python/sinus-geogebra/sinusfunktion.py",
-      "qr_url": "assets/qr/sinusfunktion.svg"
     },
     {
       "id": "reflexion-wellenende",

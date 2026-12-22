@@ -7,3 +7,7 @@ Nach jeder fertiggestellten Simulation bzw. Aktualisierung einer öffentlichen V
 
 
 Die Themenzuordnung folgt den eigenständigen Kapiteln Elektrisches Feld, Magnetisches Feld, Induktion, Mechanische Schwingungen und Mechanische Wellen. Kategorien im Themenfilter, in `assets/app.js` und in `daten/simulationen.json` konsistent halten.
+
+## Mechanische Schwingungen (22.12.2026)
+
+Die Karten stehen in Unterrichtsreihenfolge: 01 Federschwerependel – Grundlagen, 02 Sinus- und Cosinusfunktionen, 03 Zeigerdiagramm, 04 Bewegungsgleichungen harmonischer Schwingungen; anschließend Fourier-Transformation und Fourier-Epizykel (Vertiefungen). Simulation 04 ist nach persönlichem HTML-Praxistest freigegeben. [HTML-Version](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/04_bewegungsgleichungen/simulation.html) und [Python-Download](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/04_bewegungsgleichungen/bewegungsgleichungen.py) verweisen auf die kanonischen Dateien im Kapitel-Repository; der neue QR-Code liegt unter `assets/qr/bewegungsgleichungen.svg`. Bestehende URLs und Karten bleiben erhalten.
