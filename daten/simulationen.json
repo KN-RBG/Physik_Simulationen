@@ -824,6 +824,26 @@
       "qr_url": "assets/qr/induktion-wirbelstrombremse.svg"
     },
     {
+      "id": "induktion-selbstinduktion",
+      "titel": "Selbstinduktion beim Ein- und Ausschalten",
+      "thema": "Induktion",
+      "beschreibung": "Reale Spule parallel zu Widerstand: Ein- und Ausschaltvorgang, Stromstärken, Spannungsverläufe und unabhängig wählbarer Tangentenpunkt.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Induktion",
+      "html_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/07_selbstinduktion/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Zeitkonstanten, Stromstetigkeit, Steigungsdreieck und Bestimmung der Induktivität. Idealer Schalter mit geschlossenem Entladestromkreis.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/07_selbstinduktion/selbstinduktion.py",
+      "qr_url": "assets/qr/induktion-selbstinduktion.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",

@@ -51,7 +51,7 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{10mm}
 {\large Elektrisches Feld, Magnetfeld und Induktion}\par
 \vspace{4mm}
-Stand: 22. Dezember 2026 \ensuremath{\cdot} 41 Simulationen\par
+Stand: 22. Dezember 2026 \ensuremath{\cdot} 42 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -536,7 +536,7 @@ Bei Abhängigkeitsuntersuchungen möglichst nur eine Grö\ss{}e ändern, andere 
 \clearpage
 \section{Elektromagnetische Induktion}
 \chapterstarttrue
-Sechs Simulationen zu Bewegungsinduktion, Flussdichteänderung, allgemeinem Induktionsgesetz, Lenz'scher Regel und Wirbelströmen.
+Sieben Simulationen zu Bewegungsinduktion, Flussdichteänderung, allgemeinem Induktionsgesetz, Lenz'scher Regel, Wirbelströmen und Selbstinduktion.
 
 \Simulation{Induktion durch Leiterbewegung}
 {https://kn-rbg.github.io/Physik_Induktion/simulationen/01_induktion_leiterbewegung/simulation.html}
@@ -619,7 +619,21 @@ Sechs Simulationen zu Bewegungsinduktion, Flussdichteänderung, allgemeinem Indu
 {Im vereinfachten Modell gilt $F_{\mathrm{mag}}=-k(x)v_x$ mit $k(x)\geq0$, $P_R=k(x)v_x^2$. Bei freier gerader Bewegung gilt $ma_x=F_{\mathrm{mag}}$ und $E_{\mathrm{kin}}+Q=E_{\mathrm{kin},0}$; beim Pendel kommt $E_{\mathrm{pot}}$ hinzu. Schlitze verkleinern die wirksamen Strompfade und vermindern die Bremswirkung. Im Nichtleiter flie\ss{}en keine Wirbelströme.}
 {Senkrechtes, begrenztes Magnetfeld mit glattem Randübergang; schematische Ersatzschleifen statt räumlicher Stromdichteverteilung. Platte bleibt aufrecht, Pendel als Punktmasse. Keine Selbstinduktion, magnetische Rückwirkung, Luft- oder Lagerreibung. Modellwerte dienen qualitativen Vergleichen, nicht der genauen Vorhersage realer Versuche.}
 
+% induktion-selbstinduktion
+\Simulation{Selbstinduktion beim Ein- und Ausschalten}
+{https://kn-rbg.github.io/Physik_Induktion/simulationen/07_selbstinduktion/simulation.html}
+{Verzögerte Stromänderung in einer realen Spule erklären, den Einfluss der Induktivität und der Widerstände untersuchen und $L$ aus der Steigung einer Stromkurve bestimmen.}
+{\item Wähle Einschalten, Ausschalten (stationär bestromte Spule) oder Ein- und Ausschalten. Stelle Quellenspannung, Induktivität, Spulen- und Parallelwiderstand sowie Messdauer ein.
+\item Starte die Messung. Beobachte die Schaltung, beide Stromstärken, die Selbstinduktionsspannung und bei Bedarf die Klemmenspannung und den ohmschen Spannungsabfall.
+\item Aktiviere die Tangente. Wähle ihren Punkt unabhängig vom Messzeitpunkt im Stromdiagramm oder über die Eingabe $t_{\mathrm T}$. Lies $\Delta I$, $\Delta t$ und die Steigung ab.}
+{\item Vergleiche beim Einschalten die beiden Stromstärken. Erkläre den verzögerten Anstieg des Spulenstroms und bestimme $L$ mit der Tangente.
+\item Untersuche den Einfluss von $L$ und $R_{\mathrm{Sp}}$ auf Anfangssteigung, Endstrom und Zeitkonstante.
+\item Vergleiche beim Ausschalten zwei Werte von $R_2$. Begründe den schnelleren Stromabbau und den Betrag sowie das Vorzeichen von $U_{\mathrm{ind}}$. Untersuche im kombinierten Versuch die Stromstetigkeit an der Schaltstelle.}
+{$U_{\mathrm{ind}}=-L\,\mathrm dI_{\mathrm{Sp}}/\mathrm dt$; Einschalten: $\mathrm dI_{\mathrm{Sp}}/\mathrm dt=(U_0-R_{\mathrm{Sp}}I_{\mathrm{Sp}})/L$, $\tau_{\mathrm{ein}}=L/R_{\mathrm{Sp}}$. Ausschalten: $\mathrm dI_{\mathrm{Sp}}/\mathrm dt=-(R_{\mathrm{Sp}}+R_2)I_{\mathrm{Sp}}/L$, $\tau_{\mathrm{aus}}=L/(R_{\mathrm{Sp}}+R_2)$. Die Klemmenspannung ist $U_{\mathrm{Sp}}=R_{\mathrm{Sp}}I_{\mathrm{Sp}}-U_{\mathrm{ind}}$. Beim idealen Umschalten bleibt der Spulenstrom stetig.}
+{Konstante Induktivität und Widerstände, ideale Quelle und Schalter; geschlossener Entladestromkreis über den Parallelwiderstand. Keine parasitären Kapazitäten, Sättigung oder Funkenüberschläge. An der Schaltstelle wird die rechtsseitige Ableitung verwendet.}
+
 \end{document}
+
 
 
 
