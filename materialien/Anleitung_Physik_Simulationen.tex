@@ -51,7 +51,7 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{10mm}
 {\large Elektrisches Feld, Magnetfeld und Induktion}\par
 \vspace{4mm}
-Stand: 22. Dezember 2026 \ensuremath{\cdot} 46 Simulationen\par
+Stand: 22. Dezember 2026 \ensuremath{\cdot} 47 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -536,7 +536,7 @@ Bei Abhängigkeitsuntersuchungen möglichst nur eine Grö\ss{}e ändern, andere 
 \clearpage
 \section{Elektromagnetische Induktion}
 \chapterstarttrue
-Acht Simulationen zu Bewegungsinduktion, Flussdichteänderung, allgemeinem Induktionsgesetz, Lenz'scher Regel, Wirbelströmen, Selbstinduktion und Induktivität.
+Zwölf Simulationen zur elektromagnetischen Induktion, Selbstinduktion, magnetischen Feldenergie und zum Wechselstrom.
 
 \Simulation{Induktion durch Leiterbewegung}
 {https://kn-rbg.github.io/Physik_Induktion/simulationen/01_induktion_leiterbewegung/simulation.html}
@@ -683,6 +683,20 @@ Acht Simulationen zu Bewegungsinduktion, Flussdichteänderung, allgemeinem Induk
 \item Vergleiche Sinus, Rechteck, Sägezahn und Dreieck bei gleichem Scheitelwert. Prüfe, wie Frequenz und Widerstand den Effektivwert sowie die mittlere Leistung beeinflussen.}
 {$P(t)=U^2(t)/R$, $\overline P_{\sim}=W(T)/T=U_{\mathrm{eff}}^2/R$ mit $U_{\mathrm{eff}}=\sqrt{\frac1T\,\int_0^T U^2(t)\,\mathrm dt}$. Für Sinus gilt $U_{\mathrm{eff}}=\hat U/\sqrt2$, für symmetrisches Rechteck $\hat U$, für symmetrischen Sägezahn und Dreieck $\hat U/\sqrt3$. Bei $U_{=}=U_{\mathrm{eff}}$ stimmen die mittleren Leistungen beider gleichen Widerstände überein.}
 {Konstante ohmsche Widerstände; Lampenhelligkeit schematisch anhand der mittleren Leistung auf einer gemeinsamen relativen Skala. Keine reale Lampenkennlinie, keine thermische Trägheit, kein Flackern. Ideale symmetrische Spannungsformen ohne Gleichanteil.}
+
+
+% induktion-wechselstromwiderstaende
+\Simulation{Widerstand, Kondensator und Spule im Wechselstromkreis}
+{https://kn-rbg.github.io/Physik_Induktion/simulationen/12_wechselstromwiderstaende/simulation.html}
+{Phasenlage von Spannung und Stromstärke sowie die Frequenzabhängigkeit ohmscher, kapazitiver und induktiver Widerstände untersuchen.}
+{\item Wähle Widerstand, Kondensator oder Spule; stelle Scheitelspannung, Frequenz und Bauteilwerte ein. Starte die Messung. Vergleiche Zeitverlauf und rotierende Zeiger.
+\item Verändere die Frequenz mit dem Schieberegler, Eingabefeld oder durch Klick in das Frequenzdiagramm. Lies Scheitelstromstärke und Zeitverschiebung ab. Blende Formeln und Phasenwinkel zur Kontrolle ein.
+\item Aktiviere die reale Spule und variiere den Wicklungswiderstand. Untersuche die Änderung von Phasenlage und Scheinwiderstand.}
+{\item Vergleiche die drei idealen Bauteile bei gleicher Frequenz. Bestimme aus den Nulldurchgängen die Zeitverschiebung und berechne den Phasenwinkel. Begründe, welche Grö\ss{}e vor- bzw. nacheilt.
+\item Verdopple die Frequenz bei konstanter Scheitelspannung. Bestimme jeweils $\hat U/\hat I$ und vergleiche den Verlauf im Frequenzdiagramm. Untersuche analog die Abhängigkeit von $C$ bzw. $L$.
+\item Vergleiche die ideale mit der realen Spule bei unverändertem $L$ und $f$. Erkläre den Einfluss eines zunehmenden Wicklungswiderstands auf die Phasenverschiebung.}
+{$U(t)=\hat U\sin(\omega t)$, $I(t)=\hat I\sin(\omega t-\varphi)$, $\omega=2\pi\,f$, $\varphi=\omega\,\Delta t$. Für den ohmschen Widerstand gilt $Z=R$, $\varphi=0$; für den Kondensator $X_{\mathrm C}=1/(\omega\,C)$, $\varphi=-90^\circ$; für die ideale Spule $X_{\mathrm L}=\omega\,L$, $\varphi=90^\circ$. Reale Spule: $Z_{\mathrm L}=\sqrt{R_{\mathrm L}^2+(\omega\,L)^2}$ und $\tan\varphi=\omega\,L/R_{\mathrm L}$ bei $R_{\mathrm L}>0$.}
+{Sinusförmiger eingeschwungener Zustand; keine Einschaltvorgänge. Reale Spule als idealer Induktor mit konstantem Serienwiderstand. Zeiger und Zeitkurven mit getrennten Ma\ss{}stäben; Frequenzkurven theoretisch und doppeltlogarithmisch.}
 
 \end{document}
 
