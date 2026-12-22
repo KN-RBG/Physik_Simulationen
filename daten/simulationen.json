@@ -844,6 +844,26 @@
       "qr_url": "assets/qr/induktion-selbstinduktion.svg"
     },
     {
+      "id": "induktion-induktivitaet",
+      "titel": "Induktivität einer Spule",
+      "thema": "Induktion",
+      "beschreibung": "Abhängigkeit der Induktivität von Windungszahl, Querschnitt, Spulenlänge und Kernmaterial; eigene Messreihen und Linearisierung.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Induktion",
+      "html_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/08_induktivitaet/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Modellkurve und Formeln zuschaltbar; Langspulenmodell mit linearem Kern, Selbstinduktionsspannung bei veränderlicher Stromänderungsrate.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/08_induktivitaet/induktivitaet.py",
+      "qr_url": "assets/qr/induktion-induktivitaet.svg"
+    },
+    {
       "id": "wellenueberlagerung",
       "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
       "thema": "Mechanische Schwingungen und Wellen",
