@@ -1065,21 +1065,21 @@
     },
     {
       "id": "federschwerependel",
-      "titel": "Federschwerependel",
+      "titel": "Federschwerependel – Grundlagen",
       "thema": "Mechanische Schwingungen",
-      "beschreibung": "Mechanische Schwingung einer Feder",
+      "beschreibung": "Unbelastete Feder, Ruhelage und Schwingungsbewegung; Einzelkräfte und Rückstellkraft, dynamische Auslenkungs- und Kraft-Auslenkungs-Diagramme.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
       ],
       "bildungsgaenge": [
         "G8"
       ],
-      "python_url": "https://github.com/KN-RBG/Federschwerependel",
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Schwingungen",
       "html_url": "simulationen/federschwerependel/index.html",
       "webprojekt_url": null,
-      "status": "Browser-Version zur Erprobung",
-      "hinweis": "HTML-Umsetzung mit Phasen-, Amplituden-, D- und m-Reglern sowie Kraftvektoren; physikalische Rechenfälle dokumentiert, visueller Browser-/Unterrichtstest ausstehend.",
-      "python_public": false,
+      "status": "Python und HTML verfügbar; HTML-Praxistest offen",
+      "hinweis": "Python freigegeben; HTML nach gleichem Modell. Masse, Federhärte und Amplitude variabel; Kraftgesetz optional einblendbar.",
+      "python_public": true,
       "python_download_url": "downloads/python/federschwerependel/federschwerependel_animation.py",
       "qr_url": "assets/qr/federschwerependel.svg"
     },

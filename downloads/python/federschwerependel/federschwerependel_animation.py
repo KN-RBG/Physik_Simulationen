@@ -1,439 +1,251 @@
+#!/usr/bin/env python3
+"""Kursstufe – 01 Federschwerependel: Grundlagen.
+Python 3, NumPy, Matplotlib, Pillow, Tkinter. --test: Modell- und Zeichentests.
+"""
+import math
+import sys
+import time
+import unittest
 import numpy as np
-import matplotlib.pyplot as plt
-from matplotlib.animation import FuncAnimation
-from matplotlib.widgets import Button, Slider, CheckButtons
+from matplotlib.figure import Figure
+from matplotlib.patches import Rectangle, FancyArrowPatch
+from matplotlib.ticker import FuncFormatter, MaxNLocator
 
-# Einheitliches deutsches Anzeigeformat; numerische Werte bleiben unverändert.
-from matplotlib.widgets import Slider as _BaseSlider
-from matplotlib.ticker import ScalarFormatter as _ScalarFormatter
-class Slider(_BaseSlider):
-    def _format(self, val):
-        return super()._format(val).replace(".", ",")
-class _GermanFormatter(_ScalarFormatter):
-    def _set_format(self):
-        super()._set_format()
-        # Matplotlib-Formatstring bleibt numerisch; Ausgabe wird separat lokalisiert.
-    def __call__(self, x, pos=None):
-        return super().__call__(x, pos).replace(".", ",")
-from matplotlib.axis import Axis as _Axis
-_original_default_ticks = _Axis._set_scale
-def _german_scale(self, *args, **kwargs):
-    _original_default_ticks(self, *args, **kwargs)
-    old = self.get_major_formatter()
-    if type(old) is _ScalarFormatter:
-        self.set_major_formatter(_GermanFormatter(useMathText=True))
-_Axis._set_scale = _german_scale
-
-# ------------------------------------------------------------
-# Federschwerependel – animierte Darstellung
-# ------------------------------------------------------------
-# Physikalisches Modell:
-#   m * y'' = m*g - D*(L - L0)
-#
-# y wächst nach unten.
-# L ist die aktuelle Federlänge.
-# ------------------------------------------------------------
-
-# Grundparameter
-g = 9.81          # m/s²
-L0 = 0.30         # unbelastete Federlänge in m
-A0 = 0.08         # Anfangsamplitude in m
-D0 = 12.0         # Federhärte in N/m
-m0 = 0.25         # Masse in kg
-
-# Zeichenparameter
-x_spring = 0.0
-spring_width = 0.035
-mass_width = 0.13
-mass_height = 0.075
-force_scale = 0.055  # m pro N für Pfeillängen
-
-fig, ax = plt.subplots(figsize=(8.8, 8.0))
-plt.subplots_adjust(left=0.08, right=0.72, bottom=0.51, top=0.94)
-
-ax.set_xlim(-0.55, 0.55)
-ax.set_ylim(1.05, -0.05)   # y-Achse nach unten
-ax.set_aspect('equal')
-ax.axis('off')
-ax.set_title("Federschwerependel: Bewegung und Kräfte", fontsize=15, pad=18)
-
-# Aufhängung
-ax.plot([-0.24, 0.24], [0.02, 0.02], color='black', lw=2)
-
-# Gleichgewichtslage – wird bei Änderungen von D oder m angepasst
-eq_line, = ax.plot([-0.05, 0.48], [0, 0], ls='--', lw=1.4, color='tab:blue', alpha=0.9)
-eq_label = ax.text(0.30, 0, "Gleichgewichtslage", va='bottom', fontsize=10, color='tab:blue')
-
-# Feder
-spring_line, = ax.plot([], [], color='black', lw=1.15)
-
-# Masse
-mass = plt.Rectangle(
-    (-mass_width / 2, 0.5),
-    mass_width,
-    mass_height,
-    facecolor='tab:green',
-    edgecolor='black',
-    lw=1.2
-)
-ax.add_patch(mass)
-
-# Einzelkräfte links neben dem Massekörper.
-# Beide beginnen am selben Angriffspunkt, damit ihre Beträge direkt
-# miteinander verglichen werden können.
-Fg_arrow = ax.annotate(
-    "", xy=(0, 0), xytext=(0, 0),
-    arrowprops=dict(arrowstyle='-|>', lw=2.3, color='tab:red')
-)
-Ff_arrow = ax.annotate(
-    "", xy=(0, 0), xytext=(0, 0),
-    arrowprops=dict(arrowstyle='-|>', lw=2.3, color='tab:blue')
-)
-fg_label = ax.text(0, 0, r"$F_{\mathrm{G}}$", color='tab:red', fontsize=11, ha='right', va='center')
-ff_label = ax.text(0, 0, r"$F_{\mathrm{F}}$", color='tab:blue', fontsize=11, ha='right', va='center')
-
-# Resultierende Kraft noch weiter links
-Fres_arrow = ax.annotate(
-    "", xy=(0, 0), xytext=(0, 0),
-    arrowprops=dict(arrowstyle='-|>', lw=2.7, color='tab:orange')
-)
-fres_label = ax.text(0, 0, r"$F_{\mathrm{res}}$", color='tab:orange', fontsize=11, ha='right', va='center')
-
-# Auslenkungspfeil rechts
-s_arrow = ax.annotate(
-    "", xy=(0, 0), xytext=(0, 0),
-    arrowprops=dict(arrowstyle='<->', lw=1.8, color='tab:purple')
-)
-s_label = ax.text(0, 0, r"$s$", color='tab:purple', fontsize=11, ha='left', va='center')
-
-# Wertebox rechts neben der Simulation
-info = fig.text(
-    0.76, 0.82, "",
-    fontsize=10.5,
-    va='top',
-    ha='left',
-    bbox=dict(boxstyle="round,pad=0.5", fc="white", ec="0.65")
-)
-
-# Checkboxen für die Kraftdarstellung
-ax_checks = plt.axes([0.75, 0.29, 0.22, 0.12])
-ax_checks.set_frame_on(False)
-check_buttons = CheckButtons(
-    ax_checks,
-    ["Einzelkräfte", "Resultierende Kraft"],
-    [True, True]
-)
-
-# Steuerung: Schwingungsphase, Amplitude, Federhärte D und Masse m
-# Der Phasenregler läuft während der Animation mit. Wird er von Hand
-# verschoben, pausiert die Animation und kann schrittweise untersucht werden.
-ax_phase = plt.axes([0.16, 0.18, 0.48, 0.028])
-phase_slider = Slider(
-    ax_phase,
-    r"Phase $\varphi$ [rad]",
-    0.0,
-    4 * np.pi,
-    valinit=0.0,
-    valstep=np.deg2rad(1.0)
-)
-
-ax_amp = plt.axes([0.16, 0.135, 0.48, 0.028])
-amp_slider = Slider(ax_amp, "Amplitude $A$", 0.01, 0.15, valinit=A0, valstep=0.005)
-
-ax_D = plt.axes([0.16, 0.09, 0.48, 0.028])
-D_slider = Slider(ax_D, r"Federhärte $D$ [N/m]", 8.0, 25.0, valinit=D0, valstep=0.5)
-
-ax_m = plt.axes([0.16, 0.045, 0.48, 0.028])
-m_slider = Slider(ax_m, r"Masse $m$ [kg]", 0.10, 0.40, valinit=m0, valstep=0.01)
-
-ax_btn = plt.axes([0.76, 0.07, 0.13, 0.065])
-pause_button = Button(ax_btn, "Pause")
-
-paused = False
-frame_counter = 0
-show_individual_forces = True
-show_resultant_force = True
-updating_phase_slider = False
-
-# Zeitdiagramm unmittelbar unter der mechanischen Animation.
-# Drei eigene farbige y-Skalen: reale Werte und reale Einheiten, nicht normiert.
-ax_time = fig.add_axes([0.12, 0.28, 0.48, 0.19])
-ax_vel = ax_time.twinx()
-ax_acc = ax_time.twinx()
-ax_acc.spines["right"].set_position(("outward", 54))
-ax_time.set_xlabel("Zeit $t$ in s", fontsize=9)
-ax_time.set_ylabel("$s$ in m", color="tab:purple", fontsize=9)
-ax_vel.set_ylabel("$v$ in m/s", color="tab:blue", fontsize=9)
-ax_acc.set_ylabel("$a$ in m/s²", color="tab:orange", fontsize=9)
-for plot_ax, color in ((ax_time, "tab:purple"), (ax_vel, "tab:blue"), (ax_acc, "tab:orange")):
-    plot_ax.tick_params(axis="y", colors=color, labelsize=8)
-ax_time.tick_params(axis="x", labelsize=8)
-ax_time.grid(True, alpha=0.25)
-ax_time.set_title("Zeitverläufe über zwei Perioden", fontsize=10)
-
-line_s, = ax_time.plot([], [], color="tab:purple", lw=1.7, label="$s(t)$")
-line_v, = ax_vel.plot([], [], color="tab:blue", lw=1.7, label="$v(t)$")
-line_a, = ax_acc.plot([], [], color="tab:orange", lw=1.7, label="$a(t)$")
-cursor = ax_time.axvline(0.0, color="0.2", ls="--", lw=1.2)
-dot_s, = ax_time.plot([], [], "o", color="tab:purple", ms=4)
-dot_v, = ax_vel.plot([], [], "o", color="tab:blue", ms=4)
-dot_a, = ax_acc.plot([], [], "o", color="tab:orange", ms=4)
-
-ax_curve_checks = fig.add_axes([0.75, 0.47, 0.22, 0.13])
-ax_curve_checks.set_frame_on(False)
-curve_checks = CheckButtons(ax_curve_checks, ["s(t)", "v(t)", "a(t)"], [True, True, True])
-show_curves = [True, True, True]
-
-
-def update_time_graph(phase, omega, amp, frame_time):
-    """Zwei Perioden und aktuellen Zeitpunkt; reale Achsenwerte je Größe."""
-    T = 2 * np.pi / omega
-    ts = np.linspace(0, 2 * T, 700)
-    phases = omega * ts
-    line_s.set_data(ts, amp * np.cos(phases))
-    line_v.set_data(ts, -amp * omega * np.sin(phases))
-    line_a.set_data(ts, -amp * omega**2 * np.cos(phases))
-
-    ax_time.set_xlim(0, 2 * T)
-    ax_time.set_ylim(-1.15 * amp, 1.15 * amp)
-    ax_vel.set_ylim(-1.15 * amp * omega, 1.15 * amp * omega)
-    ax_acc.set_ylim(-1.15 * amp * omega**2, 1.15 * amp * omega**2)
-
-    cursor_time = frame_time % (2 * T)
-    if paused and np.isclose(frame_time, 2 * T):
-        cursor_time = 2 * T
-    cursor.set_xdata([cursor_time, cursor_time])
-    dot_s.set_data([cursor_time], [amp * np.cos(phase)])
-    dot_v.set_data([cursor_time], [-amp * omega * np.sin(phase)])
-    dot_a.set_data([cursor_time], [-amp * omega**2 * np.cos(phase)])
-
-    for visible, graph, dot in zip(
-        show_curves, (line_s, line_v, line_a), (dot_s, dot_v, dot_a)
-    ):
-        graph.set_visible(visible)
-        dot.set_visible(visible)
-
-
-def toggle_curve(label):
-    index = {"s(t)": 0, "v(t)": 1, "a(t)": 2}[label]
-    show_curves[index] = not show_curves[index]
-    fig.canvas.draw_idle()
-
-
-curve_checks.on_clicked(toggle_curve)
-
-
-def spring_coordinates(y_top, y_bottom, coils=16):
-    """Erzeugt eine dünne, optisch realistischere Schraubenfeder."""
-    lead = 0.035
-    body_top = y_top + lead
-    body_bottom = y_bottom - lead
-
-    # Gerade Endstücke
-    x1 = np.array([x_spring, x_spring])
-    y1 = np.array([y_top, body_top])
-
-    # Sinusförmiger Federkörper
-    u = np.linspace(0, 1, 420)
-    y2 = body_top + (body_bottom - body_top) * u
-    envelope = np.sin(np.pi * u) ** 0.25
-    x2 = x_spring + spring_width * envelope * np.sin(2 * np.pi * coils * u)
-
-    x3 = np.array([x_spring, x_spring])
-    y3 = np.array([body_bottom, y_bottom])
-
-    return np.concatenate([x1, x2, x3]), np.concatenate([y1, y2, y3])
-
-
-def update_force_visibility():
-    """Blendet die ausgewählten Kraftdarstellungen ein oder aus."""
-    for artist in (Fg_arrow, Ff_arrow, fg_label, ff_label):
-        artist.set_visible(show_individual_forces)
-
-    for artist in (Fres_arrow, fres_label):
-        artist.set_visible(show_resultant_force)
-
-
-def update(frame):
-    global frame_counter, updating_phase_slider
-
-    if not paused:
-        frame_counter += 1
-
-    dt = 0.035
-
-    # Aktuelle Einstellungen
-    amp = amp_slider.val
-    D = D_slider.val
-    m = m_slider.val
-
-    # Gleichgewichtslage und Kreisfrequenz
-    L_eq = L0 + m * g / D
-    omega = np.sqrt(D / m)
-
-    # Während des normalen Ablaufs wird die Phase aus der Zeit berechnet.
-    # Im Pausenmodus bestimmt der Phasenregler die Position direkt.
-    if paused:
-        phase = phase_slider.val
-        chart_time = phase / omega
+INK="#253946"; BLUE="#246da3"; RED="#ba3b42"; GREEN="#21815e"; PURPLE="#805ca4"; GREY="#7a8791"
+G=9.81; L0=.30
+DEFAULT=dict(m=.25,D=12.,A=8.,N=2.,t=0.)
+PARAMS=[("m",r"$m$","kg","Masse",.10,.60,.01,2),
+        ("D",r"$D$","N/m","Federhärte",5.,30.,.5,1),
+        ("A",r"$\hat s$","cm","Amplitude",0.,15.,.1,1),
+        ("N",r"$N$","","Anzahl der Perioden",1.,4.,1.,0)]
+def num(x,d=2):
+    if abs(x)<1e-10:return "0"
+    return f"{x:.{d}f}".rstrip("0").rstrip(".").replace(".",",") if d else f"{x:.0f}"
+def fmt(x,d):return f"{x:.{d}f}".replace(".",",")
+def amplitude_max(p):return min(15.,math.floor(1000*p["m"]*G/p["D"]+1e-10)/10)
+def omega(p):return math.sqrt(p["D"]/p["m"])
+def period(p):return 2*math.pi/omega(p)
+def model(p,t):
+    w=omega(p);A=p["A"]/100;theta=w*np.asarray(t,dtype=float)
+    s=A*np.cos(theta);v=-A*w*np.sin(theta);a=-w*w*s
+    extension=p["m"]*G/p["D"]-s
+    fg=-p["m"]*G;ff=p["D"]*extension;fr=ff+fg
+    return dict(s=s,v=v,a=a,extension=extension,L=L0+extension,Fg=fg,Ff=ff,Fr=fr,omega=w,T=period(p),f=1/period(p),theta=theta)
+def title(ax,s):ax.set_title(s,loc="left",fontweight="bold",fontsize=12,color=INK,pad=8)
+def line(ax,a,b,c=INK,lw=1.6,**kw):
+    ax.plot([a[0],b[0]],[a[1],b[1]],color=c,lw=lw,solid_capstyle="round",**kw)
+def arrow(ax,a,b,c=RED,lw=2,style="-|>",**kw):
+    if math.hypot(b[0]-a[0],b[1]-a[1])<1e-9:return
+    ax.add_patch(FancyArrowPatch(a,b,arrowstyle=style,mutation_scale=12,color=c,lw=lw,shrinkA=0,shrinkB=0,**kw))
+def spring(ax,x,y0,y1,color=INK):
+    lead=min(.025,(y0-y1)*.12);t=np.linspace(0,1,420)
+    xs=x+.023*np.sin(2*np.pi*14*t)*np.sin(np.pi*t)**.25
+    line(ax,(x,y0),(x,y0-lead),color,1.3);ax.plot(xs,y0-lead+(y1-y0+2*lead)*t,color=color,lw=1.2)
+    line(ax,(x,y1+lead),(x,y1),color,1.3)
+def schematic(ax,p,m,individual,resultant):
+    title(ax,"Federschwerependel");ax.set(xlim=(0,1.42),ylim=(0,1));ax.axis("off")
+    top=.88;eq=L0+p["m"]*G/p["D"];maxlen=eq+p["A"]/100
+    scl=.58/max(maxlen,.42);length0=L0*scl;leq=eq*scl;cur=float(m["L"])*scl;bodyh=.075;bodyw=.145
+    y0=top-length0;yeq=top-leq-bodyh/2;y=top-cur-bodyh/2
+    for x,label in [(.15,"unbelastet"),(.47,"Ruhelage"),(.80,"Bewegung")]:
+        ax.text(x,.98,label,ha="center",va="top",fontsize=9,color=GREY)
+        line(ax,(x-.12,top),(x+.12,top),INK,2.1)
+        for k in range(7):
+            xx=x-.11+k*.034;line(ax,(xx,top),(xx+.024,top+.025),GREY,.8)
+    spring(ax,.15,top,y0,GREY);spring(ax,.47,top,yeq+bodyh/2,GREY);spring(ax,.80,top,y+bodyh/2)
+    ax.add_patch(Rectangle((.47-bodyw/2,yeq-bodyh/2),bodyw,bodyh,fc="#e3e9ee",ec=GREY,lw=1.4))
+    ax.add_patch(Rectangle((.80-bodyw/2,y-bodyh/2),bodyw,bodyh,fc="#68a38b",ec=INK,lw=1.5,zorder=3))
+    line(ax,(.32,yeq),(1.39,yeq),BLUE,.9,ls="--",zorder=0)
+    ax.text(.34,yeq-.025,"NN",color=BLUE,fontsize=8,va="top",ha="left")
+    # Positive displacement points upward from equilibrium, as in the script.
+    ax.text(.80,.075,r"$s>0$ nach oben",ha="center",fontsize=9,color=PURPLE)
+    arrow(ax,(.80,.105),(.80,.168),PURPLE,1.3)
+    if abs(m["s"])>1e-7:
+        arrow(ax,(.95,yeq),(.95,y),PURPLE,1.7)
+        ax.text(.97,(yeq+y)/2,r"$s$",color=PURPLE,ha="left",va="center",fontsize=10)
+    else:ax.text(.95,yeq+.018,r"$s=0$",color=PURPLE,fontsize=9)
+    # All force arrows use the same instantaneous display scale, fixed as s varies.
+    force_ref=max(p["m"]*G+p["D"]*p["A"]/100,.01);fs=.15/force_ref
+    if individual:
+        for xx,key,lab,col in [(1.09,"Fg",r"$F_\mathrm{G}$",RED),(1.20,"Ff",r"$F_\mathrm{F}$",BLUE)]:
+            v=float(m[key]);arrow(ax,(xx,y),(xx,y+fs*v),col,2)
+            ax.text(xx, y+fs*v+(.019 if v>=0 else -.019),lab,fontsize=9,ha="center",va="bottom" if v>=0 else "top",color=col)
+    if resultant:
+        v=float(m["Fr"]);xx=1.33
+        if abs(v)>1e-9:arrow(ax,(xx,y),(xx,y+fs*v),GREEN,2.5)
+        else:ax.plot(xx,y,"o",color=GREEN,ms=4)
+        ax.text(xx,y+fs*v+(.019 if v>=0 else -.019),r"$F_\mathrm{res}$",fontsize=9,ha="center",va="bottom" if v>=0 else "top",color=GREEN)
+    ax.text(.02,.015,"Kraftpfeile: gemeinsamer Maßstab, seitlich versetzt.",fontsize=8.5,color=GREY)
+def axes_style(ax):
+    ax.spines[["top","right"]].set_visible(False);ax.grid(color="#e0e6ea",lw=.8);ax.axhline(0,color="#aab9c4",lw=.9);ax.axvline(0,color="#aab9c4",lw=.9)
+    ax.tick_params(labelsize=9);ax.xaxis.set_major_locator(MaxNLocator(7));ax.yaxis.set_major_locator(MaxNLocator(5))
+    form=FuncFormatter(lambda x,pos:num(x));ax.xaxis.set_major_formatter(form);ax.yaxis.set_major_formatter(form)
+def timeplot(ax,p,m):
+    title(ax,"Auslenkung im Zeitverlauf");end=p["N"]*m["T"];amp=max(p["A"],1.);t=p["t"]
+    ts=np.linspace(0,t,max(2,int(650*t/end)+2));ss=model(p,ts)["s"]*100
+    ax.set(xlim=(0,end),ylim=(-1.25*amp,1.25*amp),xlabel=r"$t$ / s",ylabel=r"$s$ / cm");axes_style(ax)
+    ax.axhline(p["A"],color=PURPLE,ls=":",lw=1);ax.axhline(-p["A"],color=PURPLE,ls=":",lw=1)
+    ax.plot(ts,ss,color=PURPLE,lw=2.3);ax.axvline(t,color=GREY,ls=":",lw=1);ax.plot(t,m["s"]*100,"o",c=PURPLE,ms=5)
+def forceplot(ax,p,m,show):
+    title(ax,"Rückstellkraft und Auslenkung");amp=max(p["A"],1.);maxf=p["D"]*amp/100;lim=1.35*amp
+    ax.set(xlim=(-lim,lim),ylim=(-1.35*maxf,1.35*maxf),xlabel=r"$s$ / cm",ylabel=r"$F_\mathrm{res}$ / N");axes_style(ax)
+    if show:
+        x=np.linspace(-lim,lim,200);ax.plot(x,-p["D"]*x/100,color=GREY,ls="--",lw=1.5)
+        ax.text(.97,.94,r"$F_\mathrm{res}=-D\,s$",ha="right",va="top",transform=ax.transAxes,color=GREEN,fontsize=11)
+    # The sampled line grows as the pendulum crosses the displacement interval.
+    minimum=-p["A"] if p["t"]>=m["T"]/2 else m["s"]*100
+    ax.plot([minimum,p["A"]],[-p["D"]*minimum/100,-p["D"]*p["A"]/100],color=GREEN,lw=2.3)
+    ax.plot(m["s"]*100,m["Fr"],"o",c=GREEN,ms=6);ax.plot([m["s"]*100,m["s"]*100],[0,m["Fr"]],color=GREY,ls=":",lw=1);ax.plot([0,m["s"]*100],[m["Fr"],m["Fr"]],color=GREY,ls=":",lw=1)
+def readouts(ax,p,m,show):
+    title(ax,"Momentanwerte");ax.axis("off")
+    rows=[(r"$s$",num(100*m["s"])+" cm",PURPLE),(r"$F_\mathrm{G}$",num(m["Fg"])+" N",RED),(r"$F_\mathrm{F}$",num(m["Ff"])+" N",BLUE),(r"$F_\mathrm{res}$",num(m["Fr"])+" N",GREEN),(r"$T$",num(m["T"],3)+" s",INK),(r"$f$",num(m["f"],3)+" Hz",INK),(r"$\omega$",num(m["omega"],3)+" rad/s",INK)]
+    for i,(l,v,c) in enumerate(rows):
+        yy=.96-i*.107
+        ax.text(.02,yy,l,fontsize=11,color=c,va="center");ax.text(.98,yy,v,fontsize=11,color=c,ha="right",va="center")
+        ax.axhline(yy-.054,xmin=.02,xmax=.98,color="#e1e7eb",lw=.8)
+    if show:ax.text(.02,.08,r"$F_\mathrm{res}=F_\mathrm{F}+F_\mathrm{G}=-D\,s$",fontsize=11,color=GREEN,va="center")
+def draw(fig,p,individual=True,resultant=True,show=False):
+    fig.clear();fig.set_facecolor("white");m=model(p,p["t"])
+    gs=fig.add_gridspec(2,2,left=.035,right=.955,bottom=.115,top=.93,wspace=.31,hspace=.48,width_ratios=[1.05,1.45],height_ratios=[1.12,1])
+    schematic(fig.add_subplot(gs[0,0]),p,m,individual,resultant);readouts(fig.add_subplot(gs[1,0]),p,m,show)
+    a=fig.add_subplot(gs[0,1]);timeplot(a,p,m);forceplot(fig.add_subplot(gs[1,1]),p,m,show)
+    fig.text(.035,.015,"Ideale, masselose Feder; keine Dämpfung. Auslenkung aus der Ruhelage; Amplitude begrenzt, damit die Feder nicht gestaucht wird.",fontsize=8.5,color=GREY)
+    return a
+def launch():
+    import tkinter as tk
+    from tkinter import ttk
+    from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
+    from matplotlib.backends.backend_agg import FigureCanvasAgg
+    from PIL import Image,ImageTk
+    root=tk.Tk();root.title("Physik · Federschwerependel");root.geometry("1450x900");root.minsize(1000,700)
+    root.columnconfigure(1,weight=1);root.rowconfigure(1,weight=1)
+    header=ttk.Frame(root,padding=(14,6));header.grid(row=0,column=0,columnspan=2,sticky="ew")
+    ttk.Label(header,text="Federschwerependel – Grundlagen",font=("Arial",19,"bold")).pack(anchor="w")
+    side=ttk.Frame(root);side.grid(row=1,column=0,sticky="nsew");side.rowconfigure(0,weight=1)
+    bg=ttk.Style().lookup("TFrame","background") or "#f0f0f0";sc=tk.Canvas(side,width=286,highlightthickness=0,background=bg);sc.grid(row=0,column=0,sticky="nsew")
+    bar=ttk.Scrollbar(side,orient="vertical",command=sc.yview);bar.grid(row=0,column=1,sticky="ns");sc.configure(yscrollcommand=bar.set)
+    panel=ttk.Frame(sc,padding=(12,3));wid=sc.create_window((0,0),window=panel,anchor="nw")
+    panel.bind("<Configure>",lambda e:sc.configure(scrollregion=sc.bbox("all")));sc.bind("<Configure>",lambda e:sc.itemconfigure(wid,width=e.width))
+    side.bind("<Enter>",lambda e:root.bind_all("<MouseWheel>",lambda e:sc.yview_scroll(-1 if e.delta>0 else 1,"units")))
+    side.bind("<Leave>",lambda e:root.unbind_all("<MouseWheel>"))
+    fig=Figure(figsize=(11,7.8),dpi=100);canvas=FigureCanvasTkAgg(fig,master=root);canvas.get_tk_widget().grid(row=1,column=1,sticky="nsew",padx=(0,8))
+    p=DEFAULT.copy();individual=tk.BooleanVar(value=True);resultant=tk.BooleanVar(value=True);show=tk.BooleanVar(value=False);speed=tk.StringVar(value="1,0")
+    cs={};pending=None;playing=False;last=0.;timer=None;updating=False;ax=None;drag=False
+    def refresh():
+        nonlocal pending,ax
+        pending=None;ax=draw(fig,p,individual.get(),resultant.get(),show.get());canvas.draw_idle()
+    def schedule():
+        nonlocal pending
+        if pending is None:pending=root.after(25,refresh)
+    def end():return p["N"]*period(p)
+    def limits(k):
+        if k=="t":return (0.,end())
+        if k=="A":return (0.,amplitude_max(p))
+        return next((d[4],d[5]) for d in PARAMS if d[0]==k)
+    def digits(k):return 3 if k=="t" else next(d[7] for d in PARAMS if d[0]==k)
+    def sync(keys):
+        nonlocal updating
+        updating=True
+        for k in keys:
+            scale,sv=cs[k];lo,hi=limits(k);scale.configure(from_=lo,to=hi);scale.set(p[k]);sv.set(fmt(p[k],digits(k)))
+        updating=False
+    def set_time(v):
+        p["t"]=min(end(),max(0.,v));sync(("t",));schedule()
+    def change(k,v,from_scale=False):
+        if updating:return
+        stop()
+        if k=="t":set_time(v);return
+        d=next(x for x in PARAMS if x[0]==k);lo,hi=limits(k)
+        if from_scale or k=="N":v=round(v/d[6])*d[6]
+        v=min(hi,max(lo,v))
+        if v!=p[k]:p[k]=v;p["t"]=0.
+        p["A"]=min(p["A"],amplitude_max(p));sync(tuple(cs));schedule()
+    def section(s):
+        ttk.Separator(panel).pack(fill="x",pady=6);ttk.Label(panel,text=s,font=("Arial",11,"bold")).pack(anchor="w",pady=(0,3))
+    bg_rgb=tuple(c/65535 for c in root.winfo_rgb(bg));keep=[]
+    def mathlabel(parent,tex):
+        f=Figure(figsize=(.33,.27),dpi=100);f.patch.set_facecolor(bg_rgb);f.text(.06,.45,tex,fontsize=11,va="center")
+        a=FigureCanvasAgg(f);a.draw();img=ImageTk.PhotoImage(Image.fromarray(np.asarray(a.buffer_rgba()).copy()));keep.append(img)
+        ttk.Label(parent,image=img).pack(side="left")
+    def control(k,label,unit,desc):
+        ttk.Label(panel,text=desc).pack(anchor="w");frame=ttk.Frame(panel);frame.pack(fill="x",pady=(1,3));top=ttk.Frame(frame);top.pack(fill="x")
+        mathlabel(top,label)
+        if unit:ttk.Label(top,text=" / "+unit).pack(side="left")
+        sv=tk.StringVar(value=fmt(p[k],digits(k)));e=ttk.Entry(top,textvariable=sv,width=9,justify="right");e.pack(side="right")
+        lo,hi=limits(k);scale=ttk.Scale(frame,from_=lo,to=hi,orient="horizontal");scale.pack(fill="x",pady=(2,0));cs[k]=(scale,sv);scale.set(p[k]);scale.configure(command=lambda x:change(k,float(x),True))
+        def confirm(ev=None):
+            try:v=float(sv.get().strip().replace(",","."));assert math.isfinite(v)
+            except (ValueError,AssertionError):sync((k,));return
+            if abs(p[k]-v)>10**(-digits(k))/2:change(k,v)
+            else:sync((k,))
+        e.bind("<Return>",confirm);e.bind("<FocusOut>",confirm)
+    def stop():
+        nonlocal playing,timer
+        playing=False
+        if timer is not None:root.after_cancel(timer);timer=None
+        play.configure(text="Start")
+    def step():
+        nonlocal last,timer
+        timer=None
+        if not playing:return
+        now=time.monotonic();dt=min(.25,now-last);last=now;set_time(p["t"]+dt*float(speed.get().replace(",",".")))
+        if p["t"]>=end():stop()
+        else:timer=root.after(65,step)
+    def toggle():
+        nonlocal playing,last
+        if playing:stop();return
+        if p["t"]>=end():set_time(0.)
+        playing=True;last=time.monotonic();play.configure(text="Pause");step()
+    def rewind():stop();set_time(0.)
+    def reset():
+        stop();p.update(DEFAULT);individual.set(True);resultant.set(True);show.set(False);speed.set("1,0");sync(tuple(cs));schedule()
+    section("Messung und Wiedergabe");row=ttk.Frame(panel);row.pack(fill="x")
+    play=ttk.Button(row,text="Start",command=toggle);play.pack(side="left",fill="x",expand=True)
+    ttk.Button(row,text="Anfang",command=rewind).pack(side="left",fill="x",expand=True)
+    control("t",r"$t$","s","Zeit")
+    ttk.Label(panel,text="Wiedergabegeschwindigkeit").pack(anchor="w")
+    ttk.Combobox(panel,textvariable=speed,values=("0,1","0,25","0,5","1,0","2,0"),state="readonly").pack(fill="x")
+    section("Darstellung")
+    for label,v in [("Einzelkräfte",individual),("Resultierende Kraft",resultant),("Kraftgesetz einblenden",show)]:
+        ttk.Checkbutton(panel,text=label,variable=v,command=schedule).pack(anchor="w")
+    section("Versuchsparameter")
+    for k,label,unit,desc,*_ in PARAMS:control(k,label,unit,desc)
+    ttk.Label(panel,text="Amplitude höchstens bis zur unbelasteten Federlänge.",wraplength=248,foreground=GREY).pack(anchor="w",pady=4)
+    ttk.Button(panel,text="Zurücksetzen",command=reset).pack(fill="x",pady=8)
+    def press(e):
+        nonlocal drag
+        if e.button==1 and e.inaxes==ax and e.xdata is not None:stop();drag=True;set_time(e.xdata)
+    def motion(e):
+        if drag and e.inaxes==ax and e.xdata is not None:set_time(e.xdata)
+    def release(e):
+        nonlocal drag
+        drag=False
+    canvas.mpl_connect("button_press_event",press);canvas.mpl_connect("motion_notify_event",motion);canvas.mpl_connect("button_release_event",release)
+    root.protocol("WM_DELETE_WINDOW",lambda:(stop(),root.destroy()));refresh();root.mainloop()
+class Tests(unittest.TestCase):
+    def test_model(self):
+        for m in (.10,.25,.60):
+            for D in (5.,12.,30.):
+                p=dict(DEFAULT,m=m,D=D);p["A"]=amplitude_max(p);t=np.linspace(0,period(p),201);z=model(p,t)
+                np.testing.assert_allclose(z["Fr"],-D*z["s"],atol=1e-12);np.testing.assert_allclose(z["Fr"],m*z["a"],atol=1e-12)
+                self.assertGreaterEqual(float(np.min(z["extension"])),-1e-12)
+                self.assertAlmostEqual(float(z["s"][0]),float(z["s"][-1]));self.assertAlmostEqual(float(z["Fr"][50]),0)
+    def test_render(self):
+        from matplotlib.backends.backend_agg import FigureCanvasAgg
+        fig=Figure(figsize=(11,8),dpi=100);c=FigureCanvasAgg(fig)
+        for p in (DEFAULT.copy(),dict(DEFAULT,m=.1,D=30.,A=0.),dict(DEFAULT,m=.6,D=5.,A=15.)):
+            for q in (0.,.25,.5,1.):
+                p["t"]=q*period(p);draw(fig,p,True,True,True);c.draw()
+if __name__=="__main__":
+    if "--test" in sys.argv:unittest.main(argv=[sys.argv[0]])
     else:
-        t = frame_counter * dt
-        phase = omega * t
-        chart_time = t
-        phase_in_slider = phase % (4 * np.pi)
-
-        # Regler während der Animation mitführen, ohne dadurch zu pausieren.
-        updating_phase_slider = True
-        phase_slider.set_val(phase_in_slider)
-        updating_phase_slider = False
-
-    # Auslenkung relativ zur Gleichgewichtslage.
-    # Konvention: Oberhalb der Gleichgewichtslage ist s positiv,
-    # unterhalb der Gleichgewichtslage ist s negativ.
-    s = amp * np.cos(phase)
-    L = L_eq - s
-    mass_center_y = L
-
-    # Kräfte
-    Fg = m * g
-    spring_extension = L - L0
-    Ff = D * spring_extension
-    F_res = Fg - Ff
-
-    # Gleichgewichtslage
-    eq_line.set_ydata([L_eq, L_eq])
-    eq_label.set_position((0.30, L_eq - 0.012))
-
-    # Feder
-    spring_bottom = mass_center_y - mass_height / 2
-    xs, ys = spring_coordinates(0.02, spring_bottom)
-    spring_line.set_data(xs, ys)
-
-    # Masse
-    mass.set_xy((-mass_width / 2, mass_center_y - mass_height / 2))
-
-    # Einzelkräfte links neben der Masse – gemeinsamer Angriffspunkt
-    x_force = -0.17
-
-    # Gewichtskraft nach unten
-    fg_len = Fg * force_scale
-    Fg_arrow.xy = (x_force, mass_center_y + fg_len)
-    Fg_arrow.set_position((x_force, mass_center_y))
-    fg_label.set_position((x_force - 0.025, mass_center_y + fg_len * 0.55))
-
-    # Federkraft nach oben
-    ff_len = Ff * force_scale
-    Ff_arrow.xy = (x_force, mass_center_y - ff_len)
-    Ff_arrow.set_position((x_force, mass_center_y))
-    ff_label.set_position((x_force - 0.025, mass_center_y - ff_len * 0.55))
-
-    # Resultierende Kraft noch weiter links.
-    # Positive Werte zeigen nach unten, negative nach oben.
-    x_resultant = -0.34
-    fres_len = abs(F_res) * force_scale
-    direction = 1 if F_res >= 0 else -1
-    Fres_arrow.xy = (x_resultant, mass_center_y + direction * fres_len)
-    Fres_arrow.set_position((x_resultant, mass_center_y))
-
-    if fres_len > 0.004:
-        fres_label.set_position(
-            (x_resultant - 0.025, mass_center_y + direction * fres_len * 0.55)
-        )
-    else:
-        fres_label.set_position((x_resultant - 0.025, mass_center_y - 0.02))
-
-    # Auslenkung relativ zur Gleichgewichtslage
-    x_s = 0.19
-    s_arrow.xy = (x_s, mass_center_y)
-    s_arrow.set_position((x_s, L_eq))
-    s_label.set_position((x_s + 0.025, (mass_center_y + L_eq) / 2))
-
-    # Wertebox im mathematischen Schriftsatz.
-    # Kraftwerte erscheinen nur bei aktivierter Darstellung.
-    info_lines = [
-        "Aktuelle Werte",
-        "",
-        rf"$D = {format(D, '.1f').replace('.', ',')}\,\mathrm{{N/m}}$",
-        rf"$m = {format(m, '.2f').replace('.', ',')}\,\mathrm{{kg}}$",
-        "",
-        rf"$s = {s * 100:+.1f}\,\mathrm{{cm}}$",
-    ]
-
-    if show_individual_forces:
-        info_lines.extend([
-            rf"$F_{{\mathrm{{G}}}} = {format(Fg, '.2f').replace('.', ',')}\,\mathrm{{N}}$",
-            rf"$F_{{\mathrm{{F}}}} = {format(Ff, '.2f').replace('.', ',')}\,\mathrm{{N}}$",
-        ])
-
-    if show_resultant_force:
-        info_lines.append(rf"$F_{{\mathrm{{res}}}} = {F_res:+.2f}\,\mathrm{{N}}$")
-
-    info.set_text("\n".join(info_lines))
-
-    update_time_graph(phase, omega, amp, chart_time)
-
-    update_force_visibility()
-
-    return (
-        spring_line, mass, eq_line, eq_label,
-        Fg_arrow, Ff_arrow, fg_label, ff_label,
-        Fres_arrow, fres_label,
-        s_arrow, s_label, info,
-        line_s, line_v, line_a, cursor, dot_s, dot_v, dot_a
-    )
-
-
-def toggle_pause(event):
-    global paused, frame_counter
-
-    if paused:
-        # Beim Weiterlaufen an die aktuell gewählte Phase anschließen.
-        D = D_slider.val
-        m = m_slider.val
-        omega = np.sqrt(D / m)
-        phase = phase_slider.val
-        frame_counter = int(phase / (omega * 0.035))
-        paused = False
-        pause_button.label.set_text("Pause")
-    else:
-        paused = True
-        pause_button.label.set_text("Weiter")
-
-
-def toggle_force_display(label):
-    global show_individual_forces, show_resultant_force
-
-    if label == "Einzelkräfte":
-        show_individual_forces = not show_individual_forces
-    elif label == "Resultierende Kraft":
-        show_resultant_force = not show_resultant_force
-
-    update_force_visibility()
-    fig.canvas.draw_idle()
-
-
-def set_phase_manually(value):
-    """Manuelles Verschieben des Phasenreglers pausiert die Animation."""
-    global paused
-
-    if updating_phase_slider:
-        return
-
-    paused = True
-    pause_button.label.set_text("Weiter")
-    fig.canvas.draw_idle()
-
-
-pause_button.on_clicked(toggle_pause)
-check_buttons.on_clicked(toggle_force_display)
-phase_slider.on_changed(set_phase_manually)
-
-ani = FuncAnimation(
-    fig,
-    update,
-    interval=35,
-    blit=False,
-    cache_frame_data=False
-)
-
-plt.show()
+        try:launch()
+        except Exception:
+            import traceback
+            details=traceback.format_exc();print(details,file=sys.stderr)
+            try:
+                import tkinter as tk
+                from tkinter import messagebox
+                w=tk._default_root or tk.Tk();w.withdraw();messagebox.showerror("Simulation konnte nicht gestartet werden",details,parent=w);w.destroy()
+            except Exception:pass
+            sys.exit(1)
