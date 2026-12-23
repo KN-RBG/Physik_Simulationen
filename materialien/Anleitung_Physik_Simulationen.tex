@@ -49,9 +49,9 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{3mm}
 {\LARGE Handbuch für Unterricht und Selbststudium}\par
 \vspace{10mm}
-{\large Elektrisches Feld, Magnetfeld, Induktion und mechanische Schwingungen (Auswahl)}\par
+{\large Elektrisches Feld, Magnetfeld, Induktion, mechanische und elektromagnetische Schwingungen (Auswahl)}\par
 \vspace{4mm}
-Stand: 23. Dezember 2026 \ensuremath{\cdot} 56 Simulationen\par
+Stand: 23. Dezember 2026 \ensuremath{\cdot} 57 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -825,6 +825,25 @@ Diese Erweiterung dokumentiert die freigegebenen Simulationen 04--10. Die bereit
 \item Schalte die Dämpfung aus, starte aus der Ruhelage und stelle exakt die Eigenfrequenz ein. Vergleiche den zeitlichen Amplitudenanstieg mit dem gedämpften Einschwingvorgang.}
 {Beide Federn haben je $D/2$. Bei $s_{\mathrm E}=\hat{s}_{\mathrm E}\cos(\Omega t)$ gilt $m\ddot{s}+k\dot{s}+Ds=(D/2)s_{\mathrm E}$ mit $\omega_0=\sqrt{D/m}$. Für $k>0$ beträgt der stationäre Phasenrückstand bei $\Omega=\omega_0$ genau $\pi/2$; im Einschwingvorgang überlagert der freie Anteil den stationären. Für die genannten Werte gilt $f_0\approx1{,}103\,\mathrm{Hz}$ und bei $\Omega=\omega_0$ eine stationäre Amplitude von rund $6{,}50\,\mathrm{cm}$. Das Amplitudenmaximum liegt bei positiver Dämpfung gegebenenfalls unterhalb der Eigenfrequenz. Ohne Dämpfung wächst bei $\Omega=\omega_0$ die Hülle linear; eine endliche stationäre Amplitude existiert nicht.}
 {Ideale lineare Federn, punktförmige Masse und vorgegebene sinusförmige Erregerbewegung; keine mechanischen Anschläge, Sättigung oder Motorträgheit. Ohne Dämpfung wird der mathematische Pol bei exakter Resonanz als $\infty$ gekennzeichnet, die zeitabhängige Antwort bleibt im dargestellten Zeitfenster endlich.}
+
+
+\clearpage
+\section{Elektromagnetische Schwingungen (Auswahl)}
+\chapterstarttrue
+Diese Erweiterung dokumentiert die freigegebene Simulation EM04. Die bereits veröffentlichte Vergleichssimulation Schwingkreis und Federpendel bleibt unverändert über das Simulationsportal erreichbar.
+
+% erzwungene-elektromagnetische-schwingungen
+\Simulation{Erzwungene elektromagnetische Schwingungen und Resonanz}
+{https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/04_erzwungene_schwingungen/simulation.html}
+{Den Einschwingvorgang eines induktiv angeregten RLC-Schwingkreises, die Frequenzabhängigkeit von Kondensatorspannung und Strom sowie ihren Phasenbezug auf die induzierte Spannung verstehen.}
+{\item Stelle Induktivität $L_2$, Kapazität $C$, Widerstand $R$, Gegeninduktivität $M$, Primärstromamplitude $\hat I_{\mathrm E}$ und Erregerfrequenz $f_{\mathrm E}$ ein. Wähle eine Frequenzvorwahl oder klicke in die Frequenzdiagramme.
+\item Starte aus der Ruhe oder wähle bei aktivem Widerstand den eingeschwungenen Zustand. Vergleiche Spannungs-, Strom- und Ladungsdiagramme sowie die beiden Phasen relativ zur induzierten Spannung.
+\item Schalte Dämpfung bei Bedarf ab. Setze die exakte Eigenfrequenz und beobachte den fortschreitenden Zeitverlauf mit linear wachsender Hülle.}
+{\item Stelle $L_2=100\,\mathrm{mH}$, $C=10\,\mathrm{\mu F}$, $R=20\,\Omega$, $M=10\,\mathrm{mH}$ und $\hat I_{\mathrm E}=100\,\mathrm{mA}$ ein. Wähle die Eigenfrequenz und starte eingeschwungen. Überprüfe Phasen und Amplituden.
+\item Variiere die Erregerfrequenz bei festgehaltener Primärstromamplitude. Untersuche die Kondensatorspannungsresonanzkurve und den Phasenrückstand für verschiedene Widerstände.
+\item Schalte die Dämpfung aus und wähle exakt die Eigenfrequenz. Vergleiche das wachsende Zeitsignal mit der stationären gedämpften Resonanz.}
+{$I_{\mathrm E}=-\hat I_{\mathrm E}\,\sin(\Omega t)$, $U_{\mathrm{ind}}=-M\,\dot I_{\mathrm E}=\Omega\,M\,\hat I_{\mathrm E}\,\cos(\Omega t)$, $L_2\ddot Q+R\dot Q+Q/C=U_{\mathrm{ind}}$, $I=\dot Q$, $U_{\mathrm C}=Q/C$. Bei festem Primärstrom ist die induzierte Spannungsamplitude proportional zu $\Omega$; das stationäre $U_{\mathrm C}$-Maximum liegt bei $f_0=1/(2\pi\,\sqrt{L_2C})$ für $R>0$ exakt bei der Eigenfrequenz. Dort eilen $Q$ und $U_{\mathrm C}$ der induzierten Spannung um $\pi/2$ nach, $I$ ist mit ihr in Phase. Im Beispiel gilt $f_0\approx159{,}15\,\mathrm{Hz}$, $\hat U_{\mathrm{ind}}=1\,\mathrm V$, $\hat I=50\,\mathrm{mA}$ und $\hat U_{\mathrm C}=5\,\mathrm V$. Ohne Dämpfung wächst bei exakter Resonanz die Hülle linear.}
+{Idealer vorgegebener Primärstrom ohne Rückwirkung, linearer Sekundärkreis, keine Nichtlinearitäten oder Strahlungsverluste. Bei $R=0$ und exakter Resonanz existiert keine endliche stationäre Lösung; der mathematische Pol wird durch $\infty$ gekennzeichnet. Bei stationärer Erregung bestimmt $f_{\mathrm E}$ die Schwingungsfrequenz.}
 
 \end{document}
 

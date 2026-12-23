@@ -58,3 +58,5 @@ Die Python-Datei der Simulation 09 wird direkt aus dem öffentlichen Kapitel-Rep
 Die Python-Datei der Simulation 10 wird direkt aus dem öffentlichen Kapitel-Repository `Physik_Mechanische_Schwingungen` verlinkt (Python 3 mit Tkinter, NumPy und Matplotlib):
 
 - [Erzwungene Schwingungen und Resonanz](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/10_erzwungene_schwingungen/erzwungene_schwingungen.py)
+
+Die freigegebene Python-Version der Simulation EM04 [Erzwungene elektromagnetische Schwingungen und Resonanz](https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/04_erzwungene_schwingungen/erzwungene_schwingungen.py) steht direkt über die öffentliche GitHub-Pages-Adresse des Kapitelprojekts zur Verfügung (Python 3 mit Tkinter, NumPy und Matplotlib). Keine zusätzliche Kopie im Download-Verzeichnis erforderlich.

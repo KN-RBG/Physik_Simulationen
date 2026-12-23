@@ -31,3 +31,7 @@ Simulation 10 ist seit 23.12.2026 nach ausdrücklicher Freigabe veröffentlicht.
 ## Fourier-Transformation (23.12.2026)
 
 Die korrigierte, eigenständige [HTML-Version](https://kn-rbg.github.io/Physik_Simulationen/simulationen/fourier/index.html) der 1D-Fourier-Signalanalyse ist nach persönlicher Prüfung freigegeben. Der Canvas-Skalierungsfehler ist behoben; 53/53 Prüfgruppen bestanden, darunter 168 numerische Vergleichszustände. [Python-Download](https://kn-rbg.github.io/Physik_Simulationen/downloads/python/fourier/Fourier_1D_GUI.py), bestehende Katalogadresse und QR-Code bleiben unverändert. Fourier-Epizykel und Wortkonturen werden weiterhin separat ausschließlich als Python-Version angeboten. [Dokumentation](simulationen/fourier/README.md).
+
+## Elektromagnetische Schwingungen (23.12.2026)
+
+Die bestehende Karte „Schwingkreis und Federpendel“ bleibt unverändert. Simulation 04 „Erzwungene elektromagnetische Schwingungen und Resonanz“ ist nach persönlicher Python- und HTML-/Veröffentlichungsfreigabe in Unterrichtsreihenfolge dahinter ergänzt: [HTML](https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/04_erzwungene_schwingungen/simulation.html) · [Python](https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/04_erzwungene_schwingungen/erzwungene_schwingungen.py) · QR-Code `assets/qr/erzwungene-elektromagnetische-schwingungen.svg`. Die anderen neuen Entwicklungsfassungen und der Bereich Elektromagnetische Wellen werden erst nach ausdrücklicher Veröffentlichungsfreigabe ergänzt.

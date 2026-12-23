@@ -1303,6 +1303,26 @@
       "qr_url": "assets/qr/schwingkreis-vergleich.svg"
     },
     {
+      "id": "erzwungene-elektromagnetische-schwingungen",
+      "titel": "Erzwungene elektromagnetische Schwingungen und Resonanz",
+      "thema": "Elektromagnetische Schwingungen",
+      "beschreibung": "Induktiv gekoppelter Erreger- und Sekundärkreis: Einschwingvorgang, Frequenzantwort, Phasenbezug auf die induzierte Spannung und Resonanzkatastrophe bei abgeschalteter Dämpfung.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": null,
+      "html_url": "https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/04_erzwungene_schwingungen/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "84 Browser-Prüfgruppen und 12.310 numerische Python-Vergleichsfälle bestanden. Beide Phasen auf die induzierte Spannung bezogen; bei festem Primärstrom liegt das Amplitudenmaximum der Kondensatorspannung bei der Eigenfrequenz.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/04_erzwungene_schwingungen/erzwungene_schwingungen.py",
+      "qr_url": "assets/qr/erzwungene-elektromagnetische-schwingungen.svg"
+    },
+    {
       "id": "motorkennlinie",
       "titel": "Motorkennlinie – Theorie",
       "thema": "Weitere Themen",

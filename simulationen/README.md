@@ -30,3 +30,5 @@ Simulation 09 wird ebenfalls unmittelbar aus ihrer kanonischen freigegebenen HTM
 Simulation 10 wird ebenfalls unmittelbar aus ihrer kanonischen freigegebenen HTML-Datei im Kapitel-Repository verlinkt:
 
 - [Erzwungene Schwingungen und Resonanz](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/10_erzwungene_schwingungen/simulation.html)
+
+Die freigegebene Simulation EM04 „Erzwungene elektromagnetische Schwingungen und Resonanz“ wird unmittelbar aus der [kanonischen HTML-Datei des Kapitelprojekts](https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/04_erzwungene_schwingungen/simulation.html) verlinkt; die bisherige Vergleichssimulation bleibt unverändert in diesem Verzeichnis.
