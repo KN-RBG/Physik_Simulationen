@@ -34,3 +34,7 @@ Simulation 10 wird ebenfalls unmittelbar aus ihrer kanonischen freigegebenen HTM
 Die freigegebene Simulation EM04 „Erzwungene elektromagnetische Schwingungen und Resonanz“ wird unmittelbar aus der [kanonischen HTML-Datei des Kapitelprojekts](https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/04_erzwungene_schwingungen/simulation.html) verlinkt.
 
 EM01–03 sind ebenfalls persönlich freigegeben. EM01 und EM03 werden direkt aus dem Kapitelprojekt verlinkt; die bisherige Browser-Adresse von EM02 ist eine Weiterleitung auf die aktualisierte [kanonische HTML-Datei](https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/02_schwingkreis_federpendel/simulation.html).
+
+## Mechanische Wellen
+
+MW01–06, 08 und 09 werden aus den kanonischen [Kapiteldateien](https://kn-rbg.github.io/Physik_Mechanische_Wellen/) verlinkt. Die bisherigen drei Browser-Adressen für MW04–06 leiten nach Freigabe auf ihre aktualisierten Fassungen weiter (Fallback-Link vorhanden); bisherige QR-Codes und Python-Kopien bleiben unverändert. MW07 bleibt vollständig unverändert.

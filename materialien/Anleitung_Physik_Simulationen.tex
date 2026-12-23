@@ -49,9 +49,9 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{3mm}
 {\LARGE Handbuch für Unterricht und Selbststudium}\par
 \vspace{10mm}
-{\large Elektrisches Feld, Magnetfeld, Induktion, mechanische und elektromagnetische Schwingungen (Auswahl)}\par
+{\large Elektrisches Feld, Magnetfeld, Induktion, mechanische Schwingungen und Wellen, elektromagnetische Schwingungen (Auswahl)}\par
 \vspace{4mm}
-Stand: 23. Dezember 2026 \ensuremath{\cdot} 60 Simulationen\par
+Stand: 23. Dezember 2026 \ensuremath{\cdot} 69 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -826,6 +826,129 @@ Diese Erweiterung dokumentiert die freigegebenen Simulationen 04--10. Die bereit
 {Beide Federn haben je $D/2$. Bei $s_{\mathrm E}=\hat{s}_{\mathrm E}\cos(\Omega t)$ gilt $m\ddot{s}+k\dot{s}+Ds=(D/2)s_{\mathrm E}$ mit $\omega_0=\sqrt{D/m}$. Für $k>0$ beträgt der stationäre Phasenrückstand bei $\Omega=\omega_0$ genau $\pi/2$; im Einschwingvorgang überlagert der freie Anteil den stationären. Für die genannten Werte gilt $f_0\approx1{,}103\,\mathrm{Hz}$ und bei $\Omega=\omega_0$ eine stationäre Amplitude von rund $6{,}50\,\mathrm{cm}$. Das Amplitudenmaximum liegt bei positiver Dämpfung gegebenenfalls unterhalb der Eigenfrequenz. Ohne Dämpfung wächst bei $\Omega=\omega_0$ die Hülle linear; eine endliche stationäre Amplitude existiert nicht.}
 {Ideale lineare Federn, punktförmige Masse und vorgegebene sinusförmige Erregerbewegung; keine mechanischen Anschläge, Sättigung oder Motorträgheit. Ohne Dämpfung wird der mathematische Pol bei exakter Resonanz als $\infty$ gekennzeichnet, die zeitabhängige Antwort bleibt im dargestellten Zeitfenster endlich.}
 
+
+
+\clearpage
+\section{Mechanische Wellen}
+\chapterstarttrue
+Neun Simulationen in Unterrichtsreihenfolge: fünf neue Angebote, drei freigegebene Überarbeitungen und die unveränderte Entdeckersimulation zu Eigenschwingungen.
+
+% wandernde-stoerung
+\Simulation{Die Welle als wandernde Störung}
+{https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/01_wandernde_stoerung/simulation.html}
+{Ausbreitung einer Störung durch Nachbarkopplung von der lokalen Teilchenbewegung unterscheiden. Quer- und Längswelle sowie Teilchenschnelle vergleichen.}
+{\item Wähle Einzelimpuls, Doppelimpuls oder harmonische Anregung und Quer- oder Längswelle.
+\item Stelle Ausbreitungsgeschwindigkeit $c$, Maximalauslenkung und Impulsdauer bzw. Periodendauer ein. Beobachte die Ausbreitung.
+\item Vergleiche das Ortsbild mit den Zeitdiagrammen der markierten Teilchen bei $x_1=3\,\mathrm m$ und $x_2=7\,\mathrm m$. Blende Ruhelagen und Schnellepfeile ein.}
+{\item Wähle $c=2\,\mathrm{m/s}$. Bestimme die zeitliche Verzögerung zwischen der Bewegung der beiden markierten Teilchen.
+\item Vergleiche die Bewegung bei Einzel- und Doppelimpuls; untersuche die Rückkehr zur Ruhelage.
+\item Wähle harmonische Anregung, verändere $c$ und $T$ und miss näherungsweise die Wellenlänge.}
+{Die Störung läuft durch die Kette, während die Teilchen in ihrer Umgebung schwingen. Im Kontinuum gilt $\Delta t=\Delta x/c=2\,\mathrm s$ im Beispiel, $\lambda=cT$. In der Kette gilt $\ddot s_j=(c/\Delta x)^2(s_{j+1}-2s_j+s_{j-1})$. Die Schnelle ist die lokale Teilchengeschwindigkeit und nicht die Ausbreitungsgeschwindigkeit $c$.}
+{Linearisierte diskrete Kette mit geringer Dispersion; $c$ ist die Grenzgeschwindigkeit langer Wellen. Querbewegung auf gespannten Träger bezogen. Der sichtbare Bereich endet vor Rückkehr einer Randreflexion.}
+
+% harmonische-wellen
+\Simulation{Zeitliche und räumliche Darstellung harmonischer Wellen}
+{https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/02_harmonische_welle/simulation.html}
+{Orts- und Zeitdiagramme einer harmonischen Welle sowie phasenversetzte Teilchenschwingungen durch Zeiger verknüpfen.}
+{\item Verwende die Skript-Startwerte: elf Teilchen, Abstand $1\,\mathrm{cm}$, Amplitude $1\,\mathrm{cm}$, $T=2\,\mathrm s$, $\lambda=8\,\mathrm{cm}$.
+\item Wähle bis zu drei Teilchen; betrachte ihre Orts- und Zeitdiagramme sowie Zeiger.
+\item Nutze die Zeitsprünge $T/2$, $3T/4$, $T$ und $3T/2$ bzw. den Zeitregler.}
+{\item Bestimme die Ausbreitungsgeschwindigkeit und die Ankunftszeit beim Teilchen 9.
+\item Zeige im Ortsbild und im Zeitdiagramm bei $t=T$ die Teilchen 1, 3 und 9. Vergleiche Auslenkung und Zeiger.
+\item Verändere die Periodendauer oder Wellenlänge und erläutere die veränderten Zeitversätze.}
+{$f=1/T=0{,}5\,\mathrm{Hz}$, $c=\lambda/T=4\,\mathrm{cm/s}$. Nach der Ankunft $t_x=x/c$ gilt $s(x,t)=\hat s\sin[2\pi(t/T-x/\lambda)]$; davor ruht das Teilchen. Bei Teilchen 9 ($x=8\,\mathrm{cm}$) trifft die Front nach $2\,\mathrm s$ ein. Zeigerprojektion und Auslenkung sind synchron.}
+{Ideale Transversalwelle ohne Dämpfung, Reflexion oder Dispersion; der kontinuierliche Verlauf und elf markierte Teilchen sind getrennte Darstellungen desselben idealen Modells.}
+
+% gegenlaeufige-einzelstoerungen
+\Simulation{Überlagerung gegenläufiger Einzelstörungen}
+{https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/03_einzelstoerungen/simulation.html}
+{Superpositionsprinzip bei zwei kompakten gegenläufigen Störungen erkennen und die lokale Teilchenbewegung vom Transport der Profile unterscheiden.}
+{\item Stelle für beide Störungen Amplituden, Breiten, Startorte und Vorzeichen ein; gemeinsame Ausbreitungsgeschwindigkeit wählen.
+\item Beobachte Annäherung, Überlagerung und Durchdringung schrittweise oder kontinuierlich.
+\item Blende Einzelprofile und Summe ein; nutze den frei wählbaren Beobachtungspunkt für Elongation und Schnelle.}
+{\item Wähle zwei gleich große und gleich breite Wellenberge. Beobachte den maximalen Überlagerungszustand.
+\item Wechsle bei einer Störung zum Wellental und vergleiche die Überlagerung.
+\item Beobachte beide Profile nach der Durchdringung. Untersuche am Messort die lokale Schnelle.}
+{$s_1(x,t)=F_1(x-ct)$ und $s_2(x,t)=F_2(x+ct)$, $s=s_1+s_2$, $v=\partial s/\partial t$. Bei vollständiger Deckung gleich großer Berge verdoppelt sich die Auslenkung; Berg und Tal gleicher Form können sich momentan vollständig auslöschen. Die Einzelprofile laufen danach unverändert weiter.}
+{Linearer homogener Träger mit formtreuen kompakten Profilen; keine Reflexion am sichtbaren Bildrand. Die momentane Aufhebung der Elongation bedeutet nicht, dass die Störungen verschwinden.}
+
+% gleichlaufende-wellen
+\Simulation{Gleichlaufende Wellen: Interferenz und Schwebung}
+{https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/04_gleichlaufende_wellen/simulation.html}
+{Gangunterschied und Phasendifferenz zweier gleichlaufender Wellen, konstruktive/destruktive Interferenz und Schwebung quantitativ untersuchen.}
+{\item Stelle Hörpunkt, Gangunterschied $\delta$, Amplituden und Frequenzen mittels Reglern oder direkter Eingabe ein.
+\item Nutze das Zeigerdiagramm am Hörpunkt; blende Einzelwellen und Summe getrennt ein.
+\item Wähle bei Bedarf den optionalen hörbaren Träger und stelle die Lautstärke ein.}
+{\item Wähle gleiche Frequenzen $0{,}60\,\mathrm{Hz}$ und gleiche Amplituden. Untersuche $\delta=0$, $0{,}25\lambda_0$, $0{,}5\lambda_0$ und $\lambda_0$.
+\item Variiere den Gangunterschied bis $3\lambda_0$ und erkläre die Zeigeraddition.
+\item Stelle $f_1=0{,}60\,\mathrm{Hz}$, $f_2=0{,}70\,\mathrm{Hz}$ und beobachte die Schwebung.}
+{Bei gleicher Amplitude und Frequenz gilt $\hat s_{\mathrm{res}}=2\hat s\left|\cos(\pi\delta/\lambda)\right|$. Ganze Wellenlängen: Verstärkung; ungerade halbe Wellenlängen: Auslöschung. $f_{\mathrm{Schwebung}}=|f_1-f_2|=0{,}10\,\mathrm{Hz}$ im Beispiel. $\lambda_0$ ist die Referenzwellenlänge bei $f=0{,}60\,\mathrm{Hz}$.}
+{Ideale gleichlaufende Wellen; der optionale 400-Hz-Ton dient als hörbarer Träger der modellierten Interferenz, nicht als tatsächliche Originalfrequenz der sichtbar verlangsamten Wellen.}
+
+% wellenueberlagerung
+\Simulation{Stehende Wellen durch gegenläufige Wellen}
+{https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/05_stehende_wellen/simulation.html}
+{Entstehung stehender Wellen durch gegenläufige harmonische Wellen, Ortsmuster von Knoten und Bäuchen und phasenrichtige Zeigeraddition verstehen.}
+{\item Stelle Abstand $L$, Amplituden, Wellenlängen, Frequenzen, Ausbreitungsrichtungen und Startformen ein.
+\item Blende die Überlagerung ein und beobachte den Zeitfortschritt bei 25, 50 und 100 Prozent.
+\item Schalte Knoten-/Bauchmarker und das Zeigerdiagramm am frei gewählten Ort ein oder aus.}
+{\item Behalte $L=16\,\mathrm m$, $\lambda_1=\lambda_2=4\,\mathrm m$, $f_1=f_2=0{,}32\,\mathrm{Hz}$ und gleiche Amplituden. Vergleiche die Fronten bei 25, 50 und 100 Prozent.
+\item Verändere die Startform einer Welle und untersuche die Verschiebung der Knoten.
+\item Wähle einen Knoten, Bauch und Zwischenort im Zeigerbild; variiere eine Frequenz.}
+{100 Prozent: die langsamere Welle hat die ganze Strecke durchlaufen. Bei gleich großen, gleichfrequenten Gegenläufern liegen benachbarte Knoten bzw. Bäuche $\lambda/2$ auseinander, Knoten und nächster Bauch $\lambda/4$. Änderung eines Startvorzeichens verschiebt das Muster um $\lambda/4$. Die grüne Welle im Ortsbild wird nur im gemeinsam erreichten Gebiet gezeigt.}
+{Ideale lineare formtreue Ausbreitung; Knotenmarker nur bei vollständig überlagerten gleichartigen Gegenläufern. Die Zeiger zeigen örtliche Projektionen, vor Eintreffen gibt es keinen Einzelzeiger.}
+
+% reflexion-wellenende
+\Simulation{Reflexion am festen und losen Ende}
+{https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/06_reflexion_wellenende/simulation.html}
+{Reflexionsbedingungen sowie Überlagerung von einlaufender und reflektierter Welle anhand harmonischer Wellen und kompakter Impulse konstruieren.}
+{\item Wähle festes oder loses Ende, Sinuswelle, Einzel- oder Doppelimpuls sowie Vorzeichen.
+\item Variiere Länge bzw. Impulsbreite und Tempo; verwende Start/Pause, Zeitregler und Achtelschritte.
+\item Blende einlaufenden blauen, virtuell fortgesetzten, reflektierten roten Anteil und grüne Überlagerung einzeln ein.}
+{\item Beobachte kurz vor, bei und nach dem Auftreffen der Front bei $t/T=0{,}5$.
+\item Vergleiche festes und loses Ende bei gleich gewählter Zeit und Wellenform.
+\item Wechsle auf Einzel- und Doppelimpuls; beobachte Form und Vorzeichen nach Reflexion.}
+{Festes Ende: Vorzeichenumkehr und $s=0$ am Ende. Loses Ende: kein Vorzeichenwechsel und $\partial s/\partial x=0$ am Ende. Die grüne Überlagerung beginnt stetig an der reflektierten Front. Beim Impuls ist $b$ die Breite und $T_{\mathrm{ref}}=b/c$ eine Bezugszeit, keine Periodendauer.}
+{Idealisierte verlustfreie Reflexion durch Spiegelkonstruktion; die virtuelle Welle rechts des Endes ist eine Konstruktionshilfe, kein realer Träger.}
+
+% reflexion-zwei-enden
+\Simulation{Reflexion an zwei Enden -- Eigenschwingungen}
+{https://kn-rbg.github.io/Physik_Simulationen/simulationen/reflexion-zwei-enden/index.html}
+{Eigenwellenlängen einer idealen Strecke mit zwei Randbedingungen durch gezielte Variation von Wellenlänge und Streckenlänge entdecken.}
+{\item Wähle fest--fest, lose--lose oder fest--lose.
+\item Stelle Länge $l$ und Wellenlänge $\lambda$ direkt oder per Regler ein. Prüfe das Wellenbild; schalte Nachleuchten ein.
+\item Beobachte die grüne Kennzeichnung und normierte Amplitude 3 bei Eigenwellenlängen.}
+{\item Stelle $l=8\,\mathrm m$ und suche mehrere Eigenwellenlängen bei zwei festen Enden.
+\item Wechsle zu zwei losen Enden und vergleiche Knoten und Bäuche.
+\item Wähle ein festes und ein loses Ende; überprüfe $\lambda=32\,\mathrm m$ und weitere Eigenmoden.}
+{Bei zwei gleichartigen Enden: $\lambda_n=2l/n$; bei verschiedenen Enden: $\lambda_n=4l/(2n-1)$, $n=1,2,\ldots$. Festes Ende ist ein Auslenkungsknoten; loses Ende ist ein Auslenkungsbauch. Bei $l=8\,\mathrm m$ gilt im ersten Fall $\lambda_1=16\,\mathrm m$, im zweiten $\lambda_1=32\,\mathrm m$.}
+{Unveränderte idealisierte modale Entdeckersimulation; der eingeschwungene Zustand wird unmittelbar gezeigt. Grün und Amplitude 3 sind bewusst normierte didaktische Resonanzmerkmale, keine reale absolute Amplitude.}
+
+% schallwellen-luftsaeulen
+\Simulation{Schallwellen und Eigenschwingungen von Luftsäulen}
+{https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/08_schallwellen_luftsaeulen/simulation.html}
+{Längsbewegung der Luftteilchen sowie Schalldruck und Schnelle im laufenden Wellenbild und in Eigenmoden von Luftsäulen untersuchen.}
+{\item Wähle fortschreitende Schallwelle oder Luftsäule.
+\item Verfolge Druck- und Schnelle-Ortsdiagramme und Zeitverläufe am Messort. Blende Knoten und Hüllkurven ein.
+\item Stelle Rohrlänge, Randbedingungen, Eigenmode und bei Bedarf Beispiel-Endkorrektur ein.}
+{\item Vergleiche die Druck- und Schnellekurven der laufenden Schallwelle.
+\item Wähle ein Rohr mit zwei offenen Enden, $l=0{,}60\,\mathrm m$, untersuche die erste Eigenmode.
+\item Schalte die Beispiel-Endkorrektur ein und vergleiche die geometrische und effektive Rohrlänge. Wechsle zu gemischten Enden.}
+{$\Delta p=-\rho c^2\partial\xi/\partial x$, $v=\partial\xi/\partial t$, bei laufender Welle $\Delta p=\rho c v$. Druckknoten an ideal offenen, Schnelleknoten an starren Enden. Gleichartige Enden $\lambda_n=2l_{\mathrm{eff}}/n$, gemischte Enden $\lambda_n=4l_{\mathrm{eff}}/(2n-1)$ und $f_n=c/\lambda_n$. Mit Beispiel-Endkorrektur $l_{\mathrm{eff}}=0{,}63\,\mathrm m$ bei zwei offenen Enden.}
+{Lineares eindimensionales Idealmodell; keine Reibung, Abstrahlung oder Lautstärkevorhersage. Beispiel-Endkorrektur von 1,5 cm pro offenem Ende ist nicht allgemeingültig; Knoten liegen dann an virtuellen Enden.}
+
+% akustischer-dopplereffekt
+\Simulation{Akustischer Dopplereffekt}
+{https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/09_dopplereffekt/simulation.html}
+{Veränderte Wellenfrontabstände und Ankunftsabstände bei bewegter Quelle oder bewegtem Empfänger sowie die Schallmauer geometrisch untersuchen.}
+{\item Wähle bewegte Quelle, bewegten Empfänger oder beide bewegt; stelle Geschwindigkeiten und Anfangspositionen ein.
+\item Ziehe Quelle/Empfänger im Wellenbild oder nutze den Positionsdialog; verfolge emittierte und tatsächlich empfangene Fronten sowie Frequenzanzeige.
+\item Wähle die Vorbeiflug-Vorwahl und untersuche anschließend den getrennten Mach-Modus.}
+{\item Vergleiche Annäherung und Entfernung bei ruhendem Empfänger; beobachte die horizontalen Frontabstände.
+\item Vergleiche bei bewegtem Empfänger den Ankunftsabstand; untersuche beim Vorbeiflug momentane und gemessene Frequenz.
+\item Wähle Machzahlen 0,8, 1 und 1,4. Beschreibe die geometrische gemeinsame Wellenfront-Hülle.}
+{Für die dargestellte Unterschallbewegung gilt $f_B=f_0(c-n_xv_B)/(c-n_xv_Q)$ mit $n_x$ als horizontaler Komponente der retardierten Ausbreitungsrichtung. Messfrequenz erst nach zwei tatsächlichen Ankünften. Bei Vorbeiflug ändert sich $n_x$ mit der Zeit. Für $\mathrm{Ma}>1$ gilt der Mach-Halbwinkel $\sin\mu=c/|v_Q|$; keine gewöhnliche Frequenz im Mach-Modus.}
+{Punktförmige Quelle, ruhendes homogenes Medium, zweidimensionaler Schnitt kugelförmiger Fronten. Keine Schallwiedergabe und kein nichtlineares Stoßwellenmodell.}
 
 \clearpage
 \section{Elektromagnetische Schwingungen (Auswahl)}

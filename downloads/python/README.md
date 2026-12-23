@@ -68,3 +68,17 @@ EM01–03 werden direkt vom Kapitelprojekt heruntergeladen:
 - [Gedämpfter elektromagnetischer Schwingkreis](https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/03_gedaempfter_schwingkreis/gedaempfter_schwingkreis.py)
 
 Der frühere Python-Download des Schwingkreisvergleichs bleibt unverändert erreichbar.
+
+## Mechanische Wellen: freigegebene Kapitelversionen
+
+Die Python-Dateien werden unmittelbar aus den öffentlichen GitHub-Pages-Adressen des Kapitelprojekts heruntergeladen. Die bisherigen Kopien bleiben weiterhin erreichbar.
+
+- 01 [Die Welle als wandernde Störung](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/01_wandernde_stoerung/welle_als_wandernde_stoerung.py)
+- 02 [Zeitliche und räumliche Darstellung harmonischer Wellen](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/02_harmonische_welle/harmonische_wellen.py)
+- 03 [Überlagerung gegenläufiger Einzelstörungen](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/03_einzelstoerungen/gegenlaeufige_einzelstoerungen.py)
+- 04 [Gleichlaufende Wellen: Interferenz und Schwebung](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/04_gleichlaufende_wellen/gleichlaufende_wellen.py)
+- 05 [Stehende Wellen durch gegenläufige Wellen](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/05_stehende_wellen/Ueberlagerung_Wellen.py)
+- 06 [Reflexion am festen und losen Ende](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/06_reflexion_wellenende/reflexion_wellenende.py)
+- 07 [Reflexion an zwei Enden – Eigenschwingungen](https://kn-rbg.github.io/Physik_Simulationen/downloads/python/reflexion-zwei-enden/reflexion_zwei_enden.py) (Bestand)
+- 08 [Schallwellen und Eigenschwingungen von Luftsäulen](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/08_schallwellen_luftsaeulen/schallwellen_luftsaeulen.py)
+- 09 [Akustischer Dopplereffekt](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/09_dopplereffekt/09_Akustischer_Dopplereffekt.py)

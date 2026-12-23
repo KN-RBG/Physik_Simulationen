@@ -984,44 +984,184 @@
       "qr_url": "assets/qr/induktion-sperrkreis.svg"
     },
     {
-      "id": "wellenueberlagerung",
-      "titel": "Überlagerung gegenläufiger sinusförmiger Wellen",
+      "id": "wandernde-stoerung",
+      "titel": "Die Welle als wandernde Störung",
       "thema": "Mechanische Wellen",
-      "beschreibung": "Überlagerung sinusförmiger Wellen",
+      "beschreibung": "Masse-Feder-Modell: Ausbreitung von Einzel- und Doppelstörungen sowie harmonischer Anregung; Quer-/Längswellen und Teilchenschnelle.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
       ],
       "bildungsgaenge": [
         "G8"
       ],
-      "python_url": "https://github.com/KN-RBG/Wellenueberlagerung",
-      "html_url": "simulationen/wellenueberlagerung/index.html",
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Wellen",
+      "html_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/01_wandernde_stoerung/simulation.html",
       "webprojekt_url": null,
-      "status": "Browser-Version zur Erprobung",
-      "hinweis": "Python und HTML vorhanden; praktischer Vergleichstest im Unterricht ausstehend. Klassenstufen/G8-G9 noch nicht zugeordnet. Öffentliche Python-Kopie verfügbar; grafischer Funktionstest und manuelle Freigabe noch ausstehend.",
-      "python_public": false,
-      "python_download_url": "downloads/python/wellenueberlagerung/Ueberlagerung_Wellen.py",
-      "qr_url": "assets/qr/wellenueberlagerung.svg"
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "84 Browser-Prüfgruppen bestanden. Diskrete lineare Kette mit progressivem Orts-/Zeitbild und Schnellepfeilen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/01_wandernde_stoerung/welle_als_wandernde_stoerung.py",
+      "qr_url": "assets/qr/wandernde-stoerung.svg"
+    },
+    {
+      "id": "harmonische-wellen",
+      "titel": "Zeitliche und räumliche Darstellung harmonischer Wellen",
+      "thema": "Mechanische Wellen",
+      "beschreibung": "Harmonische Welle mit elf markierten Teilchen, Wellenfront, Orts- und Zeitdiagrammen sowie synchronen Zeigern an ausgewählten Teilchen.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Wellen",
+      "html_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/02_harmonische_welle/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "53 Browser-Prüfgruppen bestanden. Skript-Startwerte: 11 Teilchen, T = 2 s, λ = 8 cm, Amplitude 1 cm.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/02_harmonische_welle/harmonische_wellen.py",
+      "qr_url": "assets/qr/harmonische-wellen.svg"
+    },
+    {
+      "id": "gegenlaeufige-einzelstoerungen",
+      "titel": "Überlagerung gegenläufiger Einzelstörungen",
+      "thema": "Mechanische Wellen",
+      "beschreibung": "Zwei kompakte gegenläufige Einzelstörungen mit Berg/Tal; Überlagerung, unveränderte Ausbreitung danach und Beobachtungspunkt für Elongation und Schnelle.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Wellen",
+      "html_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/03_einzelstoerungen/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "62 Browser-Prüfgruppen bestanden. Beobachtungspunkt und additive Schnelle; kompakte Profile durchdringen sich ohne Formänderung.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/03_einzelstoerungen/gegenlaeufige_einzelstoerungen.py",
+      "qr_url": "assets/qr/gegenlaeufige-einzelstoerungen.svg"
     },
     {
       "id": "gleichlaufende-wellen",
-      "titel": "Gleichlaufende Wellen",
+      "titel": "Gleichlaufende Wellen: Interferenz und Schwebung",
       "thema": "Mechanische Wellen",
-      "beschreibung": "Interferenz und Schwebungen",
+      "beschreibung": "Interferenz und Schwebung zweier gleichlaufender Wellen mit verstellbarem Gangunterschied bis 3 λ₀, Hörpunkt, Zeigern und optionalem Ton.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
       ],
       "bildungsgaenge": [
         "G8"
       ],
-      "python_url": "https://github.com/KN-RBG/Physik_gleichlaufende_Wellen",
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Wellen",
       "html_url": "simulationen/gleichlaufende-wellen/index.html",
       "webprojekt_url": null,
-      "status": "Browser-Version zur Erprobung",
-      "hinweis": "Python- und Web-Version mit frei einstellbarem Erregerabstand in 0,01 λ₀-Schritten; beim Loslassen Einrasten nahe 0,5/1,0/1,5/2,0 λ₀; Hörpunkt, Interferenz, Schwebung und optionaler Ton. Gerätetest noch ausstehend.",
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "50 Browser-Prüfgruppen bestanden. Einrastgrenzen korrigiert, sieben direkte Zahleneingaben ergänzt, 400-Hz-Träger optional.",
       "python_public": true,
-      "python_download_url": "downloads/python/gleichlaufende-wellen/gleichlaufende_wellen.py",
+      "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/04_gleichlaufende_wellen/gleichlaufende_wellen.py",
       "qr_url": "assets/qr/gleichlaufende-wellen.svg"
+    },
+    {
+      "id": "wellenueberlagerung",
+      "titel": "Stehende Wellen durch gegenläufige Wellen",
+      "thema": "Mechanische Wellen",
+      "beschreibung": "Überlagerung gegenläufiger sinusförmiger Wellen; frei einstellbare Wellenparameter, Knoten und Bäuche bei stehenden Wellen, Zeiger am gewählten Ort.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Wellen",
+      "html_url": "simulationen/wellenueberlagerung/index.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "68 Browser-Prüfgruppen bestanden. Knoten/Bäuche nur bei vollständiger Überlagerung passender Gegenläufer; Zeigeransicht dynamisch skalierbar.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/05_stehende_wellen/Ueberlagerung_Wellen.py",
+      "qr_url": "assets/qr/wellenueberlagerung.svg"
+    },
+    {
+      "id": "reflexion-wellenende",
+      "titel": "Reflexion am festen und losen Ende",
+      "thema": "Mechanische Wellen",
+      "beschreibung": "Idealisierte Reflexion am festen und losen Ende; Sinuswelle, Einzel- und Doppelimpuls sowie fortschreitende virtuelle und reflektierte Welle und Überlagerung.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Wellen",
+      "html_url": "simulationen/reflexion-wellenende/index.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "73 Browser-Prüfgruppen bestanden. Blau-grüne Konstruktion stetig; zusätzlich kompakte Einzel-/Doppelimpulse mit Bezugszeit.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/06_reflexion_wellenende/reflexion_wellenende.py",
+      "qr_url": "assets/qr/reflexion-wellenende.svg"
+    },
+    {
+      "id": "reflexion-zwei-enden",
+      "titel": "Reflexion an zwei Enden – Eigenschwingungen",
+      "thema": "Mechanische Wellen",
+      "beschreibung": "Eigenschwingungen bei festen und losen Enden durch Variation von Länge und Wellenlänge entdecken; Resonanz wird grün markiert, mit Nachleuchten und direkter Zahleneingabe.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Reflexion_an_zwei_Enden",
+      "html_url": "simulationen/reflexion-zwei-enden/index.html",
+      "webprojekt_url": null,
+      "status": "Python-Version freigegeben; Browser-Version veröffentlicht",
+      "hinweis": "Python-Version vom Nutzer freigegeben. Browser-Version nach derselben idealisierten modalen Resonanzdarstellung erstellt; visueller und geräteübergreifender Praxistest noch ausstehend.",
+      "python_public": true,
+      "python_download_url": "downloads/python/reflexion-zwei-enden/reflexion_zwei_enden.py",
+      "qr_url": "assets/qr/reflexion-zwei-enden.svg"
+    },
+    {
+      "id": "schallwellen-luftsaeulen",
+      "titel": "Schallwellen und Eigenschwingungen von Luftsäulen",
+      "thema": "Mechanische Wellen",
+      "beschreibung": "Fortschreitende Schallwelle und ideale Eigenmoden einer Luftsäule; Druck, Schnelle, Knoten, offene/geschlossene Enden und optionale Endkorrektur.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Wellen",
+      "html_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/08_schallwellen_luftsaeulen/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "69 Browser-Prüfgruppen bestanden. Druckknoten an offenen, Schnelleknoten an starren idealen Enden. Endkorrektur gesondert.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/08_schallwellen_luftsaeulen/schallwellen_luftsaeulen.py",
+      "qr_url": "assets/qr/schallwellen-luftsaeulen.svg"
+    },
+    {
+      "id": "akustischer-dopplereffekt",
+      "titel": "Akustischer Dopplereffekt",
+      "thema": "Mechanische Wellen",
+      "beschreibung": "Bewegte Quelle und Empfänger, tatsächliche Kreisfronten und Empfangsfrequenzen, Vorbeiflug, Schallmauer und Mach-Kegel.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Wellen",
+      "html_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/09_dopplereffekt/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "83 Browser-Prüfgruppen bestanden. Retardierte Ausbreitungsrichtung und Messfrequenz aus tatsächlichen Frontankünften; Mach-Modus rein geometrisch.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/09_dopplereffekt/09_Akustischer_Dopplereffekt.py",
+      "qr_url": "assets/qr/akustischer-dopplereffekt.svg"
     },
     {
       "id": "mehrfachspalt",
@@ -1391,46 +1531,6 @@
       "hinweis": "Python-Download erst nach Prüfung der Astronomie-Abhängigkeiten und Datenabfragen; privates Entwicklungsprojekt.",
       "python_public": false,
       "python_download_url": null
-    },
-    {
-      "id": "reflexion-wellenende",
-      "titel": "Reflexion von Wellen am festen und losen Ende",
-      "thema": "Mechanische Wellen",
-      "beschreibung": "Konstruktion einlaufender, virtueller und reflektierter Wellen sowie ihrer Überlagerung; festes und loses Ende, Sinus und Minus Sinus",
-      "klassenstufen": [
-        "Kursstufe JG1/JG2"
-      ],
-      "bildungsgaenge": [
-        "G8"
-      ],
-      "python_url": "https://github.com/KN-RBG/Reflexion_von_Wellen",
-      "html_url": "simulationen/reflexion-wellenende/index.html",
-      "webprojekt_url": null,
-      "status": "Browser-Version veröffentlicht",
-      "hinweis": "Python-Version freigegeben; HTML-Umsetzung mit Zeitsteuerung, Wellenlänge, festen/losen Enden, Sinus/Minus Sinus und einzeln schaltbaren Wellen. Browser-/Gerätetest noch ausstehend.",
-      "python_public": true,
-      "python_download_url": "downloads/python/reflexion-wellenende/reflexion_wellenende.py",
-      "qr_url": "assets/qr/reflexion-wellenende.svg"
-    },
-    {
-      "id": "reflexion-zwei-enden",
-      "titel": "Reflexion an zwei Enden – Eigenschwingungen",
-      "thema": "Mechanische Wellen",
-      "beschreibung": "Eigenschwingungen bei festen und losen Enden durch Variation von Länge und Wellenlänge entdecken; Resonanz wird grün markiert, mit Nachleuchten und direkter Zahleneingabe.",
-      "klassenstufen": [
-        "Kursstufe JG1/JG2"
-      ],
-      "bildungsgaenge": [
-        "G8"
-      ],
-      "python_url": "https://github.com/KN-RBG/Reflexion_an_zwei_Enden",
-      "html_url": "simulationen/reflexion-zwei-enden/index.html",
-      "webprojekt_url": null,
-      "status": "Python-Version freigegeben; Browser-Version veröffentlicht",
-      "hinweis": "Python-Version vom Nutzer freigegeben. Browser-Version nach derselben idealisierten modalen Resonanzdarstellung erstellt; visueller und geräteübergreifender Praxistest noch ausstehend.",
-      "python_public": true,
-      "python_download_url": "downloads/python/reflexion-zwei-enden/reflexion_zwei_enden.py",
-      "qr_url": "assets/qr/reflexion-zwei-enden.svg"
     }
   ]
 }
