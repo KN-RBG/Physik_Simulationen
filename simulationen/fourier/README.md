@@ -1,52 +1,36 @@
-# Fourier-Transformation: zwei Browser-Demos
+# Fourier-Transformation: 1D-Signalanalyse
 
-Beide HTML-Versionen sind unabhängig von Python/GeoGebra direkt im Browser ausführbar und erreichen ihre Startseite über `index.html`.
+## 1. Eindimensionale Fourier-Demo (Python und HTML)
 
-## 1. Eindimensionale Fourier-Demo (`index.html`)
+Die am 23.12.2026 persönlich geprüfte und freigegebene [HTML-Version](https://kn-rbg.github.io/Physik_Simulationen/simulationen/fourier/index.html) ist vollständig in `index.html` enthalten und ohne externe Ressourcen lauffähig. Die Vorlage ist `KN-RBG/Fourier_Transformation/Fourier_1D_GUI.py`.
 
-Die Vorlage ist `KN-RBG/Fourier_Transformation/Fourier_1D_GUI.py`.
+- Signale: Sinus, Rechteck, Dreieck, Sägezahn.
+- 1600 äquidistante Abtastpunkte im Intervall 0 ≤ x < 2π.
+- Bis zu 50 harmonische Komponenten; Auswahl der stärksten nichtkonstanten harmonischen Anteile aus dem einseitigen DFT-Satz, anschließend Frequenzfilter. Der Gleichanteil bleibt analog zu Python erhalten.
+- Unabhängige Checkboxen: Originalsignal, Fourier-Summe, Einzelkomponenten (max. 12).
+- Filter: Alle, Tiefpass und Hochpass, Grenzfrequenz 1–50. Bei Alle ist der Grenzfrequenzregler deaktiviert.
+- Diagramme: Signal mit Fourier-Näherung, Frequenzspektrum, Komponenten und Summe. Anzeige der Anzahl aktiver Anteile und RMS-Abweichung.
+- Beim Rechtecksignal wird das Gibbs-Phänomen sichtbar.
 
-- Signale: **Sinus, Rechteck, Dreieck, Sägezahn**
-- 1600 äquidistante Abtastpunkte im Intervall `0 ≤ x < 2π`
-- Bis zu 50 nach Betrag ihrer diskreten Fourier-Koeffizienten sortierte harmonische Komponenten (ohne Gleichanteil)
-- Unabhängige Checkboxen: Originalsignal, Fourier-Summe, einzelne Komponenten (max. 12)
-- Filter: Alle, Tiefpass und Hochpass, Grenzfrequenz 1–50
-- Diagramme: Signal mit Fourier-Näherung, Frequenzspektrum, Komponenten und Summe
-- Anzeige: Anzahl tatsächlich aktiver Frequenzanteile und RMS-Abweichung
-- Der Gleichanteil bleibt analog zur Python-Implementierung erhalten.
-- Die dynamische Auswahl nutzt den gesamten **einseitigen DFT-Satz** und wählt daraus die stärksten nichtkonstanten harmonischen Anteile; danach greift der Frequenzfilter.
-- Bei Rechtecksignalen kann das Gibbs-Phänomen sichtbar werden.
+Die Korrektur behebt das mit Bildschirm-Pixelfaktor > 1 bei Neuzeichnungen auftretende Aufblähen der Canvas-Backing-Stores. Die Signalabtastung am Rechteck-Sprung wurde an Python angepasst, der Fourier-Algorithmus und die Bedienelemente blieben erhalten. Einheitliche serifenlose Schrift, kursives x/y und dynamische Anpassung der Diagrammauflösung.
 
-## 2. Fourier-Epizykel und Wortkonturen (`epizykel.html`)
+Die historischen modularen Dateien `fourier1d.js` und `style.css` werden von keiner HTML-Einstiegsseite mehr geladen; die freigegebene eigenständige Fassung ist maßgeblich. `index-test.html` bleibt als unveränderter Nachweis der persönlich geprüften Version erhalten.
 
-Die Vorlage ist `KN-RBG/Fourier_Transformation/Fourier_Demo_GUI.py`.
+## 2. Fourier-Epizykel und Wortkonturen (nur Python)
 
-- Wort-Eingabe, Neu berechnen, Start/Stopp, Zurücksetzen
-- 1–250 Fourier-Komponenten, Anfangswert 25
-- Optionale Epizykel (max. 40 Kreise), optionale Zielkontur
-- Drei Diagramme: rekonstruierte Kontur, Frequenzspektrum, x(t)/y(t)
-- 2200 konturabgetastete Punkte, komplexe Fourier-Transformation (Bluestein-FFT)
-- Auswahl der stärksten Fourier-Koeffizienten, inklusive positiver und negativer Frequenzen
-- Relativer RMS-Fehler bezogen auf die größte Ausdehnung der Wortkontur
+Die separate Simulation verwendet `KN-RBG/Fourier_Transformation/Fourier_Demo_GUI.py`. Wortkonturen werden über Fourier-Epizykel rekonstruiert. Benötigt Python, Tkinter, NumPy und Matplotlib. Keine HTML-Version und kein QR-Code für Epizykel.
 
-**Unterschied zur Python-Version:** Die Python-GUI erstellt Konturen aus Vektor-Schriftpfaden (`matplotlib.textpath.TextPath`), die Browserfassung extrahiert die Schriftumrisse aus einem lokal gezeichneten Canvas. Deshalb können einzelne Konturen und die daraus berechneten Koeffizienten leicht voneinander abweichen. Beide nutzen dieselbe Fourier-Zerlegung und Epizykel-Mathematik.
+## Links und QR-Code
 
-## QR-Code und Links
+- [Fourier-1D im Browser](https://kn-rbg.github.io/Physik_Simulationen/simulationen/fourier/index.html)
+- [Python-Download Fourier 1D](https://kn-rbg.github.io/Physik_Simulationen/downloads/python/fourier/Fourier_1D_GUI.py)
+- [Python-Download Fourier-Epizykel](https://kn-rbg.github.io/Physik_Simulationen/downloads/python/fourier/Fourier_Demo_GUI.py)
+- Der vorhandene QR-Code `assets/qr/fourier.svg` verweist weiterhin unverändert auf die öffentliche HTML-Adresse.
 
-Der öffentliche Katalog verlinkt auf `simulationen/fourier/index.html`; von dort führt die Navigation zur Wortkontur-Demo. Der gespeicherte QR-Code `assets/qr/fourier.svg` verweist auf dieselbe Startseite.
+## Entwicklung und Qualitätssicherung
 
-Beide Python-Programme sind als öffentliche Downloads vorhanden:
-- `downloads/python/fourier/Fourier_1D_GUI.py`
-- `downloads/python/fourier/Fourier_Demo_GUI.py`
+**Status: HTML-Korrektur persönlich freigegeben und veröffentlicht.** Vor Veröffentlichung wurden 53/53 automatisierte Prüfgruppen einschließlich 168 numerischer Python-/HTML-Vergleichszustände bestanden. Getestet wurden alle Bedienelemente, 9 Kombinationen aus Fenstergröße und Pixelfaktor, Live-Größen- und DPR-Wechsel, Offline-Betrieb sowie der relative Python-Download. Der Nutzer hat die Testversion persönlich geprüft.
 
-## Funktionstests
+[Testbericht](tests/FOURIER_TESTBERICHT.md) · [Testprogramm und Reproduktion](tests/README.md).
 
-1. **1D Sinus, k=1, Filter Alle:** Die Fourier-Summe sollte praktisch deckungsgleich mit dem Ausgangssignal sein; RMS nahe null.
-2. **1D Rechteck:** Mit steigender Komponentenanzahl muss sich die Näherung verbessern; nahe der Sprungstellen wird das Gibbs-Phänomen erkennbar.
-3. **1D Filter:** Tiefpass lässt nur Frequenzen bis zur Grenzfrequenz zu, Hochpass ab dieser Grenze; Anzahl aktiver Komponenten und RMS ändern sich.
-4. **1D Anzeige:** Originalsignal, Summe und Einzelkomponenten unabhängig ein-/ausblenden.
-5. **Epizykel:** Das Wort „Physik“ sollte eine erkennbare Kontur liefern; bei steigender Anzahl an Komponenten verbessert sich die Rekonstruktion im Allgemeinen.
-6. **Epizykel Animation:** Der Endpunkt der rotierenden Vektoren folgt dem gezeichneten Kurvenpunkt; x(t)/y(t) zeigen denselben Zeitpunkt.
-7. **Epizykel Eingaben:** Leerstring meldet einen Fehler, Start/Stopp und Reset funktionieren.
-
-**Status:** Dateien implementiert und JavaScript-Syntax überprüft. Der mathematische Bluestein-Algorithmus wurde mit analytischen komplexen Testschwingungen bis 2200 Punkte geprüft; die sichtbare Darstellung und der Vergleich auf realen Zielgeräten stehen noch aus.
+SHA-256 der freigegebenen HTML-Datei: `b2f2ac40510f46fd2c108ad4821d756200f4061c45111ad02a6115e759a6e60d`.

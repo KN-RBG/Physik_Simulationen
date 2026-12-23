@@ -27,3 +27,7 @@ Simulation 09 ist seit 23.12.2026 nach ausdrücklicher Freigabe veröffentlicht.
 Simulation 10 ist seit 23.12.2026 nach ausdrücklicher Freigabe veröffentlicht. Kanonische HTML- und Python-Dateien im Kapitel-Repository, unabhängige QR-Codes unter `assets/qr/`:
 
 - Erzwungene Schwingungen und Resonanz: [HTML](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/10_erzwungene_schwingungen/simulation.html) · [Python](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/10_erzwungene_schwingungen/erzwungene_schwingungen.py) · `assets/qr/erzwungene-schwingungen.svg`
+
+## Fourier-Transformation (23.12.2026)
+
+Die korrigierte, eigenständige [HTML-Version](https://kn-rbg.github.io/Physik_Simulationen/simulationen/fourier/index.html) der 1D-Fourier-Signalanalyse ist nach persönlicher Prüfung freigegeben. Der Canvas-Skalierungsfehler ist behoben; 53/53 Prüfgruppen bestanden, darunter 168 numerische Vergleichszustände. [Python-Download](https://kn-rbg.github.io/Physik_Simulationen/downloads/python/fourier/Fourier_1D_GUI.py), bestehende Katalogadresse und QR-Code bleiben unverändert. Fourier-Epizykel und Wortkonturen werden weiterhin separat ausschließlich als Python-Version angeboten. [Dokumentation](simulationen/fourier/README.md).

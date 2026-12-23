@@ -1,6 +1,6 @@
 # Fourier-Transformation: Korrekturtest der HTML-Version
 
-Die neue, eigenständig ausführbare Testdatei `fixed/index-test.html` ist für den Zielpfad `simulationen/fourier/index-test.html` im zentralen Repository KN-RBG/Physik_Simulationen vorgesehen. Sie enthält HTML, CSS und JavaScript in einer einzigen Datei. Die relative Verlinkung zur vorhandenen Python-Version und zur Portalübersicht bleibt unverändert. Die veröffentlichte Version wurde nicht verändert.
+Die persönlich freigegebene und veröffentlichte Datei `../index.html` ist bytegleich mit der historischen Testfassung `../index-test.html`. Sie enthält HTML, CSS und JavaScript in einer einzigen Datei. Die relative Verlinkung zur vorhandenen Python-Version und zur Portalübersicht bleibt unverändert. Der Testbericht dokumentiert den Stand vor der Freigabe.
 
 ## Änderung
 - Canvas-Größe aus CSS-Abmessungen statt aus den bei jedem Zeichnen veränderten Attributen bestimmen.
@@ -12,3 +12,5 @@ Die neue, eigenständig ausführbare Testdatei `fixed/index-test.html` ist für 
 
 ## Testprogramm
 `test_fourier.py` benötigt Python mit NumPy, Matplotlib, Playwright und Chromium. Die optionalen Umgebungsvariablen FOURIER_ORIGINAL, FOURIER_TEST, FOURIER_PYTHON und CHROMIUM_PATH legen die Dateipfade fest. Das historische Größenwachstum kann separat mit FOURIER_REPRODUCE_OLD=1 reproduziert werden; wegen stark ansteigenden Speicherbedarfs standardmäßig deaktiviert. 
+
+Nach Veröffentlichung verweist `../index.html` bereits auf die korrigierte Fassung. Für den historischen Originalvergleich die alte Version aus Commit `68f446130224fd685df21d17da4d5d8f65de6a4f` (Dateien `simulationen/fourier/index.html`, `fourier1d.js` und `style.css` in einem gemeinsamen Ordner) bereitstellen und FOURIER_ORIGINAL auf deren index.html setzen. FOURIER_TEST zeigt auf die geprüfte Fassung.
