@@ -51,7 +51,7 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{10mm}
 {\large Elektrisches Feld, Magnetfeld, Induktion und mechanische Schwingungen (Auswahl)}\par
 \vspace{4mm}
-Stand: 22. Dezember 2026 \ensuremath{\cdot} 50 Simulationen\par
+Stand: 23. Dezember 2026 \ensuremath{\cdot} 51 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -729,7 +729,7 @@ Vierzehn Simulationen zur elektromagnetischen Induktion, Selbstinduktion, magnet
 \clearpage
 \section{Mechanische Schwingungen (Auswahl)}
 \chapterstarttrue
-Diese Erweiterung dokumentiert die freigegebene Simulation 04. Die bereits veröffentlichten Simulationen 01--03 und die Fourier-Vertiefungen bleiben über das Simulationsportal erreichbar.
+Diese Erweiterung dokumentiert die freigegebenen Simulationen 04 und 05. Die bereits veröffentlichten Simulationen 01--03 und die Fourier-Vertiefungen bleiben über das Simulationsportal erreichbar.
 
 % bewegungsgleichungen
 \Simulation{Bewegungsgleichungen harmonischer Schwingungen}
@@ -743,6 +743,20 @@ Diese Erweiterung dokumentiert die freigegebene Simulation 04. Die bereits verö
 \item Stelle $t=0{,}75\,\mathrm{s}$ und $f=0{,}50\,\mathrm{Hz}$ ein und ändere die Frequenz auf $1{,}00\,\mathrm{Hz}$. Erkläre die angepasste Zeitmarke und vergleiche die durchlaufene Phase.}
 {$s(t)=\hat{s}\,\sin(\omega\,t+\varphi_0)$, $v(t)=\hat{s}\,\omega\,\cos(\omega\,t+\varphi_0)$, $a(t)=-\omega^2\,s(t)$ mit $\omega=2\pi\,f$. Die Geschwindigkeit eilt der Auslenkung um $\pi/2$ voraus; Beschleunigung und Auslenkung sind gegenphasig. Bei $\hat{s}=0{,}20\,\mathrm{m}$, $f=0{,}50\,\mathrm{Hz}$ gilt $\hat v\approx0{,}628\,\mathrm{m/s}$ und $\hat a\approx1{,}974\,\mathrm{m/s^2}$. Die Frequenzänderung bei gleicher durchlaufener Phase führt zu $t=0{,}375\,\mathrm{s}$.}
 {Ideale ungedämpfte eindimensionale harmonische Schwingung. Geschwindigkeit und Beschleunigung sind am Schwinger separat skaliert; Kurven zeigen zwei Perioden. Die Modellwerte sind keine realen Experimentaldaten.}
+
+
+% periodendauer-richtgroesse
+\Simulation{Periodendauer und Richtgröße}
+{https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/05_periodendauer_richtgroesse/simulation.html}
+{Den Einfluss von Masse, Richtgröße und Amplitude auf die Periodendauer eines Federschwerependels experimentähnlich untersuchen; Zeitmessung und geeignete Linearisierungen auswerten.}
+{\item Wähle den Experimentiermodus. Stelle Masse $m$, Richtgröße $D$ und Amplitude $\hat{s}$ ein. Starte die Bewegung und miss mit der unabhängigen Stoppuhr oder den zwei Zeitmarken.
+\item Gib die Zahl $N$ vollständiger Schwingungen ein. Übernimm die Gesamtzeit $\Delta t$ in die Messwerttabelle; die Periodendauer wird aus den Messwerten berechnet. Ändere jeweils nur einen Versuchsparameter.
+\item Wähle unter Messwertauswertung die gewünschte Achsenkombination und eine Ausgleichsfunktion. Exportiere bei Bedarf Tabelle (CSV) oder Diagramm. Im Demonstrationsmodus lassen sich theoretische Vergleichspunkte einblenden.}
+{\item Halte $D=12\,\mathrm{N/m}$ und $\hat{s}=3\,\mathrm{cm}$ konstant. Variiere $m$ von $0{,}10$ bis $0{,}60\,\mathrm{kg}$. Miss jeweils fünf Perioden. Stelle $T$ und $T^2$ in Abhängigkeit von $m$ dar.
+\item Halte $m=0{,}30\,\mathrm{kg}$ fest und variiere $D$ von $5$ bis $30\,\mathrm{N/m}$. Vergleiche $T$ in Abhängigkeit von $D$ und $T^2$ in Abhängigkeit von $1/D$.
+\item Untersuche den Einfluss der Amplitude bei konstanten $m$ und $D$. Vergleiche die eigenen Messwerte mit den Theoriepunkten erst nach der Auswertung.}
+{$T_{\mathrm{mess}}=\Delta t/N$; beim idealen Federschwerependel $T=2\pi\,\sqrt{m/D}$. $T^2=4\pi^2\,m/D$; bei konstantem $D$ ist $T^2$ proportional zu $m$, bei konstantem $m$ zu $1/D$. Die Periodendauer hängt im idealen Modell nicht von $\hat{s}$ ab. Bei $m=0{,}30\,\mathrm{kg}$ und $D=12\,\mathrm{N/m}$ gilt $T\approx0{,}993\,\mathrm{s}$.}
+{Ideale lineare Feder, Punktmasse, keine Dämpfung. Die Amplitude wird so begrenzt, dass die Feder nicht gestaucht wird. Die Stoppuhr zählt physikalische Simulationszeit; Messwerte entstehen aus gesetzten Zeitmarken oder der Stoppuhr, nicht aus der Sollperiodendauer.}
 
 \end{document}
 

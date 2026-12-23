@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "stand": "2026-12-22",
+  "stand": "2026-12-23",
   "hinweis": "Bestehende Physik-Simulationen sind derzeit G8 zugeordnet. Die Kursstufe wird einheitlich als „Kursstufe JG1/JG2“ geführt, ohne Trennung nach Jahrgangsstufen. Fachfremde Projekte bleiben ausgeblendet und ohne Zuordnung.",
   "simulationen": [
     {
@@ -1122,6 +1122,26 @@
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/04_bewegungsgleichungen/bewegungsgleichungen.py",
       "qr_url": "assets/qr/bewegungsgleichungen.svg"
+    },
+    {
+      "id": "periodendauer-richtgroesse",
+      "titel": "Periodendauer und Richtgröße",
+      "thema": "Mechanische Schwingungen",
+      "beschreibung": "Virtuelles Federschwerependel: Periodendauer in Abhängigkeit von Masse, Richtgröße und Amplitude messen. Stoppuhr, Zeitmarken, Messwerttabelle und grafische Linearisierungen.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Schwingungen",
+      "html_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/05_periodendauer_richtgroesse/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "Experimentier- und Demonstrationsmodus; HTML- und Python-Versionen fachlich, technisch und gestalterisch freigegeben. 65 Browser- und 7 ergänzende Prüfgruppen sowie 240 Python/JavaScript-Vergleichsfälle bestanden.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/05_periodendauer_richtgroesse/periodendauer_richtgroesse.py",
+      "qr_url": "assets/qr/periodendauer-richtgroesse.svg"
     },
     {
       "id": "fourier",
