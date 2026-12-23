@@ -51,7 +51,7 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{10mm}
 {\large Elektrisches Feld, Magnetfeld, Induktion, mechanische und elektromagnetische Schwingungen (Auswahl)}\par
 \vspace{4mm}
-Stand: 23. Dezember 2026 \ensuremath{\cdot} 57 Simulationen\par
+Stand: 23. Dezember 2026 \ensuremath{\cdot} 60 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -830,7 +830,47 @@ Diese Erweiterung dokumentiert die freigegebenen Simulationen 04--10. Die bereit
 \clearpage
 \section{Elektromagnetische Schwingungen (Auswahl)}
 \chapterstarttrue
-Diese Erweiterung dokumentiert die freigegebene Simulation EM04. Die bereits veröffentlichte Vergleichssimulation Schwingkreis und Federpendel bleibt unverändert über das Simulationsportal erreichbar.
+Dieses Kapitel dokumentiert die vier persönlich freigegebenen Simulationen in Unterrichtsreihenfolge. Die bisherige Adresse des Schwingkreisvergleichs leitet zur aktuellen Simulation 02 weiter.
+
+
+% freier-elektromagnetischer-schwingkreis
+\Simulation{Freier elektromagnetischer Schwingkreis}
+{https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/01_freier_schwingkreis/simulation.html}
+{Das Laden eines Kondensators, den freien idealen LC-Schwingkreis, seine Periodendauer und den Austausch elektrischer und magnetischer Feldenergie untersuchen.}
+{\item Stelle Kapazität $C$, Induktivität $L$ und Quellspannung $U_0$ ein.
+\item Wähle Kontakt 1 zum Laden; schalte nach ausreichender Ladung auf Kontakt 2 um. Verfolge $Q$, $U_{\mathrm C}$, $I$ und die Feldenergien.
+\item Bestimme die Periodendauer mit der virtuellen Stoppuhr; verändere $L$ und $C$.}
+{\item Lade den Kondensator mit $C=100\,\mathrm{mF}$, $L=0{,}18\,\mathrm H$ und $U_0=6\,\mathrm V$.
+\item Schalte um, miss mehrere Perioden und vergleiche die Periodendauer mit der Thomson-Gleichung.
+\item Beobachte die elektrische und magnetische Energie nach einer Viertelperiode.}
+{$T=2\pi\sqrt{LC}\approx0{,}843\,\mathrm s$, $Q(t)=Q_0\cos(\omega_0t)$, $I=\dot Q$, $\omega_0=1/\sqrt{LC}$. $E_{\mathrm C}=Q^2/(2C)$ und $E_{\mathrm L}=LI^2/2$; im freien Kreis bleibt die Summe konstant. Nach einer Viertelperiode ist $Q=0$ und die Energie vollständig magnetisch.}
+{Idealmodell des freien Kreises; RC-Ladezeitkonstante $T/40$. Beim Rückschalten wird verbleibende Spulenenergie in einem idealisierten dissipativen Schutzpfad verbucht; kein Schalttransientenmodell.}
+
+% schwingkreis-vergleich
+\Simulation{Vergleich mechanischer und elektromagnetischer Schwingungen}
+{https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/02_schwingkreis_federpendel/simulation.html}
+{Mechanischen Federschwinger und idealen LC-Kreis quantitativ vergleichen, analoge Gleichungen und Energien erkennen und dimensionslose Normierung verstehen.}
+{\item Stelle Masse $m$, Richtgröße $D$, Induktivität $L$ und Amplituden ein; wähle gekoppelte Periodendauern oder freien Phasenvergleich.
+\item Vergleiche Bewegung, Stromrichtung, Ladung und die entsprechenden Energiepaare.
+\item Wähle 2 bis 10 Perioden; nutze Viertelperiodenschritte und Zeitsprünge in den Diagrammen.}
+{\item Koppel die Periodendauern und verändere $m$, $D$ oder $L$. Überprüfe, wie sich die berechnete Kapazität ändert.
+\item Vergleiche die normierten Kurven bei $t/T=0$, $1/4$ und $1/2$.
+\item Entkoppel die Periodendauern; vergleiche reale Zeiten bei gleicher normierter Phase.}
+{$m\ddot s+Ds=0$ und $L\ddot Q+Q/C=0$. Zuordnung $s\leftrightarrow Q$, $v\leftrightarrow I$, $m\leftrightarrow L$, $D\leftrightarrow1/C$. Bei gleicher Periodendauer gilt $C=m/(DL)$. Die normierten Kurven können übereinstimmen, obwohl ihre SI-Einheiten verschieden sind.}
+{Ideale lineare Federn und verlustfreier LC-Kreis. Getrennte physikalische Größen und Einheiten; gleiche normierte Phase bedeutet bei verschiedenen Perioden nicht gleiche reale Zeit.}
+
+% gedaempfter-elektromagnetischer-schwingkreis
+\Simulation{Gedämpfter elektromagnetischer Schwingkreis}
+{https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/03_gedaempfter_schwingkreis/simulation.html}
+{Den Einfluss ohmscher Verluste auf einen freien RLC-Kreis und die drei Dämpfungsregime untersuchen.}
+{\item Stelle $L$, $C$, $R$ und die Anfangsspannung $U_0$ ein; wähle Schwingfall, Grenzfall oder Kriechfall.
+\item Verfolge $Q$, $U_{\mathrm C}$, $I$ und elektrische, magnetische und thermische Energie.
+\item Blende die ungedämpfte Referenz und die Hüllkurve ein; vergleiche die drei Fälle.}
+{\item Wähle zunächst $R=0$ und beobachte den periodischen Energieaustausch.
+\item Wähle die direkte Grenzfall-Vorwahl und untersuche Ladung und Strom beim Rückgang zur Ruhelage.
+\item Wähle Kriechfall und Schwingfall; vergleiche Dauer und Wärmeenergie.}
+{$L\ddot Q+R\dot Q+Q/C=0$, $Q(0)=CU_0$, $I(0)=0$, $\delta=R/(2L)$, $R_{\mathrm{krit}}=2\sqrt{L/C}$. Nur bei $R<R_{\mathrm{krit}}$ ist $\omega_{\mathrm d}=\sqrt{1/(LC)-\delta^2}$ reell und positiv. $E_{\mathrm{th}}=E_0-E_{\mathrm C}-E_{\mathrm L}=\int_0^t RI^2\,\mathrm dt$.}
+{Lineares Modell ohne äußere Anregung, parasitäre Kapazität oder Strahlungsverluste. Im Grenz- und Kriechfall gibt es keine Schwingungsperiode und keine sinusförmige Hüllkurve.}
 
 % erzwungene-elektromagnetische-schwingungen
 \Simulation{Erzwungene elektromagnetische Schwingungen und Resonanz}

@@ -60,3 +60,11 @@ Die Python-Datei der Simulation 10 wird direkt aus dem öffentlichen Kapitel-Rep
 - [Erzwungene Schwingungen und Resonanz](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/10_erzwungene_schwingungen/erzwungene_schwingungen.py)
 
 Die freigegebene Python-Version der Simulation EM04 [Erzwungene elektromagnetische Schwingungen und Resonanz](https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/04_erzwungene_schwingungen/erzwungene_schwingungen.py) steht direkt über die öffentliche GitHub-Pages-Adresse des Kapitelprojekts zur Verfügung (Python 3 mit Tkinter, NumPy und Matplotlib). Keine zusätzliche Kopie im Download-Verzeichnis erforderlich.
+
+EM01–03 werden direkt vom Kapitelprojekt heruntergeladen:
+
+- [Freier elektromagnetischer Schwingkreis](https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/01_freier_schwingkreis/freier_schwingkreis.py)
+- [Vergleich mechanischer und elektromagnetischer Schwingungen](https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/02_schwingkreis_federpendel/vergleich.py)
+- [Gedämpfter elektromagnetischer Schwingkreis](https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/03_gedaempfter_schwingkreis/gedaempfter_schwingkreis.py)
+
+Der frühere Python-Download des Schwingkreisvergleichs bleibt unverändert erreichbar.

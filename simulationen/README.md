@@ -31,4 +31,6 @@ Simulation 10 wird ebenfalls unmittelbar aus ihrer kanonischen freigegebenen HTM
 
 - [Erzwungene Schwingungen und Resonanz](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/10_erzwungene_schwingungen/simulation.html)
 
-Die freigegebene Simulation EM04 „Erzwungene elektromagnetische Schwingungen und Resonanz“ wird unmittelbar aus der [kanonischen HTML-Datei des Kapitelprojekts](https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/04_erzwungene_schwingungen/simulation.html) verlinkt; die bisherige Vergleichssimulation bleibt unverändert in diesem Verzeichnis.
+Die freigegebene Simulation EM04 „Erzwungene elektromagnetische Schwingungen und Resonanz“ wird unmittelbar aus der [kanonischen HTML-Datei des Kapitelprojekts](https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/04_erzwungene_schwingungen/simulation.html) verlinkt.
+
+EM01–03 sind ebenfalls persönlich freigegeben. EM01 und EM03 werden direkt aus dem Kapitelprojekt verlinkt; die bisherige Browser-Adresse von EM02 ist eine Weiterleitung auf die aktualisierte [kanonische HTML-Datei](https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/02_schwingkreis_federpendel/simulation.html).

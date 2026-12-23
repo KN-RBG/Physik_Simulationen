@@ -1283,24 +1283,64 @@
       "python_download_url": "downloads/python/fourier/Fourier_Demo_GUI.py"
     },
     {
-      "id": "schwingkreis-vergleich",
-      "titel": "Schwingkreis und Federpendel",
+      "id": "freier-elektromagnetischer-schwingkreis",
+      "titel": "Freier elektromagnetischer Schwingkreis",
       "thema": "Elektromagnetische Schwingungen",
-      "beschreibung": "Vergleich elektrischer und mechanischer Schwingungen",
+      "beschreibung": "Kondensator laden, durch Umschalten ideal frei schwingen lassen und Ladung, Spannung, Strom, Feldrichtungen und Energieaustausch untersuchen.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
       ],
       "bildungsgaenge": [
         "G8"
       ],
-      "python_url": "https://github.com/KN-RBG/schwingkreis_-vergleich",
+      "python_url": null,
+      "html_url": "https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/01_freier_schwingkreis/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "101 Browser-Prüfgruppen und 11.016 numerische Vergleichszeitpunkte bestanden. Schaltkontakt 1 oder 2 mit der Maus anklicken; RC-Ladezweig und verlustfreier LC-Kreis.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/01_freier_schwingkreis/freier_schwingkreis.py",
+      "qr_url": "assets/qr/freier-elektromagnetischer-schwingkreis.svg"
+    },
+    {
+      "id": "schwingkreis-vergleich",
+      "titel": "Vergleich mechanischer und elektromagnetischer Schwingungen",
+      "thema": "Elektromagnetische Schwingungen",
+      "beschreibung": "Synchroner Vergleich von Federschwinger und LC-Kreis: Auslenkung, Ladung, Geschwindigkeit, Strom und Energien in gemeinsamer Zeit oder normierter Phase.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": null,
       "html_url": "simulationen/schwingkreis-vergleich/index.html",
       "webprojekt_url": null,
-      "status": "Browser-Version zur Erprobung",
-      "hinweis": "Erste HTML-Version mit synchronem LC-Schwingkreis und Federschwinger, Energieverteilung, Phasenregler, Tempo und Viertelperiodenschritten. Fachlicher und visueller Vergleichstest mit Python-Version noch ausstehend.",
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "71 Browser-Prüfgruppen und 394 Python-Vergleichsfälle bestanden. 2–10 Perioden wählbar; alte Browser-Adresse und QR-Code führen zur aktualisierten Version.",
       "python_public": true,
-      "python_download_url": "downloads/python/schwingkreis-vergleich/schwingkreis_vergleich.py",
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/02_schwingkreis_federpendel/vergleich.py",
       "qr_url": "assets/qr/schwingkreis-vergleich.svg"
+    },
+    {
+      "id": "gedaempfter-elektromagnetischer-schwingkreis",
+      "titel": "Gedämpfter elektromagnetischer Schwingkreis",
+      "thema": "Elektromagnetische Schwingungen",
+      "beschreibung": "Freier RLC-Kreis: Schwingfall, aperiodischer Grenzfall und Kriechfall, Energieverlust als Joule-Wärme und ungedämpfte Referenz.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": null,
+      "html_url": "https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/03_gedaempfter_schwingkreis/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "83 Browser-Prüfgruppen und 1.642 Python-Vergleichsfälle bestanden. Exakt berechneter Grenzfall; Hüllkurve nur im Schwingfall.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/03_gedaempfter_schwingkreis/gedaempfter_schwingkreis.py",
+      "qr_url": "assets/qr/gedaempfter-elektromagnetischer-schwingkreis.svg"
     },
     {
       "id": "erzwungene-elektromagnetische-schwingungen",
