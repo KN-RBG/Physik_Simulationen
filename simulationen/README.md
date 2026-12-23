@@ -22,3 +22,7 @@ Die Simulationen 06–08 werden ebenfalls unmittelbar aus ihren kanonischen frei
 - [Fadenpendel](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/06_fadenpendel/simulation.html)
 - [Horizontaler Federschwinger](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/07_horizontaler_federschwinger/simulation.html)
 - [Energie bei harmonischen Schwingungen](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/08_energie/simulation.html)
+
+Simulation 09 wird ebenfalls unmittelbar aus ihrer kanonischen freigegebenen HTML-Datei im Kapitel-Repository verlinkt:
+
+- [Gedämpfte Schwingungen](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/09_gedaempfte_schwingungen/simulation.html)

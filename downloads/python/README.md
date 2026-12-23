@@ -50,3 +50,7 @@ Die Python-Dateien der Simulationen 06–08 werden direkt aus dem öffentlichen 
 - [Fadenpendel](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/06_fadenpendel/fadenpendel.py)
 - [Horizontaler Federschwinger](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/07_horizontaler_federschwinger/horizontaler_federschwinger.py)
 - [Energie bei harmonischen Schwingungen](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/08_energie/energie.py)
+
+Die Python-Datei der Simulation 09 wird direkt aus dem öffentlichen Kapitel-Repository `Physik_Mechanische_Schwingungen` verlinkt (Python 3 mit Tkinter, NumPy und Matplotlib):
+
+- [Gedämpfte Schwingungen](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/09_gedaempfte_schwingungen/gedaempfte_schwingungen.py)

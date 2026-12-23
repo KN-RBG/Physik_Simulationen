@@ -51,7 +51,7 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{10mm}
 {\large Elektrisches Feld, Magnetfeld, Induktion und mechanische Schwingungen (Auswahl)}\par
 \vspace{4mm}
-Stand: 23. Dezember 2026 \ensuremath{\cdot} 54 Simulationen\par
+Stand: 23. Dezember 2026 \ensuremath{\cdot} 55 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -729,7 +729,7 @@ Vierzehn Simulationen zur elektromagnetischen Induktion, Selbstinduktion, magnet
 \clearpage
 \section{Mechanische Schwingungen (Auswahl)}
 \chapterstarttrue
-Diese Erweiterung dokumentiert die freigegebenen Simulationen 04--08. Die bereits veröffentlichten Simulationen 01--03 und die Fourier-Vertiefungen bleiben über das Simulationsportal erreichbar.
+Diese Erweiterung dokumentiert die freigegebenen Simulationen 04--09. Die bereits veröffentlichten Simulationen 01--03 und die Fourier-Vertiefungen bleiben über das Simulationsportal erreichbar.
 
 % bewegungsgleichungen
 \Simulation{Bewegungsgleichungen harmonischer Schwingungen}
@@ -797,6 +797,20 @@ Diese Erweiterung dokumentiert die freigegebenen Simulationen 04--08. Die bereit
 \item Vergleiche die Periodendauern der Auslenkung und der beiden Energieformen. Erkläre, weshalb die Energieformen mit der doppelten Frequenz der Auslenkung wechseln.}
 {$E_{\mathrm{pot}}=\frac12\,D\,s^2$, $E_{\mathrm{kin}}=\frac12\,m\,v^2$, $E_{\mathrm{ges}}=\frac12\,D\,\hat{s}^2=\mathrm{konstant}$. Bei $s=\hat{s}/2$ sind ein Viertel der Energie potenziell und drei Viertel kinetisch. Für die angegebenen Werte gilt $E_{\mathrm{ges}}=0{,}0384\,\mathrm{J}$. Die Energieformen haben bei $\hat{s}>0$ die Periodendauer $T_{\mathrm E}=T/2$.}
 {Ideale lineare Feder, Punktmasse, keine Reibung oder Energieverluste. Die Energie-Orts-Kurven zeigen nur den erreichbaren Auslenkungsbereich. Bei Nullamplitude verschwinden alle Energien; eine Energiefrequenz ist dann nicht beobachtbar.}
+
+
+% gedaempfte-schwingungen
+\Simulation{Gedämpfte Schwingungen}
+{https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/09_gedaempfte_schwingungen/simulation.html}
+{Die Abnahme von Auslenkungsamplitude und mechanischer Energie bei konstanter Gleitreibung und geschwindigkeitsproportionaler Dämpfung unterscheiden; Schwingfall, aperiodischen Grenzfall und Kriechfall erkennen.}
+{\item Stelle Masse $m$, Richtgrö\ss{}e $D$ und Startamplitude $\hat{s}$ sowie den Gleitreibungsbetrag $F_0$ und viskosen Koeffizienten $k$ ein. Starte die beiden Wagen gleichzeitig und vergleiche die fortschreitenden Zeitdiagramme.
+\item Wähle die beiden Auslenkungskurven unabhängig an oder ab, blende die ungedämpfte Referenz, die Hüllen und Umkehrpunkte sowie die Kräfte bei Bedarf hinzu. Die Energiekurven bleiben unabhängig davon sichtbar.
+\item Wähle über die Schaltfläche für den aperiodischen Grenzfall den kritischen Wert von $k$. Variiere $k$ um diesen Wert und beobachte den Übergang zwischen Schwingfall und Kriechfall.}
+{\item Verwende $m=0{,}25\,\mathrm{kg}$, $D=12\,\mathrm{N/m}$, $\hat{s}=8\,\mathrm{cm}$ und $F_0=0{,}15\,\mathrm{N}$. Vergleiche die ersten Umkehrpunktbeträge bei konstanter Reibung. Erkläre das mögliche Haften abseits der Ruhelage.
+\item Untersuche bei viskoser Dämpfung für verschiedene $k$ die zeitliche Amplitudenabnahme. Vergleiche die lineare Abnahme der alternierenden Umkehrpunktbeträge bei Gleitreibung mit der exponentiellen Hülle im viskosen Schwingfall.
+\item Überprüfe den Grenzfall durch Berechnung des kritischen Reibungskoeffizienten. Beschreibe zugehörige Zeit- und Energieverläufe.}
+{Bei Gleitreibung gilt $F_{\mathrm R}=-F_0\,\mathrm{sgn}(v)$; die Beträge alternierender Umkehrpunkte sinken je bewegter Halbperiode um $2F_0/D$, hier um $2{,}5\,\mathrm{cm}$. Bei $D\lvert s\rvert\le F_0$ kann der Wagen haften. Viskos: $F_{\mathrm R}=-k\,v$, $\delta=k/(2m)$, $\omega_0=\sqrt{D/m}$. Im Schwingfall $\omega_{\mathrm d}=\sqrt{\omega_0^2-\delta^2}$; die Hülle nimmt proportional zu $\mathrm e^{-\delta t}$ ab. Bei $k_{\mathrm{krit}}=2\sqrt{m\,D}$ (hier rund $3{,}46\,\mathrm{kg/s}$) liegt der aperiodische Grenzfall, bei grö\ss{}erem $k$ der Kriechfall vor.}
+{Ideale lineare Federn; die statische Reibungsgrenze wird gleich dem Gleitreibungsbetrag gesetzt. Bei trockener Reibung ist eine bleibende Auslenkung mit Restspannenergie möglich. Das viskose Modell verwendet eine konstante geschwindigkeitsproportionale Reibung; die drei Bewegungsregime werden analytisch gesondert berechnet.}
 
 \end{document}
 

@@ -1204,6 +1204,26 @@
       "qr_url": "assets/qr/energie-harmonische-schwingungen.svg"
     },
     {
+      "id": "gedaempfte-schwingungen",
+      "titel": "Gedämpfte Schwingungen",
+      "thema": "Mechanische Schwingungen",
+      "beschreibung": "Vergleich konstanter Gleitreibung mit Haftgrenze und geschwindigkeitsproportionaler Dämpfung. Getrennt schaltbare Auslenkungskurven, Energieverläufe, Schwingfall, Grenzfall und Kriechfall.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Schwingungen",
+      "html_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/09_gedaempfte_schwingungen/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "68 Browser-Prüfgruppen und 2.884 numerische Python-Vergleichsfälle bestanden. Beide Reibungsmodelle und ihre Hüllkurven unabhängig untersuchbar.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/09_gedaempfte_schwingungen/gedaempfte_schwingungen.py",
+      "qr_url": "assets/qr/gedaempfte-schwingungen.svg"
+    },
+    {
       "id": "fourier",
       "titel": "Fourier-Transformation",
       "thema": "Mechanische Schwingungen",
