@@ -54,3 +54,7 @@ Die Python-Dateien der Simulationen 06–08 werden direkt aus dem öffentlichen 
 Die Python-Datei der Simulation 09 wird direkt aus dem öffentlichen Kapitel-Repository `Physik_Mechanische_Schwingungen` verlinkt (Python 3 mit Tkinter, NumPy und Matplotlib):
 
 - [Gedämpfte Schwingungen](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/09_gedaempfte_schwingungen/gedaempfte_schwingungen.py)
+
+Die Python-Datei der Simulation 10 wird direkt aus dem öffentlichen Kapitel-Repository `Physik_Mechanische_Schwingungen` verlinkt (Python 3 mit Tkinter, NumPy und Matplotlib):
+
+- [Erzwungene Schwingungen und Resonanz](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/10_erzwungene_schwingungen/erzwungene_schwingungen.py)

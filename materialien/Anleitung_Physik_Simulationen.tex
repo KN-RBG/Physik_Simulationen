@@ -51,7 +51,7 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{10mm}
 {\large Elektrisches Feld, Magnetfeld, Induktion und mechanische Schwingungen (Auswahl)}\par
 \vspace{4mm}
-Stand: 23. Dezember 2026 \ensuremath{\cdot} 55 Simulationen\par
+Stand: 23. Dezember 2026 \ensuremath{\cdot} 56 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -729,7 +729,7 @@ Vierzehn Simulationen zur elektromagnetischen Induktion, Selbstinduktion, magnet
 \clearpage
 \section{Mechanische Schwingungen (Auswahl)}
 \chapterstarttrue
-Diese Erweiterung dokumentiert die freigegebenen Simulationen 04--09. Die bereits veröffentlichten Simulationen 01--03 und die Fourier-Vertiefungen bleiben über das Simulationsportal erreichbar.
+Diese Erweiterung dokumentiert die freigegebenen Simulationen 04--10. Die bereits veröffentlichten Simulationen 01--03 und die Fourier-Vertiefungen bleiben über das Simulationsportal erreichbar.
 
 % bewegungsgleichungen
 \Simulation{Bewegungsgleichungen harmonischer Schwingungen}
@@ -811,6 +811,20 @@ Diese Erweiterung dokumentiert die freigegebenen Simulationen 04--09. Die bereit
 \item Überprüfe den Grenzfall durch Berechnung des kritischen Reibungskoeffizienten. Beschreibe zugehörige Zeit- und Energieverläufe.}
 {Bei Gleitreibung gilt $F_{\mathrm R}=-F_0\,\mathrm{sgn}(v)$; die Beträge alternierender Umkehrpunkte sinken je bewegter Halbperiode um $2F_0/D$, hier um $2{,}5\,\mathrm{cm}$. Bei $D\lvert s\rvert\le F_0$ kann der Wagen haften. Viskos: $F_{\mathrm R}=-k\,v$, $\delta=k/(2m)$, $\omega_0=\sqrt{D/m}$. Im Schwingfall $\omega_{\mathrm d}=\sqrt{\omega_0^2-\delta^2}$; die Hülle nimmt proportional zu $\mathrm e^{-\delta t}$ ab. Bei $k_{\mathrm{krit}}=2\sqrt{m\,D}$ (hier rund $3{,}46\,\mathrm{kg/s}$) liegt der aperiodische Grenzfall, bei grö\ss{}erem $k$ der Kriechfall vor.}
 {Ideale lineare Federn; die statische Reibungsgrenze wird gleich dem Gleitreibungsbetrag gesetzt. Bei trockener Reibung ist eine bleibende Auslenkung mit Restspannenergie möglich. Das viskose Modell verwendet eine konstante geschwindigkeitsproportionale Reibung; die drei Bewegungsregime werden analytisch gesondert berechnet.}
+
+
+% erzwungene-schwingungen
+\Simulation{Erzwungene Schwingungen und Resonanz}
+{https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/10_erzwungene_schwingungen/simulation.html}
+{Den Einschwingvorgang, die Frequenzabhängigkeit von Amplitude und Phasenrückstand sowie den Einfluss der Dämpfung beim harmonisch angeregten Federschwinger untersuchen.}
+{\item Stelle Masse $m$, Gesamtrichtgrö\ss{}e $D$, Dämpfungskoeffizienten $k$, Erregeramplitude $\hat{s}_{\mathrm E}$ und Erregerfrequenz $f_{\mathrm E}$ ein. Wähle eine der Frequenzvorwahlen oder klicke in die Frequenzdiagramme.
+\item Starte aus der Ruhe oder wähle bei aktiver Dämpfung den eingeschwungenen Zustand. Vergleiche Erreger- und Schwingerbewegung, Zeitdiagramm, Resonanzkurve und Phasendiagramm.
+\item Schalte Dämpfung bei Bedarf ab. Wähle die exakte Eigenfrequenz und beobachte den fortschreitenden Zeitverlauf mit linear wachsender Hülle.}
+{\item Stelle $m=0{,}25\,\mathrm{kg}$, $D=12\,\mathrm{N/m}$, $k=0{,}4\,\mathrm{kg/s}$ und $\hat{s}_{\mathrm E}=3\,\mathrm{cm}$ ein. Wähle die Eigenfrequenz, starte eingeschwungen und überprüfe den Phasenrückstand nach einer Viertelperiode.
+\item Verändere die Erregerfrequenz unterhalb, bei und oberhalb der Eigenfrequenz. Untersuche für verschiedene Dämpfungswerte Höhe, Breite und Lage des Amplitudenmaximums sowie den Phasenrückstand.
+\item Schalte die Dämpfung aus, starte aus der Ruhelage und stelle exakt die Eigenfrequenz ein. Vergleiche den zeitlichen Amplitudenanstieg mit dem gedämpften Einschwingvorgang.}
+{Beide Federn haben je $D/2$. Bei $s_{\mathrm E}=\hat{s}_{\mathrm E}\cos(\Omega t)$ gilt $m\ddot{s}+k\dot{s}+Ds=(D/2)s_{\mathrm E}$ mit $\omega_0=\sqrt{D/m}$. Für $k>0$ beträgt der stationäre Phasenrückstand bei $\Omega=\omega_0$ genau $\pi/2$; im Einschwingvorgang überlagert der freie Anteil den stationären. Für die genannten Werte gilt $f_0\approx1{,}103\,\mathrm{Hz}$ und bei $\Omega=\omega_0$ eine stationäre Amplitude von rund $6{,}50\,\mathrm{cm}$. Das Amplitudenmaximum liegt bei positiver Dämpfung gegebenenfalls unterhalb der Eigenfrequenz. Ohne Dämpfung wächst bei $\Omega=\omega_0$ die Hülle linear; eine endliche stationäre Amplitude existiert nicht.}
+{Ideale lineare Federn, punktförmige Masse und vorgegebene sinusförmige Erregerbewegung; keine mechanischen Anschläge, Sättigung oder Motorträgheit. Ohne Dämpfung wird der mathematische Pol bei exakter Resonanz als $\infty$ gekennzeichnet, die zeitabhängige Antwort bleibt im dargestellten Zeitfenster endlich.}
 
 \end{document}
 

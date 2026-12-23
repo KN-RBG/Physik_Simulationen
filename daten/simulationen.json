@@ -1224,6 +1224,26 @@
       "qr_url": "assets/qr/gedaempfte-schwingungen.svg"
     },
     {
+      "id": "erzwungene-schwingungen",
+      "titel": "Erzwungene Schwingungen und Resonanz",
+      "thema": "Mechanische Schwingungen",
+      "beschreibung": "Motorisch angeregter horizontaler Federschwinger: Einschwingvorgang, Frequenzantwort, Resonanzkurve, Phasenrückstand und ungedämpfter Resonanzfall mit linear wachsender Hülle.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Schwingungen",
+      "html_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/10_erzwungene_schwingungen/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "76 Browser-Prüfgruppen und 10.290 numerische Python-Vergleichsfälle bestanden; stationärer Phasenrückstand und Resonanzkatastrophe unabhängig geprüft.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/10_erzwungene_schwingungen/erzwungene_schwingungen.py",
+      "qr_url": "assets/qr/erzwungene-schwingungen.svg"
+    },
+    {
       "id": "fourier",
       "titel": "Fourier-Transformation",
       "thema": "Mechanische Schwingungen",

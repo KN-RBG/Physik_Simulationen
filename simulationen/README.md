@@ -26,3 +26,7 @@ Die Simulationen 06–08 werden ebenfalls unmittelbar aus ihren kanonischen frei
 Simulation 09 wird ebenfalls unmittelbar aus ihrer kanonischen freigegebenen HTML-Datei im Kapitel-Repository verlinkt:
 
 - [Gedämpfte Schwingungen](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/09_gedaempfte_schwingungen/simulation.html)
+
+Simulation 10 wird ebenfalls unmittelbar aus ihrer kanonischen freigegebenen HTML-Datei im Kapitel-Repository verlinkt:
+
+- [Erzwungene Schwingungen und Resonanz](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/10_erzwungene_schwingungen/simulation.html)
