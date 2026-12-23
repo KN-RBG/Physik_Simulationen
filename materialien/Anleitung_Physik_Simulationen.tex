@@ -49,9 +49,9 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{3mm}
 {\LARGE Handbuch für Unterricht und Selbststudium}\par
 \vspace{10mm}
-{\large Elektrisches Feld, Magnetfeld, Induktion, mechanische und elektromagnetische Schwingungen und Wellen (Auswahl)}\par
+{\large Elektrisches Feld, Magnetfeld, Induktion, mechanische und elektromagnetische Schwingungen und Wellen, Interferenz (Auswahl)}\par
 \vspace{4mm}
-Stand: 23. Dezember 2026 \ensuremath{\cdot} 80 Simulationen\par
+Stand: 23. Dezember 2026 \ensuremath{\cdot} 94 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -1156,6 +1156,180 @@ Elf persönlich freigegebene Simulationen in Unterrichtsreihenfolge. Die ersten 
 \item Erkläre, weshalb die Amplitude der FM gleich bleibt und sich die Momentanfrequenz verändert.}
 {AM: $u=\hat U_\mathrm T[1+m\cos(\omega_\mathrm Nt)]\cos(\omega_\mathrm Tt)$; DSB-SC ohne konstanten Summanden. FM: $u=\hat U_\mathrm T\cos(\omega_\mathrm Tt+\beta\sin(\omega_\mathrm Nt))$, $f_i=f_\mathrm T+\beta f_\mathrm N\cos(\omega_\mathrm Nt)$. Der Frequenzhub ist $\Delta f=\beta f_\mathrm N$; AM-Seitenlinien liegen bei $f_\mathrm T\pm f_\mathrm N$.}
 {Didaktisch kleine Frequenzen, ganzzahlige Trägerverhältnisse und kohärentes FFT-Fenster. Einseitiges lineares Spannungsspektrum, kein Kanal-/Empfängermodell.}
+
+
+\clearpage
+\section{Interferenz}
+\chapterstarttrue
+14 persönlich freigegebene Simulationen in Unterrichtsreihenfolge (13, 01, 02, 03, 14, 04--12). Die Nummerierung entspricht dem Kapitelprojekt.
+
+\Simulation{13 -- Gangunterschied zweier Punktquellen}
+{https://kn-rbg.github.io/Physik_Interferenz/simulationen/13_gangunterschied/simulation.html}
+{Den vorzeichenbehafteten Gangunterschied zweier Quellen geometrisch bestimmen und seinen maximalen Betrag begründen.}
+{\item Stelle den Quellenabstand $d$ ein und verschiebe den Punkt $P$ durch Ziehen oder Eingabe von $x,y$.
+\item Lies die beiden Wege und ihre Differenz an den Wegbalken ab.
+\item Nutze die vier besonderen Messpunkte; optional Kreisbahn mit Radius, Winkel und Start/Pause.}
+{\item Wähle $d=2\,\mathrm m$; vergleiche Mittelsenkrechte, Zwischenbereich und beide äußeren Verlängerungen.
+\item Begründe anhand der Wege, weshalb der Betrag nie über $d$ hinausgeht.
+\item Untersuche eine Kreisbahn mit $r<d/2$ bzw. $r>d/2$.}
+{Für Quellen bei $x=\mp d/2$ sind $s_1=\sqrt{(x+d/2)^2+y^2}$, $s_2=\sqrt{(x-d/2)^2+y^2}$. Es gilt $\delta=s_2-s_1$ und $|\delta|\le d$. Links außen $\delta=+d$, rechts außen $\delta=-d$; dazwischen auf der Achse $\delta=-2x$. Bei $d=0$ ist $\delta$ überall null.}
+{Exakte ebene Geometrie, keine Wellenkarte, Wellenlänge, Intensität oder Fernfeldnäherung. Kreisfahrt bewegt nur P.}
+
+\Simulation{01 -- Interferenz im Raum}
+{https://kn-rbg.github.io/Physik_Interferenz/simulationen/01_interferenz_im_raum/simulation.html}
+{Überlagerung kohärenter Kreiswellen räumlich deuten; Momentanauslenkung, Amplitude und stationäre Phasenlinien unterscheiden.}
+{\item Wähle ein oder zwei Sender, stelle Abstand, Wellenlänge und Anfangsphase ein.
+\item Wechsle zwischen Momentanbild und Amplitudenkarte. Blau bedeutet negative, rot positive Momentanauslenkung, weiß Nulllage.
+\item Ziehe P im Feld oder fixiere es auf AB; beobachte Wege, Zeiger und zeitlichen Verlauf.}
+{\item Vergleiche bei gleichphasigen Sendern $d<\lambda/2$, $d=\lambda/2$ und $d=\lambda$.
+\item Prüfe die Mittelsenkrechte und wechsle zur Gegenphase.
+\item Vergleiche idealisierte gleiche Amplituden mit Schall und Abstandsabnahme.}
+{Gleichphasigkeit bei $\Delta\varphi=2\pi k$, Gegenphasigkeit bei $(2k+1)\pi$; nur bei gleichen Einzelamplituden entsteht vollständige Auslöschung. $|\Delta s|\le d$, Grenzlinien können zu axialen Halbgeraden entarten. Die Farbskala der Momentanauslenkung ist keine Intensitätsskala.}
+{Eingeschwungene monochromatische Punktquellen; keine Einschaltfront, Reflexion oder Dispersion. Schallmodell $1/r$ mit ausgeschlossener Nahzone und gesättigter Farbskala.}
+
+\Simulation{02 -- Huygenssches Prinzip und Beugung}
+{https://kn-rbg.github.io/Physik_Interferenz/simulationen/02_huygens_beugung/simulation.html}
+{Elementarwellen als Modell der Ausbreitung hinter Öffnungen nutzen, Beugung und Interferenz vergleichen.}
+{\item Wähle Einzelspalt, nutze engen und breiten Spalt als Presets.
+\item Blende Elementarwellen, resultierende Auslenkung und Wellenberge einzeln ein.
+\item Wechsle auf zwei enge Spalte; ändere Wellenlänge, Breite, Mittenabstand und Messschnitt.}
+{\item Vergleiche enge und breite Öffnungen bei gleicher Wellenlänge.
+\item Beschreibe die Änderung der Wellenfronten und die Überlagerung hinter zwei Öffnungen.
+\item Untersuche die Wirkung des Abstands der beiden Spaltmitten.}
+{Kohärente Beiträge der Apertur überlagern sich. Ein enger Spalt erzeugt näherungsweise kreisförmige Fronten; bei breitem Spalt bleibt im Durchlassbereich die ebene Front dominant. Zwei kohärente Öffnungen ergeben Interferenz.}
+{Skalare idealisierte 2D-Huygens-Superposition über die Apertur; keine Reflexion am Schirm, keine vollständige Wasserwellenhydrodynamik. Unmittelbare Nahzone unaufgelöst.}
+
+\Simulation{03 -- Interferenz am Einzel-, Doppel- und Mehrfachspalt}
+{https://kn-rbg.github.io/Physik_Interferenz/simulationen/03_mehrfachspalt/simulation.html}
+{Interferenzordnungen und Einzelspalt-Beugung gemeinsam verstehen, die Wirkung der beleuchteten Spaltzahl untersuchen.}
+{\item Wähle Spaltzahl $N$, Spaltbreite $b$, Mittenabstand $g$, Wellenlänge und Schirmabstand.
+\item Schalte Einhüllende, Beugung und Darstellungsvarianten; vergleiche Winkel- und Schirmdarstellung.
+\item Nutze bei Bedarf den Grafikexport.}
+{\item Vergleiche Einzelspalt, Doppelspalt und viele Spalte bei gleichbleibendem $b,g,\lambda$.
+\item Verändere nur $b$ und beschreibe die Einhüllende.
+\item Ermittle an der dargestellten Ordnung die Wellenlänge und diskutiere die Grenzen.}
+{Hauptordnungen bei $g\sin\alpha=k\lambda$; Single-Spalt-Minima bei $b\sin\alpha=m\lambda$ ($m\ne0$). Die normierte Intensität entspricht dem Produkt der Einzelspalt-Einhüllenden mit der Mehrfachspalt-Interferenzfunktion; mehr Spalte verengen die Hauptmaxima.}
+{Ideales skalares Fraunhofer-Modell; Spaltzahl 1--200; keine reale Kalibrierung. Browser-PDF-Export rasterbasiert. Die ältere Portaladresse und ihr QR-Code bleiben gültig.}
+
+\Simulation{14 -- Doppelspalt: Einhüllende und fehlende Ordnungen}
+{https://kn-rbg.github.io/Physik_Interferenz/simulationen/14_doppelspalt_einhuellende/simulation.html}
+{Separat sichtbare Einzelspaltprofile, inkohärente Summe, kohärente Einhüllende und Gesamtintensität unterscheiden; fehlende Ordnungen erklären.}
+{\item Wähle Spaltbreite oder Spaltabstand als animierte Größe.
+\item Aktiviere Einzelprofile, inkohärente Summe, Einhüllende und Gesamtbild nach Bedarf.
+\item Starte oder pausiere die Animation; vergleiche Markierungen für fehlende und stark abgeschwächte Ordnungen.}
+{\item Halte $g=100\,\mathrm{\mu m}$ fest und verändere $b$.
+\item Halte $b$ fest und variiere $g$; erläutere die veränderte Streifendichte.
+\item Untersuche $g/b$ als ganzzahliges Verhältnis und suche fehlende Ordnungen.}
+{Mit $u=\sin\alpha$ ist $A=\operatorname{sinc}(bu/\lambda)$, $I/I_0=A^2\cos^2(\pi gu/\lambda)$ (sinc hier mit Faktor $\pi$). Einzelprofile $A^2/4$, inkohärente Summe $A^2/2$, kohärente Einhüllende $A^2$. Eine Ordnung fehlt genau dann, wenn ihr Maximum mit einem Einzelspaltminimum zusammenfällt.}
+{Ideales Fernfeld zweier gleichmäßig beleuchteter Spalte, exakte Winkelabbildung. Videoexport browser-/codecabhängig, GIF weiterhin über Python.}
+
+\Simulation{04 -- Gitterspektren und Auflösungsvermögen}
+{https://kn-rbg.github.io/Physik_Interferenz/simulationen/04_gitterspektren/simulation.html}
+{Positionen von Gitterspektren und spektrales Auflösungsvermögen anhand getrennter Linien deuten.}
+{\item Wähle eine Lichtquelle, Gitterkonstante bzw. Linien/mm, Schirmabstand, Spaltzahl und Ordnung.
+\item Vergleiche die Linienpositionen und verwende den Zoom.
+\item Wähle ein Zweilinien-Spektrum bzw. Na- oder Hg-Dublett und stelle die Detailansicht ein.}
+{\item Untersuche die Gitterkonstante bei konstantem Schirmabstand.
+\item Verändere nur die beleuchtete Spaltzahl und beschreibe Breite und Lage der Hauptmaxima.
+\item Vergleiche zwei benachbarte Linien mit der Rayleigh-Grenze.}
+{$\sin\alpha=k\lambda/g$, $x=a\tan\alpha$. Mehr beleuchtete Spalte $N$ verengen die Maxima, ohne deren Lage zu ändern. Rayleigh-Grenze $R=kN$, $\Delta\lambda=\lambda/(kN)$; höhere Ordnung verbessert die Trennbarkeit.}
+{Ideale Gitterprofile, ausgewählte repräsentative Spektrallinien, keine absolute Lichtquellen- oder Detektorkalibrierung; feste Normierung im Zoom.}
+
+\Simulation{05 -- Michelson-Interferometer}
+{https://kn-rbg.github.io/Physik_Interferenz/simulationen/05_michelson_interferometer/simulation.html}
+{Doppelten Spiegelweg und Interferenzperioden verknüpfen; räumliches Ringbild anhand virtueller Quellen erklären.}
+{\item Wähle Ultraschall oder Laser und verändere die virtuelle Spiegelposition.
+\item Im Ultraschallmodus setze den Messnullpunkt und zähle vollständige Intensitätszyklen.
+\item Im Lasermodus vergleiche Ringbild, radialen Schnitt, Schirmabstand und Wellenlänge.}
+{\item Prüfe, welche Spiegelverschiebung einem vollen Intensitätszyklus entspricht.
+\item Ermittle aus $N$ Zyklen eine virtuelle Wellenlänge.
+\item Vergleiche Ringbilder bei $\Delta s=0$ und wachsendem Betrag der Spiegelverschiebung.}
+{Zentraler Gangunterschied $\delta_0=2\Delta s$, daher $\lambda=2|\Delta s|/N$. $I/I_\mathrm{max}=\cos^2(\pi\delta/\lambda+\varphi_0/2)$. Im Ringmodell hängt die genaue Wegdifferenz vom Radius und von den virtuellen Quellabständen $a\pm\Delta s$ ab. Bei gleichen Armen ist das ideale Bild homogen.}
+{Gleiche kohärente Armamplituden, idealisierte virtuelle Quellen und normierte Intensität. Sehr dichte Ringe werden zur sichtbaren Darstellung pixelgemittelt; radialer Schnitt bleibt hochauflösend.}
+
+\Simulation{06 -- Wellenoptik, Fermat und Cornu-Spirale}
+{https://kn-rbg.github.io/Physik_Interferenz/simulationen/06_cornu_fermat/simulation.html}
+{Direkten Weg, Reflexion und Brechung aus stationärer optischer Weglänge und komplexer Wellensumme deuten.}
+{\item Wähle direkter Weg, Reflexion oder Brechung; ändere Quelle, Ziel und Öffnungsbereich.
+\item Verfolge die geknickten Teilwege und die zugehörigen Phasen/Zeiger.
+\item Beobachte die Cornu-Spirale und die komplexe Gesamtsumme beim Verändern der Öffnung.}
+{\item Vergleiche benachbarte Wege in der Nähe und weit entfernt vom stationären Weg.
+\item Untersuche Reflexion durch Verschieben der betrachteten Fläche.
+\item Verändere bei Brechung die Brechzahlen und beschreibe den stationären Weg.}
+{Optische Weglänge $L_\mathrm{opt}=\sum n_i s_i$, Phase $2\pi L_\mathrm{opt}/\lambda_0$. Beiträge fern der stationären Phase löschen sich weitgehend aus. Fermatsches Prinzip liefert stationäre optische Weglängen; Reflexionsgesetz und Snellius folgen als geometrische Grenzfälle.}
+{Skalares 2D-Lehrmodell mit endlicher Öffnung und kohärenter Summation; keine vollständige elektromagnetische Randwertlösung.}
+
+\Simulation{07 -- Räumliche und zeitliche Kohärenz des Lichts}
+{https://kn-rbg.github.io/Physik_Interferenz/simulationen/07_kohaerenz/simulation.html}
+{Interferenzsichtbarkeit bei ausgedehnten Quellen und endlichem Spektrum erklären, Kohärenz von Intensität trennen.}
+{\item Wähle räumliche oder zeitliche Kohärenz.
+\item Verändere Quellenausdehnung, Spektrum bzw. Gangunterschied und betrachte die aktive Pfad- und Abtastdarstellung.
+\item Vergleiche Sichtbarkeit, Profil und Schirmbild.}
+{\item Vergrößere die Quellenausdehnung bei gleichen übrigen Größen.
+\item Prüfe den Einfluss der spektralen Breite auf die Interferenz bei großem Gangunterschied.
+\item Untersuche einen Zustand mit verschwindender Sichtbarkeit und beschreibe die verbleibende Intensität.}
+{Interferenzkontrast $V=(I_\mathrm{max}-I_\mathrm{min})/(I_\mathrm{max}+I_\mathrm{min})$ nimmt bei fehlender Kohärenz ab. Null Sichtbarkeit bedeutet keine modulationstypischen Streifen, nicht null mittlere Lichtintensität.}
+{Idealisiertes räumliches bzw. zeitliches Kohärenzmodell, normierte Intensitäten und beispielhafte Spektren.}
+
+\Simulation{08 -- Interferenz an dünnen Schichten}
+{https://kn-rbg.github.io/Physik_Interferenz/simulationen/08_duenne_schichten/simulation.html}
+{Reflexionsphasensprünge und optischen Gangunterschied mit Intensität und Reflexionsfarben verbinden.}
+{\item Stelle $d$, drei Brechzahlen, Wellenlänge und Einfallswinkel ein.
+\item Vergleiche Strahlskizze, Spektrum $R,T$ und Dickenabhängigkeit.
+\item Schalte zwischen weiß/monochromatisch, Keil/Dickenringen/Neigungsringen und Kohärenzmodi.}
+{\item Vergleiche Schichten mit einem bzw. zwei Reflexionsphasensprüngen.
+\item Prüfe die Viertelwellen-Entspiegelung bei $n_0=1$, $n_1=1{,}5$, $n_2=2{,}25$.
+\item Verkleinere die Kohärenzlänge und beschreibe die abnehmende Farb-/Streifenmodulation.}
+{$\Delta s_\mathrm{opt}=2n_1d\cos\theta_1$; zusätzlich relative Reflexionsphasensprünge. Verlustfreies Airy-Modell mit $R+T=1$. Bei $d=0$ bleibt die direkte Grenzfläche. Für die passende Viertelwellenschicht kann $R=0$ sein.}
+{s-Polarisation, keine Totalreflexion im Bedienbereich, Absorption oder Dispersion. Endliche Kohärenz als vereinfachte Mischung; Farben idealisierte RGB-Werte.}
+
+\Simulation{09 -- Polarisation des Lichts}
+{https://kn-rbg.github.io/Physik_Interferenz/simulationen/09_lichtpolarisation/simulation.html}
+{Lineare Polarisation, Malus-Gesetz sowie Wirkung zusätzlicher Polarisatoren und optischer Drehung verstehen.}
+{\item Stelle den Polarisationszustand und Winkel der Polarisatoren ein.
+\item Vergleiche die Feldvektoren, normierten Intensitäten und Filteranordnung.
+\item Nutze das Modell zur optischen Aktivität bzw. Zucker-Polarimetrie.}
+{\item Vergleiche parallele und gekreuzte Polarisatoren.
+\item Füge zwischen gekreuzten Filtern einen dritten bei $45^\circ$ ein.
+\item Verändere bei der Polarimetrie Konzentration und Weglänge und beschreibe die Drehung.}
+{Für linear polarisiertes Licht gilt $I=I_0\cos^2\alpha$. Unpolarisiertes Licht verliert am idealen ersten Polarisator im Mittel die Hälfte; ein mittlerer Filter bei $45^\circ$ zwischen gekreuzten Filtern ermöglicht $12{,}5\%$ der ursprünglichen Intensität. Optische Aktivität dreht die Polarisation.}
+{Ideale Polarisatoren, Jones-Feldmodell und vereinfachte optische Aktivität, keine reale Materialkalibrierung.}
+
+\Simulation{10 -- Dispersion am Prisma im Vergleich zum Gitter}
+{https://kn-rbg.github.io/Physik_Interferenz/simulationen/10_dispersion/simulation.html}
+{Wellenlängenabhängige Ablenkung durch Brechung und durch Gitterinterferenz unterscheiden.}
+{\item Wähle Prisma oder Gitter; variiere Lichtquelle und Systemparameter.
+\item Untersuche Strahlverläufe und sichtbare Spektrallinien.
+\item Vergleiche die Ablenkung ausgewählter Farben bei festgehaltener Anordnung.}
+{\item Vergleiche die Farbreihenfolge bei normal dispersivem Prisma und Gitter.
+\item Prüfe, wie sich Ablenkung mit Wellenlänge bzw. Gitterkonstante ändert.
+\item Erkläre das Auftreten bzw. Fehlen reeller Beugungsordnungen.}
+{Beim Prisma folgt Brechung aus $n_1\sin\alpha_1=n_2\sin\alpha_2$ mit $n(\lambda)$; bei normaler Dispersion wird kürzerwellige Strahlung stärker gebrochen. Am Gitter $g\sin\alpha=k\lambda$; bei gleicher Ordnung wird längerwelliges Licht stärker abgelenkt.}
+{Geometrische Vektorbrechung bzw. ideales Gitter; repräsentatives Dispersionsmodell, keine exakte experimentelle Material- oder Strahlkalibrierung.}
+
+\Simulation{11 -- Röntgenspektrum}
+{https://kn-rbg.github.io/Physik_Interferenz/simulationen/11_roentgenspektrum/simulation.html}
+{Kontinuierliches Bremsspektrum und charakteristische atomare Linien unterscheiden und Energie, Frequenz und Wellenlänge in Beziehung setzen.}
+{\item Vergleiche im virtuellen Lehrmodell ausgewählte Materialien und dargestellte Spektren.
+\item Wechsle die Darstellungsachse zwischen Wellenlänge, Energie und Frequenz.
+\item Betrachte die schematischen atomaren Übergänge und Linienmarkierungen.}
+{\item Vergleiche die Form des Kontinuums und die Position ausgewählter charakteristischer Linien in zwei dargestellten Modellzuständen.
+\item Ordne die Linien den im Schalenbild verdeutlichten Übergängen zu.
+\item Erkläre, weshalb Bragg-Analyse Linien nachweist, aber nicht erzeugt.}
+{Kontinuum und diskrete atomare Übergänge sind verschiedene Entstehungsmechanismen. Für Photonen gilt $E=hf=hc/\lambda$. Materialabhängige Übergangsenergien bestimmen die charakteristischen Linien. Die Kurvendichte auf unterschiedlichen Achsen transformiert sich mit dem jeweiligen Jacobi-Faktor.}
+{Ausschließlich konzeptionelles Lehrmodell mit relativer Normierung, ausgewählten Linienlagen, keinen absoluten Intensitäten, keine Hardware- oder Versuchsanleitung.}
+
+\Simulation{12 -- Bragg-Reflexion und Debye-Scherrer}
+{https://kn-rbg.github.io/Physik_Interferenz/simulationen/12_bragg_debye_scherrer/simulation.html}
+{Gangunterschied an benachbarten Netzebenen und Beugungsringe im idealisierten Kristallmodell deuten.}
+{\item Wähle Bragg-Reflexion und betrachte Netzebenenabstand, Wege und Glanzwinkel.
+\item Vergleiche die theoretischen Maximalwinkel mit der virtuellen Zeigersumme.
+\item Wechsle zur Debye-Scherrer-Darstellung und betrachte Kegelmantel und Projektion.}
+{\item Begründe geometrisch $\delta=2d\sin\theta$.
+\item Erkläre den Unterschied zwischen Glanzwinkel und Streuwinkel.
+\item Vergleiche bei zwei idealisierten Netzebenenfamilien die Lage der dargestellten Ringe.}
+{Bragg-Bedingung $m\lambda=2d\sin\theta$ mit $m\ge1$; Streuwinkel $2\theta$. Konstruktive Überlagerung entsteht bei ganzzahligem Gangunterschied in Einheiten von $\lambda$. Zufällig orientierte Kristallite ergeben im idealisierten Modell Kegel und deren Ringprojektionen.}
+{Konzeptionelles Lehrmodell, vereinfachte Netzebenenfamilien und normierte Intensität; keine reale Kristallstruktur- oder Hardwarebestimmung.}
 
 \end{document}
 

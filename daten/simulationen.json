@@ -1164,24 +1164,284 @@
       "qr_url": "assets/qr/akustischer-dopplereffekt.svg"
     },
     {
-      "id": "mehrfachspalt",
-      "titel": "Interferenz am Mehrfachspalt",
+      "id": "gangunterschied",
+      "titel": "Gangunterschied zweier Punktquellen",
       "thema": "Interferenz",
-      "beschreibung": "Intensitätsverteilung am Mehrfachspalt",
+      "beschreibung": "Exakte Wege zu zwei Punktquellen, positive und negative Gangunterschiede, Dreiecksungleichung und axiale Grenzfälle.",
       "klassenstufen": [
         "Kursstufe JG1/JG2"
       ],
       "bildungsgaenge": [
         "G8"
       ],
-      "python_url": "https://github.com/KN-RBG/Interferenz-am-Mehrfachspalt",
+      "python_url": "https://github.com/KN-RBG/Physik_Interferenz",
+      "html_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/13_gangunterschied/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "118 Browser-Prüfgruppen bestanden. Exakte Gangunterschiedsgeometrie mit Kreisfahrt, keine Fernfeldnäherung.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/13_gangunterschied/gangunterschied.py",
+      "qr_url": "assets/qr/gangunterschied.svg"
+    },
+    {
+      "id": "interferenz-im-raum",
+      "titel": "Interferenz im Raum",
+      "thema": "Interferenz",
+      "beschreibung": "Zwei kohärente Punktquellen; Momentanauslenkung, Amplitude, Interferenzlinien, Gangunterschied und Zeigeraddition am verschiebbaren Messpunkt P.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Interferenz",
+      "html_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/01_interferenz_im_raum/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "103 Browser-Prüfgruppen bestanden. Vorzeichengetreue Farblegenden, keine Intensitätskarte; AB-Mikrofon ohne Intensitätsprofil.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/01_interferenz_im_raum/interferenz_im_raum.py",
+      "qr_url": "assets/qr/interferenz-im-raum.svg"
+    },
+    {
+      "id": "huygens-beugung",
+      "titel": "Huygenssches Prinzip und Beugung",
+      "thema": "Interferenz",
+      "beschreibung": "Elementarwellen und Beugung am Einzel-/Doppelspalt; Nah- und Fernfeld mit konsistenter Wellenfront und Aperturmodell.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Interferenz",
+      "html_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/02_huygens_beugung/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "36 Browser-Prüfgruppen bestanden. Einzel-/Doppelspalt, keine externe SciPy-Abhängigkeit; Canvas-Konturinterpolation leicht abweichend.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/02_huygens_beugung/huygens_beugung.py",
+      "qr_url": "assets/qr/huygens-beugung.svg"
+    },
+    {
+      "id": "mehrfachspalt",
+      "titel": "Interferenz am Einzel-, Doppel- und Mehrfachspalt",
+      "thema": "Interferenz",
+      "beschreibung": "Einzel-, Doppel- und Mehrfachspalt mit bis zu 200 Spalten, Intensitätsverteilung, Einhüllende, Winkel- und Schirmdiagramm, Export.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Interferenz",
       "html_url": "simulationen/mehrfachspalt/index.html",
       "webprojekt_url": null,
-      "status": "Browser-Version zur Erprobung",
-      "hinweis": "HTML-Version nach Python-GUI mit Anzahl der Spalte, Breite, Abstand, Schirmabstand, Wellenlänge, Schirmbereich sowie Einzelspalt-Beugung und separat anzeigbarer Hüllkurve. Mathematische Umsetzung geprüft; Browser-/Gerätetest noch offen.",
-      "python_public": false,
-      "python_download_url": "downloads/python/mehrfachspalt/Mehrfachspalt_GUI.py",
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "40 Browser-Prüfgruppen bestanden. Ersetzt die bisherige Mehrfachspaltkarte; alte Browser-Adresse, QR-Adresse und Python-Altdownload bleiben erhalten. Browser-PDF rasterbasiert.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/03_mehrfachspalt/mehrfachspalt.py",
       "qr_url": "assets/qr/mehrfachspalt.svg"
+    },
+    {
+      "id": "doppelspalt-einhuellende",
+      "titel": "Doppelspalt – Einhüllende und fehlende Ordnungen",
+      "thema": "Interferenz",
+      "beschreibung": "Doppelspaltinterferenz mit separat sichtbarer Einhüllender, fehlenden Ordnungen und Export.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Interferenz",
+      "html_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/14_doppelspalt_einhuellende/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "57 Browser-Prüfgruppen bestanden. Einhüllende und fehlende Ordnungen, Videoexport je nach Browsercodec; GIF nur in Python.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/14_doppelspalt_einhuellende/doppelspalt_einhuellende.py",
+      "qr_url": "assets/qr/doppelspalt-einhuellende.svg"
+    },
+    {
+      "id": "gitterspektren",
+      "titel": "Gitterspektren und Auflösungsvermögen",
+      "thema": "Interferenz",
+      "beschreibung": "Gitterspektren verschiedener Lichtquellen, Auflösungsvermögen, spektrale Linien, Rayleigh-Kriterium und Zoom.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Interferenz",
+      "html_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/04_gitterspektren/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "38 Browser-Prüfgruppen bestanden. Acht Lichtquellen, feste Norm im Zoom.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/04_gitterspektren/gitterspektren.py",
+      "qr_url": "assets/qr/gitterspektren.svg"
+    },
+    {
+      "id": "michelson-interferometer",
+      "titel": "Michelson-Interferometer",
+      "thema": "Interferenz",
+      "beschreibung": "Michelson-Interferometer mit optischen Wegen, Spiegelverschiebung und Interferenzbild, Ringmuster und Messzyklen.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Interferenz",
+      "html_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/05_michelson_interferometer/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "268 Browser-Prüfgruppen bestanden. Persönlich bestätigte Schirmbildkorrektur: persistenter DPR-Canvas, Pixelmittelung und isotrope Nyquist-Glättung.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/05_michelson_interferometer/michelson_interferometer.py",
+      "qr_url": "assets/qr/michelson-interferometer.svg"
+    },
+    {
+      "id": "cornu-fermat",
+      "titel": "Wellenoptik, Fermat und Cornu-Spirale",
+      "thema": "Interferenz",
+      "beschreibung": "Optische Wege und Fermat-Prinzip, Fresnel-Beugung, Cornu-Spirale und komplexe Zeigersumme.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Interferenz",
+      "html_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/06_cornu_fermat/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "61 Browser-Prüfgruppen bestanden. Exakte Geometrie, komplexe Summe und synchroner geknickter Pfad in drei Modi.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/06_cornu_fermat/cornu_fermat.py",
+      "qr_url": "assets/qr/cornu-fermat.svg"
+    },
+    {
+      "id": "kohaerenz-des-lichts",
+      "titel": "Räumliche und zeitliche Kohärenz des Lichts",
+      "thema": "Interferenz",
+      "beschreibung": "Räumliche und zeitliche Kohärenz, Sichtbarkeit der Interferenz, Quellenausdehnung, Spektrum und Schirmbild.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Interferenz",
+      "html_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/07_kohaerenz/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "237 Browser-Prüfgruppen bestanden. Sichtbarkeitsnull erhält Intensitätsmittelwert und homogenen Schirm.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/07_kohaerenz/kohaerenz.py",
+      "qr_url": "assets/qr/kohaerenz-des-lichts.svg"
+    },
+    {
+      "id": "duenne-schichten",
+      "titel": "Interferenz an dünnen Schichten",
+      "thema": "Interferenz",
+      "beschreibung": "Mehrstrahlinterferenz an dünnen Schichten, Fresnel/Airy, Phasensprünge, Reflexionsfarben und Kohärenz.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Interferenz",
+      "html_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/08_duenne_schichten/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "105 Browser-Prüfgruppen bestanden. s-Polarisation, verlustfreies Airy-Modell; endliche Kohärenz als Mischmodell, idealisierte Farbe.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/08_duenne_schichten/duenne_schichten.py",
+      "qr_url": "assets/qr/duenne-schichten.svg"
+    },
+    {
+      "id": "lichtpolarisation",
+      "titel": "Polarisation des Lichts",
+      "thema": "Interferenz",
+      "beschreibung": "Lineare Polarisation, Malus-Gesetz, Jones-Modell, mehrere Polarisatoren, räumliche Feldansichten und Polarimetrie.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Interferenz",
+      "html_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/09_lichtpolarisation/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "837 Browser-Prüfgruppen bestanden. Malus, gekreuzte und mittlere Polarisatoren, Zucker-Polarimetrie; idealisierte Modelle.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/09_lichtpolarisation/lichtpolarisation.py",
+      "qr_url": "assets/qr/lichtpolarisation.svg"
+    },
+    {
+      "id": "dispersion-prisma-gitter",
+      "titel": "Dispersion am Prisma im Vergleich zum Gitter",
+      "thema": "Interferenz",
+      "beschreibung": "Wellenlängenabhängige Brechung am Prisma und Beugung am Gitter; Vergleich von Farbreihenfolge und Ablenkung.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Interferenz",
+      "html_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/10_dispersion/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "52 Browser-Prüfgruppen bestanden. Vektor-Snell und Gitterordnung, keine reale Materialkalibrierung.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/10_dispersion/dispersion.py",
+      "qr_url": "assets/qr/dispersion-prisma-gitter.svg"
+    },
+    {
+      "id": "roentgenspektrum",
+      "titel": "Röntgenspektrum",
+      "thema": "Interferenz",
+      "beschreibung": "Konzeptionelles Lehrmodell von Röntgenspektren: kontinuierliches Bremsspektrum und charakteristische Linien, Wellenlänge/Energie.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Interferenz",
+      "html_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/11_roentgenspektrum/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "31 Browser-Prüfgruppen bestanden. Ausschließlich konzeptionell, keine Hardware- oder Versuchsanleitung.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/11_roentgenspektrum/roentgenspektrum.py",
+      "qr_url": "assets/qr/roentgenspektrum.svg"
+    },
+    {
+      "id": "bragg-debye-scherrer",
+      "titel": "Bragg-Reflexion und Debye-Scherrer",
+      "thema": "Interferenz",
+      "beschreibung": "Bragg-Bedingung und geometrische Interferenz an Netzebenen, Debye-Scherrer-Kegel und Projektionsringmuster.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Interferenz",
+      "html_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/12_bragg_debye_scherrer/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "71 Browser-Prüfgruppen bestanden. Netzebenengeometrie und normierte Muster; idealisiertes Lehrmodell, keine Hardwareanleitung.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/12_bragg_debye_scherrer/bragg_debye_scherrer.py",
+      "qr_url": "assets/qr/bragg-debye-scherrer.svg"
     },
     {
       "id": "federschwerependel",

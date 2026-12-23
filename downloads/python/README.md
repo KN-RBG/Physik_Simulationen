@@ -22,7 +22,7 @@ Unter Windows kann anstelle von `python` der Python-Starter `py` verwendet werde
 | Zeigerdiagramm | `zeigerdiagramm/zeigerdiagramm.py` | numpy, matplotlib |
 | Elektrische Feldlinien | `elektrische-feldlinien/elektrische_feldlinien.py` | numpy, matplotlib |
 | Gleichlaufende Wellen | `gleichlaufende-wellen/gleichlaufende_wellen.py` | numpy, matplotlib; sounddevice für optionale Tonwiedergabe |
-| Interferenz am Mehrfachspalt | `mehrfachspalt/Mehrfachspalt_GUI.py` | numpy, matplotlib |
+| Interferenz am Mehrfachspalt (historische Fassung; weiterhin verfügbar) | `mehrfachspalt/Mehrfachspalt_GUI.py` | numpy, matplotlib |
 | Federschwerependel | `federschwerependel/federschwerependel_animation.py` | numpy, matplotlib |
 | LC-Schwingkreis und Federpendel | `schwingkreis-vergleich/schwingkreis_vergleich.py` | numpy, matplotlib |
 | Fourier 1D | `fourier/Fourier_1D_GUI.py` | numpy, matplotlib |
@@ -98,3 +98,22 @@ Alle elf Python-Dateien werden unmittelbar aus den öffentlichen GitHub-Pages-Ad
 - 09 [Polarisation elektromagnetischer Wellen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/09_polarisation/polarisation.py)
 - 10 [RFID und NFC](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/10_rfid_nfc/rfid_nfc.py)
 - 11 [Amplituden- und Frequenzmodulation](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/11_modulation/11_AM_FM.py)
+
+## Interferenz: freigegebene Kapitelversionen
+
+Alle 14 aktuellen Python-Dateien werden unmittelbar aus den öffentlichen GitHub-Pages-Adressen des Kapitelprojekts heruntergeladen. Die historische Mehrfachspalt-Datei bleibt verfügbar und unverändert.
+
+- 13 [Gangunterschied zweier Punktquellen](https://kn-rbg.github.io/Physik_Interferenz/simulationen/13_gangunterschied/gangunterschied.py)
+- 01 [Interferenz im Raum](https://kn-rbg.github.io/Physik_Interferenz/simulationen/01_interferenz_im_raum/interferenz_im_raum.py)
+- 02 [Huygenssches Prinzip und Beugung](https://kn-rbg.github.io/Physik_Interferenz/simulationen/02_huygens_beugung/huygens_beugung.py)
+- 03 [Interferenz am Einzel-, Doppel- und Mehrfachspalt](https://kn-rbg.github.io/Physik_Interferenz/simulationen/03_mehrfachspalt/mehrfachspalt.py)
+- 14 [Doppelspalt – Einhüllende und fehlende Ordnungen](https://kn-rbg.github.io/Physik_Interferenz/simulationen/14_doppelspalt_einhuellende/doppelspalt_einhuellende.py)
+- 04 [Gitterspektren und Auflösungsvermögen](https://kn-rbg.github.io/Physik_Interferenz/simulationen/04_gitterspektren/gitterspektren.py)
+- 05 [Michelson-Interferometer](https://kn-rbg.github.io/Physik_Interferenz/simulationen/05_michelson_interferometer/michelson_interferometer.py)
+- 06 [Wellenoptik, Fermat und Cornu-Spirale](https://kn-rbg.github.io/Physik_Interferenz/simulationen/06_cornu_fermat/cornu_fermat.py)
+- 07 [Räumliche und zeitliche Kohärenz des Lichts](https://kn-rbg.github.io/Physik_Interferenz/simulationen/07_kohaerenz/kohaerenz.py)
+- 08 [Interferenz an dünnen Schichten](https://kn-rbg.github.io/Physik_Interferenz/simulationen/08_duenne_schichten/duenne_schichten.py)
+- 09 [Polarisation des Lichts](https://kn-rbg.github.io/Physik_Interferenz/simulationen/09_lichtpolarisation/lichtpolarisation.py)
+- 10 [Dispersion am Prisma im Vergleich zum Gitter](https://kn-rbg.github.io/Physik_Interferenz/simulationen/10_dispersion/dispersion.py)
+- 11 [Röntgenspektrum](https://kn-rbg.github.io/Physik_Interferenz/simulationen/11_roentgenspektrum/roentgenspektrum.py)
+- 12 [Bragg-Reflexion und Debye-Scherrer](https://kn-rbg.github.io/Physik_Interferenz/simulationen/12_bragg_debye_scherrer/bragg_debye_scherrer.py)

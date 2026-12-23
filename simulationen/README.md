@@ -42,3 +42,7 @@ MW01–06, 08 und 09 werden aus den kanonischen [Kapiteldateien](https://kn-rbg.
 ## Elektromagnetische Wellen
 
 EW01–11 sind persönlich freigegeben und werden unmittelbar aus den kanonischen [Kapiteldateien](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/) verlinkt. 01 und 02 sind als Exkurse gekennzeichnet; die Karten stehen in Unterrichtsreihenfolge. Alle bisherigen Browser-Adressen und QR-Codes bleiben unverändert.
+
+## Interferenz
+
+IF01–14 sind persönlich freigegeben und werden in Unterrichtsreihenfolge (13, 01, 02, 03, 14, 04–12) aus den kanonischen [Kapiteldateien](https://kn-rbg.github.io/Physik_Interferenz/) verlinkt. Die historische Adresse `mehrfachspalt/index.html` bleibt ein Weiterleitungsziel für alte Arbeitsblätter und QR-Codes; zugehöriger alter Python-Download bleibt unverändert. Keine doppelte Kachel.
