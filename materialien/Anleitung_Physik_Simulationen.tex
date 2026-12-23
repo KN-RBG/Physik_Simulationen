@@ -49,9 +49,9 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{3mm}
 {\LARGE Handbuch für Unterricht und Selbststudium}\par
 \vspace{10mm}
-{\large Elektrisches Feld, Magnetfeld, Induktion, mechanische Schwingungen und Wellen, elektromagnetische Schwingungen (Auswahl)}\par
+{\large Elektrisches Feld, Magnetfeld, Induktion, mechanische und elektromagnetische Schwingungen und Wellen (Auswahl)}\par
 \vspace{4mm}
-Stand: 23. Dezember 2026 \ensuremath{\cdot} 69 Simulationen\par
+Stand: 23. Dezember 2026 \ensuremath{\cdot} 80 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -1007,6 +1007,155 @@ Dieses Kapitel dokumentiert die vier persönlich freigegebenen Simulationen in U
 \item Schalte die Dämpfung aus und wähle exakt die Eigenfrequenz. Vergleiche das wachsende Zeitsignal mit der stationären gedämpften Resonanz.}
 {$I_{\mathrm E}=-\hat I_{\mathrm E}\,\sin(\Omega t)$, $U_{\mathrm{ind}}=-M\,\dot I_{\mathrm E}=\Omega\,M\,\hat I_{\mathrm E}\,\cos(\Omega t)$, $L_2\ddot Q+R\dot Q+Q/C=U_{\mathrm{ind}}$, $I=\dot Q$, $U_{\mathrm C}=Q/C$. Bei festem Primärstrom ist die induzierte Spannungsamplitude proportional zu $\Omega$; das stationäre $U_{\mathrm C}$-Maximum liegt bei $f_0=1/(2\pi\,\sqrt{L_2C})$ für $R>0$ exakt bei der Eigenfrequenz. Dort eilen $Q$ und $U_{\mathrm C}$ der induzierten Spannung um $\pi/2$ nach, $I$ ist mit ihr in Phase. Im Beispiel gilt $f_0\approx159{,}15\,\mathrm{Hz}$, $\hat U_{\mathrm{ind}}=1\,\mathrm V$, $\hat I=50\,\mathrm{mA}$ und $\hat U_{\mathrm C}=5\,\mathrm V$. Ohne Dämpfung wächst bei exakter Resonanz die Hülle linear.}
 {Idealer vorgegebener Primärstrom ohne Rückwirkung, linearer Sekundärkreis, keine Nichtlinearitäten oder Strahlungsverluste. Bei $R=0$ und exakter Resonanz existiert keine endliche stationäre Lösung; der mathematische Pol wird durch $\infty$ gekennzeichnet. Bei stationärer Erregung bestimmt $f_{\mathrm E}$ die Schwingungsfrequenz.}
+
+
+\clearpage
+\section{Elektromagnetische Wellen}
+\chapterstarttrue
+Elf persönlich freigegebene Simulationen in Unterrichtsreihenfolge. Die ersten beiden sind Exkurse zur Halbleitertechnik; anschließend folgt das Kernkapitel.
+
+% halbleiter-pn-uebergang
+\Simulation{Exkurs -- Halbleiter und pn-Übergang}
+{https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/01_halbleiter_pn_uebergang/simulation.html}
+{Vom Ladungsträgermodell zur Diode mit Serienlast und Einweggleichrichter gelangen; Sperr- und Durchlassbereich sowie Potenzialbarriere unterscheiden.}
+{\item Wähle Eigenleitung, n- oder p-Dotierung und verändere Temperatur und Dotierstoffdichte.
+\item Im pn-Übergang stelle Quellspannung und Last ein; beobachte Kennlinie, Arbeitsgerade, Arbeitspunkt, Sperrstromlupe und Raumladungszone. Feldprofile sind optional.
+\item Wähle Einweggleichrichter; beobachte die Quell- und Lastspannung mit Zeitregler.}
+{\item Vergleiche bei $R=1\,\mathrm{k\Omega}$ und Starttemperatur $U_\mathrm{q}=-3,0,+3\,\mathrm V$.
+\item Beschreibe, wie sich die Barriere bei kleiner positiver oder negativer Diodenspannung verändert. Erkläre die Warnung bei hoher Vorwärtsspannung.
+\item Stelle beim Gleichrichter eine Amplitude von $3\,\mathrm V$ ein und vergleiche die Halbwellen.}
+{$I=I_\mathrm{s}\left[\exp(U_\mathrm{D}/(\eta U_\mathrm{T}))-1\right]$ mit $U_\mathrm{q}=U_\mathrm{D}+RI$. Standardmodell: bei $-3\,\mathrm V$ etwa $-0{,}1\,\mathrm{nA}$, bei $+3\,\mathrm V$ etwa $2{,}342\,\mathrm{mA}$; keine harte Schwellspannung. Positive Halbwelle leitet, negative hat nur kleinen Sperrstrom.}
+{Repräsentatives Shockley-Modell mit Serienlast, kein Durchbruch, keine Sperrschichtkapazität. Quantitative Raumladungsnäherung nur bei $U_\mathrm{D}\le 0{,}25\,\mathrm V$ und positiver Barriere, darüber nur schematisch.}
+
+% transistor-schalter-verstaerker
+\Simulation{Exkurs -- Der Transistor als Schalter und Verstärker}
+{https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/02_transistor/simulation.html}
+{Ein kleiner Basisstrom steuert den Kollektorstrom eines NPN-Transistors; die Emitterschaltung kann schalten und ein Signal invertiert verstärken.}
+{\item Wähle Schalter, ändere Eingangsspannung, Versorgung, Widerstände und Stromverstärkung $\beta$.
+\item Betätige Aus/Ein und beobachte Ströme und normierte Lampenhelligkeit.
+\item Wechsle zum Verstärker, wähle mittigen Arbeitspunkt, ändere Amplitude und beobachte Zeitdiagramme und Übersteuerungsmarkierungen.}
+{\item Untersuche ohne und mit Basisstrom die Lastleistung.
+\item Wähle einen aktiven Arbeitspunkt und ein kleines Sinussignal. Vergleiche Eingangs- und Ausgangshub sowie Phasen.
+\item Erhöhe die Amplitude, bis Sperre oder Sättigung auftreten. Erkläre die Signalbegrenzung.}
+{$I_\mathrm{B}=(U_\mathrm{ein}-0{,}70\,\mathrm V)/R_\mathrm{B}$ bei Leitung; $I_\mathrm{C}=\min(\beta I_\mathrm{B},(U_0-0{,}20\,\mathrm V)/R_\mathrm{C})$, $I_\mathrm{E}=I_\mathrm{B}+I_\mathrm{C}$. Im aktiven Bereich gilt $v_\mathrm{u}=-\beta R_\mathrm{C}/R_\mathrm{B}$ und $U_\mathrm{CE}=U_0-R_\mathrm{C}I_\mathrm C$. Signalbegrenzung an Sperr- und Sättigungsgrenze.}
+{Quasistatisches stückweise lineares NPN-Modell mit konstanten Schwell-/Sättigungsspannungen. Kein Bauteilfrequenzgang; Lampenhelligkeit nur normierte Leistung.}
+
+% elektromagnetische-rueckkopplung
+\Simulation{Elektromagnetische Schwingungen durch Rückkopplung}
+{https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/03_rueckkopplung/simulation.html}
+{Phasenrichtige Rückkopplung als Energiezufuhr für einen verlustbehafteten Schwingkreis verstehen und Mit-/Gegenkopplung unterscheiden.}
+{\item Wähle Meißnersche Rückkopplung oder Dreipunktschaltung.
+\item Stelle $L$, $C$, Verlustwiderstand und Rückkopplungsstärke ein; ändere die Polung.
+\item Starte, beobachte Ladung, Strom, Speiseimpulse und Energie. Nutze die optionale Phasenansicht.}
+{\item Vergleiche passende Polung, keine Rückkopplung und Gegenkopplung bei gleichen Kreisparametern.
+\item Untersuche Auswirkungen eines höheren Verlustwiderstands bei gleichbleibender Rückkopplungsstärke.
+\item Vergleiche die Speiseimpulse mit der Phase der Schwingung und erläutere die Energiezufuhr.}
+{Der gedämpfte Schwingkreis verliert Energie, die richtig gepolte Rückkopplung kann diese durch phasenrichtige Speiseimpulse ersetzen. Das Induktionssignal ist proportional zu $L\dot I=U_\mathrm{C}-RI$. Gegenkopplung entzieht im Modell Energie; die Amplitudenbegrenzung ist energieabhängig.}
+{Idealisiertes selbstangeregtes LC-System; kein vollständiges Transistor- oder SPICE-Modell. Die Schaltbilder veranschaulichen die jeweilige Rückführung, nicht die Auslegung einer realen Schaltung.}
+
+% schwingkreis-zum-dipol
+\Simulation{Vom geschlossenen Schwingkreis zum Dipol}
+{https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/04_schwingkreis_dipol/simulation.html}
+{Vom konzentrierten LC-Kreis zur offenen Antennenstruktur gelangen und den lokalen Feldwechsel von einer auslaufenden Fernwelle unterscheiden.}
+{\item Wähle die sechs Öffnungsstufen von klassischem LC-Kreis bis Stabdipol.
+\item Vergleiche Plattenabstand, Plattengröße, Windungszahl, Feldzeichen und zeitlichen Energieaustausch.
+\item Im Dipolmodus ändere die Dipollänge und beobachte die normierte Fernwelle entlang eines Strahls.}
+{\item Vergleiche $Q$, $I$ und Energie bei Viertelperiodenschritten in den konzentrierten Stufen.
+\item Erkläre, warum bei weit geöffnetem Kreis keine künstlichen LC-Energiewerte angegeben werden.
+\item Stelle im Dipolmodus $l=0{,}50\,\mathrm m$ ein; berechne Wellenlänge und Frequenz.}
+{Im idealen LC-Kreis $Q=\hat Q\cos(\omega t)$, $I=\dot Q$, $f=1/(2\pi\sqrt{LC})$. Elektrische und magnetische Energie tauschen sich aus. Beim dünnen Halbwellendipol gilt näherungsweise $\lambda=2l$ und $f=c/(2l)$; im Beispiel $\lambda=1\,\mathrm m$, $f\approx300\,\mathrm{MHz}$. In der auslaufenden Fernwelle sind $\vec E$ und $\vec B$ gleichphasig und orthogonal zur Ausbreitung.}
+{Geometrien und lokale Feldpfeile schematisch; konzentrierte Schaltkreiswerte nur in den ersten drei Stufen. Fernwelle normiert, keine Strahlungsleistungs-, Nahfeld- oder Entwurfsberechnung.}
+
+% hertzscher-dipol
+\Simulation{Hertzscher Dipol: Ladungs- und Stromverteilung}
+{https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/05_hertzscher_dipol/simulation.html}
+{Stromknoten und Ladungsbäuche eines ideal dünnen Drahtresonators, Phasenbeziehung sowie einen qualitativ abgestimmten Empfänger untersuchen.}
+{\item Stelle Gesamtlänge $L$, Mode $n$, Stromamplitude und Messort ein.
+\item Verfolge die Orts- und Zeitdiagramme von Strom und Ladungsdichte bei Phasenwechseln.
+\item Ändere Empfängerlänge und Winkel; nutze die Abstimm- und Orientierungsvorwahlen.}
+{\item Wähle die Grundmode und untersuche Mitte und beide Enden bei $t=0$ und $t=T/4$.
+\item Wähle die dritte Mode und vergleiche die Ortsmuster.
+\item Stimme den illustrativen Empfänger ab; vergleiche parallele und senkrechte Orientierung.}
+{$k=n\pi/L$, $f=nc_0/(2L)$; $I(x,t)=\hat I\cos(kx)\cos(\omega t)$, $\lambda_q(x,t)=(\hat I/c_0)\sin(kx)\sin(\omega t)$. Die Kontinuitätsgleichung verknüpft Strom und Ladung. An den Enden liegen Stromknoten, die Ladung ist zeitlich um eine Viertelperiode verschoben. Abgestimmter, parallel orientierter Empfänger liefert das größte relative Nachweismaß.}
+{Offener Drahtresonator, nicht infinitesimaler Hertzscher Dipol der Antennentheorie; Moden $n=1,3,5$. Keine reale Lampenkennlinie, Empfangsleistung oder Strahlungsberechnung; Ladungsdichte ist nicht Spannung.}
+
+% maxwellgleichungen
+\Simulation{Zeitlich veränderliche Felder und Maxwellgleichungen}
+{https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/06_maxwellgleichungen/simulation.html}
+{Die vier Maxwellgleichungen anhand elektrischer und magnetischer Flüsse sowie der beiden zeitabhängigen Wirbelfeldmodelle deuten.}
+{\item Wähle elektrische Quellen (Punktladung/Dipol) oder magnetische Feldlinien; verändere die Gauß-Kugel.
+\item Wähle Induktionsgesetz oder Verschiebungsstrom. Stelle Sinus, konstantes Feld oder lineare Rampe sowie Kontur- und Feldradius ein.
+\item Beobachte Messwerte, geometrische Punkt-/Kreuzzeichen, Pfeilrichtungen und die synchronen Diagramme.}
+{\item Schließe beim elektrischen Dipol zunächst eine, dann beide Ladungen ein. Vergleiche den Nettofluss.
+\item Verändere den Radius der Gauß-Kugel um den Kugelmagneten; pole das Feld um und vergleiche die Halbkugelflüsse.
+\item Vergleiche im Faraday- und Kondensatormodus konstantes Feld und Sinus; wähle Konturen innen und außen.}
+{$\nabla\cdot\vec E=\rho/\varepsilon_0$, $\nabla\cdot\vec B=0$, $\nabla\times\vec E=-\partial\vec B/\partial t$, $\nabla\times\vec B=\mu_0\vec j+\mu_0\varepsilon_0\partial\vec E/\partial t$. Faraday: $E_\varphi=-\dot B_z\min(r,R)^2/(2r)$; im Kondensatorspalt $B_\varphi=\mu_0\varepsilon_0\dot E_z\min(r,R)^2/(2r)$. Bei konstantem Feld verschwindet jeweils der zeitliche Ableitungsterm.}
+{Vier idealisierte Teilmodelle, kein vollständiger Maxwell-Feldlöser. Kugelmagnet mit exakt geschlossenen Feldlinien; zeitliche Modelle quasistatisch, ohne Strahlungs- und Randfelder.}
+
+% em-wellenausbreitung
+\Simulation{Ausbreitung elektromagnetischer Wellen}
+{https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/07_em_wellenausbreitung/simulation.html}
+{Orthogonalität und Gleichphasigkeit elektrischer und magnetischer Felder, Energietransport und Einfluss der Materialparameter auf die Wellenlänge erkennen.}
+{\item Stelle Frequenz, Feldamplitude, relative Permittivität und Permeabilität ein.
+\item Drehe die dreidimensionale Ansicht und wähle einen Messort; vergleiche Orts- und Zeitdiagramm.
+\item Wähle Vakuum bzw. Wasser-Modell (idealisierter Wert) und vergleiche die beiden getrennten Medien.}
+{\item Beobachte im Vakuum bei $434{,}48\,\mathrm{MHz}$ die Wellenlänge und Periodendauer.
+\item Verändere $\varepsilon_\mathrm r$ bei festgehaltener Frequenz.
+\item Untersuche Energiedichten und Energietransport bei gleichzeitiger Vorzeichenumkehr beider Feldkomponenten.}
+{$c=c_0/\sqrt{\varepsilon_\mathrm r\mu_\mathrm r}$, $\lambda=c/f$. $E_y$ und $B_z$ sind gleichphasig, $\hat B=\hat E/c$. Im idealen Medium gilt $\varepsilon E_y^2/2=B_z^2/(2\mu)$; $S_x=E_y B_z/\mu\geq0$. Die Vakuumwellenlänge im Beispiel beträgt etwa $69\,\mathrm{cm}$.}
+{Homogenes, isotropes, verlustfreies, nichtdispersives Idealmedium; keine Grenzfläche oder Nahfelder. Das Wasser-Modell nutzt bewusst einen statischen Beispielwert, keine reale frequenzabhängige Materialkennlinie.}
+
+% mikrowellenversuche
+\Simulation{Mikrowellenversuche: Reflexion, Transmission und Brechung}
+{https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/08_mikrowellenversuche/simulation.html}
+{Reflexion und Transmission, stehende Mikrowellen und virtuelle Wellenlängenmessung sowie Brechung und Totalreflexion am Prisma miteinander verknüpfen.}
+{\item Wähle die Grenzfläche Dielektrikum oder idealer Leiter; ändere Brechzahl und Frequenz.
+\item Im Stehwellenmodus suche zwei benachbarte Maxima am virtuellen Detektor.
+\item Wähle das Prisma und beobachte Einfalls- und Brechungswinkel, gegebenenfalls Totalreflexion.}
+{\item Vergleiche elektrische Feldzeichen und Leistungsanteile für eine Grenzfläche und einen idealen Leiter.
+\item Miss bei $f=9{,}46\,\mathrm{GHz}$ den Abstand zweier Nachweismaxima und berechne $c$.
+\item Ändere im Prisma Brechzahl und Einfallswinkel; beschreibe den Übergang zur Totalreflexion.}
+{Bei senkrechtem Einfall aus Luft auf ein ideal verlustfreies Dielektrikum gilt $r=(1-n)/(1+n)$, $t=2/(1+n)$ und $R+T=r^2+nt^2=1$. Stehwellenmaxima liegen $\lambda/2$ auseinander: $c=2\Delta d f$. Im Prisma gilt das Snellius-Gesetz; bei Überschreiten des Grenzwinkels am Übergang zum optisch dünneren Medium entsteht Totalreflexion.}
+{Ebene Wellen, ideal verlustfreie Grenzflächen bzw. perfekter Leiter; Detektor zeitlich gemittelt. Das Prisma ist ein geometrisches Strahlenmodell ohne Welleninterferenz.}
+
+% polarisation-em-wellen
+\Simulation{Polarisation elektromagnetischer Wellen}
+{https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/09_polarisation/simulation.html}
+{Zerlegung des elektrischen Feldes am Drahtgitter und Intensitätsänderung durch ein oder zwei Polarisationsgitter untersuchen.}
+{\item Variiere den E-Feldwinkel $\alpha$ sowie die Drahtrichtungen $\beta_1$ und optional $\beta_2$ per Eingabe oder durch Ziehen am Gitter.
+\item Wechsle Schräg-/Frontalansicht und schalte reflektierte Wellen hinzu.
+\item Verwende die Winkelvorwahlen parallel und senkrecht zu den Drähten.}
+{\item Vergleiche $\alpha-\beta_1=0^\circ$, $45^\circ$ und $90^\circ$.
+\item Analysiere Intensitätsanteile für ein Gitter und bei einem zweiten Gitter.
+\item Erkläre die Richtung der transmittierten und reflektierten Feldanteile.}
+{Die ideale Komponente parallel zu den Drähten wird reflektiert (Phasenumkehr), die senkrechte transmittiert. $T_1=\sin^2(\alpha-\beta_1)$, $R_1=\cos^2(\alpha-\beta_1)$; bei zweitem Gitter $T_2=T_1\cos^2(\beta_2-\beta_1)$. Die Anteile sind relativ zur ursprünglichen Intensität.}
+{Ideal leitendes engmaschiges Gitter; zwei aufeinanderfolgende Einzelübergänge ohne Mehrfachreflexion oder Absorption. Orthografisch projizierte stationäre Welle, keine realen Gitterabstände oder Einschaltfronten.}
+
+% rfid-nfc
+\Simulation{RFID und NFC}
+{https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/10_rfid_nfc/simulation.html}
+{Resonante magnetische Kopplung, Energieübertragung und Rückwirkung einer veränderlichen Empfängerlast als idealisierte passive Lastmodulation verstehen.}
+{\item Stelle Abstand, Spulenorientierung, Empfänger-Eigenfrequenz und Last ein.
+\item Nutze die Abstimmvorwahl auf $13{,}56\,\mathrm{MHz}$ und vergleiche Leistung sowie relative Anzeige.
+\item Aktiviere optional die Lastmodulation mit frei erfundenen Beispielbits; beobachte das modellhafte Rücksignal.}
+{\item Vergleiche die Empfängerleistung bei abgestimmtem und verstimmtem Kreis.
+\item Verändere die Orientierung bis $90^\circ$ und untersuche die Kopplung.
+\item Wähle zwei Lastzustände im Zusatzmodus und beobachte die Änderung der Quellenwirkleistung.}
+{Mit $M=k\sqrt{L_1L_2}$ ist die induzierte Spannung im komplexen Effektivwertmodell $U_\mathrm{ind}=-j\omega M I_1$. $P_\mathrm{L}=|I_2|^2R_\mathrm{L}$. Bei $90^\circ$ ist die modellhafte Kopplung null; die Laständerung bei Kopplung beeinflusst auch die Quellenleistung.}
+{Lineare stationäre Serien-LC-Kreise, illustrative Kopplungsfunktion und relative Lastanzeige. Kein reales Funkprotokoll, keine Reichweitenberechnung, keine echten Hardware- oder Nutzerdaten.}
+
+% amplituden-frequenzmodulation
+\Simulation{Amplituden- und Frequenzmodulation}
+{https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/11_modulation/simulation.html}
+{AM mit Träger, reine Produktmodulation (DSB-SC) und FM im Zeit- und Frequenzbereich vergleichen.}
+{\item Wähle die Modulationsart und variiere Nutzfrequenz, Trägerverhältnis, Modulationsgrad bzw. FM-Index.
+\item Verfolge Nutz-, Träger- und Modulationssignale sowie das Spektrum. Nutze bei FM die Beispielvorwahl und blende den unmodulierten Träger ein.
+\item Zeige das gesamte Zeitfenster oder beobachte den progressiven Kurvenaufbau.}
+{\item Vergleiche konventionelle AM und DSB-SC bei gleichem Nutzsignal; lokalisiere Träger und Seitenlinien.
+\item Vergleiche FM bei verschiedenem Index $\beta$; beobachte dichte und weite Trägerabschnitte.
+\item Erkläre, weshalb die Amplitude der FM gleich bleibt und sich die Momentanfrequenz verändert.}
+{AM: $u=\hat U_\mathrm T[1+m\cos(\omega_\mathrm Nt)]\cos(\omega_\mathrm Tt)$; DSB-SC ohne konstanten Summanden. FM: $u=\hat U_\mathrm T\cos(\omega_\mathrm Tt+\beta\sin(\omega_\mathrm Nt))$, $f_i=f_\mathrm T+\beta f_\mathrm N\cos(\omega_\mathrm Nt)$. Der Frequenzhub ist $\Delta f=\beta f_\mathrm N$; AM-Seitenlinien liegen bei $f_\mathrm T\pm f_\mathrm N$.}
+{Didaktisch kleine Frequenzen, ganzzahlige Trägerverhältnisse und kohärentes FFT-Fenster. Einseitiges lineares Spannungsspektrum, kein Kanal-/Empfängermodell.}
 
 \end{document}
 

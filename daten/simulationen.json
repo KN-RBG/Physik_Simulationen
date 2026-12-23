@@ -1503,6 +1503,226 @@
       "qr_url": "assets/qr/erzwungene-elektromagnetische-schwingungen.svg"
     },
     {
+      "id": "halbleiter-pn-uebergang",
+      "titel": "Exkurs – Halbleiter und pn-Übergang",
+      "thema": "Elektromagnetische Wellen",
+      "beschreibung": "Interaktive Diodenkennlinie mit Arbeitspunkt und Serienlast, Raumladungszone und Potenzialbarriere, Eigenleitung/Dotierung und Einweggleichrichter.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_elektromagnetische_Wellen",
+      "html_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/01_halbleiter_pn_uebergang/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "78 Browser-Prüfgruppen bestanden. Shockley-Modell mit Last; quantitative Raumladungsnäherung nur bei schwacher Vorwärtspolarisation.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/01_halbleiter_pn_uebergang/halbleiter_pn_uebergang.py",
+      "qr_url": "assets/qr/halbleiter-pn-uebergang.svg"
+    },
+    {
+      "id": "transistor-schalter-verstaerker",
+      "titel": "Exkurs – Der Transistor als Schalter und Verstärker",
+      "thema": "Elektromagnetische Wellen",
+      "beschreibung": "NPN-Transistor als Schalter und Verstärker in Emitterschaltung; statische Kennlinien, Arbeitspunkt, Phasenumkehr, Übersteuerung und schematische Lampenhelligkeit.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_elektromagnetische_Wellen",
+      "html_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/02_transistor/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "77 Browser-Prüfgruppen bestanden. Stückweise lineares NPN-Modell; Kleinsignalsteigung und tatsächliches Hubverhältnis separat.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/02_transistor/transistor.py",
+      "qr_url": "assets/qr/transistor-schalter-verstaerker.svg"
+    },
+    {
+      "id": "elektromagnetische-rueckkopplung",
+      "titel": "Elektromagnetische Schwingungen durch Rückkopplung",
+      "thema": "Elektromagnetische Wellen",
+      "beschreibung": "Idealisierte selbstangeregte LC-Schwingung: Meißnersche Rückkopplung und Dreipunktschaltung, richtige und falsche Rückführung, Energieaustausch.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_elektromagnetische_Wellen",
+      "html_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/03_rueckkopplung/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "33 Browser-Prüfgruppen bestanden. Phasenrichtige Speiseimpulse, energieabhängige Amplitudenbegrenzung; kein BJT-SPICE-Modell.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/03_rueckkopplung/rueckkopplung.py",
+      "qr_url": "assets/qr/elektromagnetische-rueckkopplung.svg"
+    },
+    {
+      "id": "schwingkreis-zum-dipol",
+      "titel": "Vom geschlossenen Schwingkreis zum Dipol",
+      "thema": "Elektromagnetische Wellen",
+      "beschreibung": "Sechs Stufen vom konzentrierten Schwingkreis zum Stabdipol; lokaler Feldwechsel und normiertes elektromagnetisches Fernfeld.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_elektromagnetische_Wellen",
+      "html_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/04_schwingkreis_dipol/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "98 Browser-Prüfgruppen bestanden. Sechs schematische Stufen; Thomson-Formel nur bei konzentrierten Stufen. Fernfeld E und B gleichphasig.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/04_schwingkreis_dipol/vom_schwingkreis_zum_dipol.py",
+      "qr_url": "assets/qr/schwingkreis-zum-dipol.svg"
+    },
+    {
+      "id": "hertzscher-dipol",
+      "titel": "Hertzscher Dipol: Ladungs- und Stromverteilung",
+      "thema": "Elektromagnetische Wellen",
+      "beschreibung": "Idealer offener Drahtresonator mit zentrumsgekoppelten Moden, Ladungs-/Stromverteilung, Nachweis an Messorten und illustrativer Teleskop-Empfänger.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_elektromagnetische_Wellen",
+      "html_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/05_hertzscher_dipol/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "58 Browser-Prüfgruppen bestanden. Dünner Drahtresonator, nicht infinitesimaler Dipol. Nachweis/Lampenmaß ausschließlich normiert.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/05_hertzscher_dipol/05_Hertzscher_Dipol.py",
+      "qr_url": "assets/qr/hertzscher-dipol.svg"
+    },
+    {
+      "id": "maxwellgleichungen",
+      "titel": "Zeitlich veränderliche Felder und Maxwellgleichungen",
+      "thema": "Elektromagnetische Wellen",
+      "beschreibung": "Vier Maxwellgleichungen anschaulich: elektrische und magnetische Gauß-Gesetze, Faraday-Induktion und Verschiebungsstrom eines Kondensators.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_elektromagnetische_Wellen",
+      "html_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/06_maxwellgleichungen/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "128 Browser-Prüfgruppen bestanden. Geschlossene Kugelmagnet-Feldlinien; Faraday- und Kondensatormodell, keine vollständige Maxwell-Feldlösung.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/06_maxwellgleichungen/maxwellgleichungen.py",
+      "qr_url": "assets/qr/maxwellgleichungen.svg"
+    },
+    {
+      "id": "em-wellenausbreitung",
+      "titel": "Ausbreitung elektromagnetischer Wellen",
+      "thema": "Elektromagnetische Wellen",
+      "beschreibung": "Ebene elektromagnetische Welle mit drehbarer 3D-Ansicht, Feld- und Energiedichten, Messort sowie Vergleich von Wellenlängen in idealen Medien.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_elektromagnetische_Wellen",
+      "html_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/07_em_wellenausbreitung/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "56 Browser-Prüfgruppen bestanden. Ideale nichtdispersive Medien; Wasserbeispiel statischer Modellwert, nie allgemeiner Frequenzwert.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/07_em_wellenausbreitung/ausbreitung.py",
+      "qr_url": "assets/qr/em-wellenausbreitung.svg"
+    },
+    {
+      "id": "mikrowellenversuche",
+      "titel": "Mikrowellenversuche: Reflexion, Transmission und Brechung",
+      "thema": "Elektromagnetische Wellen",
+      "beschreibung": "Reflexion und Transmission am Dielektrikum oder idealen Leiter; stehende Mikrowelle und virtuelle Messung; Brechung und Totalreflexion am Prisma.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_elektromagnetische_Wellen",
+      "html_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/08_mikrowellenversuche/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "32 Browser-Prüfgruppen bestanden. Ideale Fresnel-/Spiegelmodelle; Detektor zeitlich gemittelt, Strahlenmodell am Prisma.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/08_mikrowellenversuche/mikrowellenversuche.py",
+      "qr_url": "assets/qr/mikrowellenversuche.svg"
+    },
+    {
+      "id": "polarisation-em-wellen",
+      "titel": "Polarisation elektromagnetischer Wellen",
+      "thema": "Elektromagnetische Wellen",
+      "beschreibung": "Ideale Drahtgitter: Winkel, E-Feld-Zerlegung, Reflexion/Transmission, räumliche Schräg- und Frontalansicht, optional zweites Gitter.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_elektromagnetische_Wellen",
+      "html_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/09_polarisation/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "37 Browser-Prüfgruppen bestanden. Ideal leitende Gitter, zwei Einzelübergänge ohne Mehrfachreflexion.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/09_polarisation/polarisation.py",
+      "qr_url": "assets/qr/polarisation-em-wellen.svg"
+    },
+    {
+      "id": "rfid-nfc",
+      "titel": "RFID und NFC",
+      "thema": "Elektromagnetische Wellen",
+      "beschreibung": "Magnetisch gekoppelte Serien-LC-Kreise bei 13,56 MHz, Leistungsbilanz, Abstand, Orientierung, Resonanz und optionale illustrative Lastmodulation.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_elektromagnetische_Wellen",
+      "html_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/10_rfid_nfc/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "85 Browser-Prüfgruppen bestanden. Keine echte Hardwarekommunikation; Abstand/Kopplung und Beispieldaten illustrativ.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/10_rfid_nfc/rfid_nfc.py",
+      "qr_url": "assets/qr/rfid-nfc.svg"
+    },
+    {
+      "id": "amplituden-frequenzmodulation",
+      "titel": "Amplituden- und Frequenzmodulation",
+      "thema": "Elektromagnetische Wellen",
+      "beschreibung": "AM mit Träger, unterdrückter Träger (DSB-SC) und FM; Zeitdiagramme, Momentanfrequenz, Frequenzhub und einseitiges Spannungsspektrum.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_elektromagnetische_Wellen",
+      "html_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/11_modulation/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "63 Browser-Prüfgruppen bestanden. Konventionelle AM, DSB-SC und FM; kohärentes FFT-Fenster, keine Kanalsimulation.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/11_modulation/11_AM_FM.py",
+      "qr_url": "assets/qr/amplituden-frequenzmodulation.svg"
+    },
+    {
       "id": "motorkennlinie",
       "titel": "Motorkennlinie – Theorie",
       "thema": "Weitere Themen",

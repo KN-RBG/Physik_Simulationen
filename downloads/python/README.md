@@ -82,3 +82,19 @@ Die Python-Dateien werden unmittelbar aus den öffentlichen GitHub-Pages-Adresse
 - 07 [Reflexion an zwei Enden – Eigenschwingungen](https://kn-rbg.github.io/Physik_Simulationen/downloads/python/reflexion-zwei-enden/reflexion_zwei_enden.py) (Bestand)
 - 08 [Schallwellen und Eigenschwingungen von Luftsäulen](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/08_schallwellen_luftsaeulen/schallwellen_luftsaeulen.py)
 - 09 [Akustischer Dopplereffekt](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/09_dopplereffekt/09_Akustischer_Dopplereffekt.py)
+
+## Elektromagnetische Wellen: freigegebene Kapitelversionen
+
+Alle elf Python-Dateien werden unmittelbar aus den öffentlichen GitHub-Pages-Adressen des Kapitelprojekts heruntergeladen. Keine zusätzlichen Kopien im zentralen Download-Verzeichnis erforderlich.
+
+- 01 [Exkurs – Halbleiter und pn-Übergang](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/01_halbleiter_pn_uebergang/halbleiter_pn_uebergang.py)
+- 02 [Exkurs – Der Transistor als Schalter und Verstärker](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/02_transistor/transistor.py)
+- 03 [Elektromagnetische Schwingungen durch Rückkopplung](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/03_rueckkopplung/rueckkopplung.py)
+- 04 [Vom geschlossenen Schwingkreis zum Dipol](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/04_schwingkreis_dipol/vom_schwingkreis_zum_dipol.py)
+- 05 [Hertzscher Dipol: Ladungs- und Stromverteilung](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/05_hertzscher_dipol/05_Hertzscher_Dipol.py)
+- 06 [Zeitlich veränderliche Felder und Maxwellgleichungen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/06_maxwellgleichungen/maxwellgleichungen.py)
+- 07 [Ausbreitung elektromagnetischer Wellen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/07_em_wellenausbreitung/ausbreitung.py)
+- 08 [Mikrowellenversuche: Reflexion, Transmission und Brechung](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/08_mikrowellenversuche/mikrowellenversuche.py)
+- 09 [Polarisation elektromagnetischer Wellen](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/09_polarisation/polarisation.py)
+- 10 [RFID und NFC](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/10_rfid_nfc/rfid_nfc.py)
+- 11 [Amplituden- und Frequenzmodulation](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/11_modulation/11_AM_FM.py)

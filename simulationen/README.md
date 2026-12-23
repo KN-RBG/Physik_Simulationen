@@ -38,3 +38,7 @@ EM01–03 sind ebenfalls persönlich freigegeben. EM01 und EM03 werden direkt au
 ## Mechanische Wellen
 
 MW01–06, 08 und 09 werden aus den kanonischen [Kapiteldateien](https://kn-rbg.github.io/Physik_Mechanische_Wellen/) verlinkt. Die bisherigen drei Browser-Adressen für MW04–06 leiten nach Freigabe auf ihre aktualisierten Fassungen weiter (Fallback-Link vorhanden); bisherige QR-Codes und Python-Kopien bleiben unverändert. MW07 bleibt vollständig unverändert.
+
+## Elektromagnetische Wellen
+
+EW01–11 sind persönlich freigegeben und werden unmittelbar aus den kanonischen [Kapiteldateien](https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/) verlinkt. 01 und 02 sind als Exkurse gekennzeichnet; die Karten stehen in Unterrichtsreihenfolge. Alle bisherigen Browser-Adressen und QR-Codes bleiben unverändert.
