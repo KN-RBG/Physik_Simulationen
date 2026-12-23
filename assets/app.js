@@ -1,4 +1,4 @@
-const THEMEN=["Elektrisches Feld","Magnetisches Feld","Induktion","Mechanische Schwingungen","Mechanische Wellen","Elektromagnetische Schwingungen und Wellen","Interferenz","Atom- und Quantenphysik"];
+const THEMEN=["Elektrisches Feld","Magnetisches Feld","Induktion","Mechanische Schwingungen","Mechanische Wellen","Elektromagnetische Schwingungen","Elektromagnetische Wellen","Interferenz","Atom- und Quantenphysik"];
 let katalog=[];
 const el=(id)=>document.getElementById(id);
 function render(){const modus=document.querySelector('input[name=ansicht]:checked').value,stufe=el("klasse").value,gang=el("bildungsgang").value,fach=el("thema").value,q=el("suche").value.toLocaleLowerCase("de");

@@ -6,7 +6,7 @@
 Nach jeder fertiggestellten Simulation bzw. Aktualisierung einer öffentlichen Version wird der zentrale Katalog `daten/simulationen.json` unmittelbar mit den aktuellen Python- und HTML-Links abgeglichen. Der QR-Code als SVG unter `assets/qr/` muss auf die aktuelle HTML-Adresse zeigen. Die sichtbare Kachel, beide Links, QR-Anzeige und QR-Download nach Veröffentlichung prüfen. Bestehende IDs und alte Browser-URLs für Arbeitsblätter erhalten bzw. auf aktuelle Version weiterleiten. Keine Duplikate oder veralteten Kacheln. Python-Erprobungen können bis zur HTML-Veröffentlichung auf der jeweiligen Projektübersicht bleiben.
 
 
-Die Themenzuordnung folgt den eigenständigen Kapiteln Elektrisches Feld, Magnetisches Feld, Induktion, Mechanische Schwingungen und Mechanische Wellen. Kategorien im Themenfilter, in `assets/app.js` und in `daten/simulationen.json` konsistent halten.
+Die Themenzuordnung folgt den eigenständigen Kapiteln Elektrisches Feld, Magnetisches Feld, Induktion, Mechanische Schwingungen, Mechanische Wellen, Elektromagnetische Schwingungen und Elektromagnetische Wellen. Kategorien im Themenfilter, in `assets/app.js` und in `daten/simulationen.json` konsistent halten. Elektromagnetische Schwingungen und Elektromagnetische Wellen sind seit 23.12.2026 eigenständige, unabhängig auswählbare Themengebiete. „Schwingkreis und Federpendel“ ist Elektromagnetische Schwingungen zugeordnet. Unter Elektromagnetische Wellen wird bis zur ersten Veröffentlichungsfreigabe „Simulationen in Vorbereitung“ angezeigt; bestehende Adressen, Python-Downloads und QR-Codes bleiben unverändert.
 
 ## Mechanische Schwingungen (23.12.2026)
 
