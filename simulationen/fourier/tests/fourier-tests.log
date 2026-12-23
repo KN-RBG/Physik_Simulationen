@@ -1,0 +1,58 @@
+OK Standalone Offline-Start mit drei Canvas-Diagrammen 
+OK Initiale Backing-Stores entsprechen tatsächlicher CSS-Größe × DPR [{'id': 'signal-plot', 'w': 452.5, 'h': 202.28125, 'bw': 566, 'bh': 253, 'dpr': 1.25, 'a': 1.250828742980957, 'd': 1.2507338523864746, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'spectrum-plot', 'w': 452.5, 'h': 202.28125, 'bw': 566, 'bh': 253, 'dpr': 1.25, 'a': 1.250828742980957, 'd': 1.2507338523864746, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'parts-plot', 'w': 955, 'h': 268.125, 'bw': 1194, 'bh': 335, 'dpr': 1.25, 'a': 1.2502617835998535, 'd': 1.2494173049926758, 'b': 0, 'c': 0, 'e': 0, 'f': 0}]
+Vergleich abgeschlossen: Sinus 42 Zustände
+Vergleich abgeschlossen: Rechteck 42 Zustände
+Vergleich abgeschlossen: Dreieck 42 Zustände
+Vergleich abgeschlossen: Sägezahn 42 Zustände
+OK HTML-Bestand: 168 Zustände entsprechen Original, bis auf korrigierten Rechteck-Sprungwert und Rundungsrauschen 
+OK Python-Parität Signal und komplexe Fourier-Koeffizienten (1.1102230246251565e-16, 2.8352805360336153e-14)
+OK Python-Parität Rekonstruktion und RMS-Abweichung (2.0348618750696797e-13, 5.685471444128051e-14)
+OK Python-Parität aller physikalisch relevanten Harmonischen; Rundungsrauschen getrennt {'noise_selection_diffs': 30, 'noise_active_count_diffs': 20}
+OK Rechteck 11 Komponenten, deutsche Anzeige 
+OK Filter Alle deaktiviert die Grenzfrequenz 
+OK Maximal 12 Einzelkomponenten plus Summenkurve 13
+OK Plus begrenzt auf 50 
+OK Minus begrenzt auf 1 
+OK Plus erhöht um eins 
+OK Minus verringert um eins 
+OK Tiefpass und aktive Harmonische 
+OK Hochpass und aktive Harmonische 
+OK Originalsignal unabhängig ausblendbar 
+OK Summenkurve in beiden Zeitdiagrammen ausgeblendet 
+OK Einzelkomponenten unabhängig ausblendbar 
+OK Wiedereinblenden stellt beide Zeitdiagramme wieder her 
+OK Wiederholte reale Bedienung ändert Backing-Store nicht [{'id': 'signal-plot', 'w': 452.5, 'h': 202.28125, 'bw': 566, 'bh': 253, 'dpr': 1.25, 'a': 1.250828742980957, 'd': 1.2507338523864746, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'spectrum-plot', 'w': 452.5, 'h': 202.28125, 'bw': 566, 'bh': 253, 'dpr': 1.25, 'a': 1.250828742980957, 'd': 1.2507338523864746, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'parts-plot', 'w': 955, 'h': 268.125, 'bw': 1194, 'bh': 335, 'dpr': 1.25, 'a': 1.2502617835998535, 'd': 1.2494173049926758, 'b': 0, 'c': 0, 'e': 0, 'f': 0}]
+OK DPR 1, 1362×696: 24 Redraws idempotent [(453, 202), (453, 202), (955, 268)]
+OK DPR 1, 1362×696: kein horizontaler Überlauf und alle drei Diagramme lesbar 
+OK DPR 1.25, 1362×696: 24 Redraws idempotent [(566, 253), (566, 253), (1194, 335)]
+OK DPR 1.25, 1362×696: kein horizontaler Überlauf und alle drei Diagramme lesbar 
+OK DPR 1.5, 1362×696: 24 Redraws idempotent [(679, 303), (679, 303), (1433, 402)]
+OK DPR 1.5, 1362×696: kein horizontaler Überlauf und alle drei Diagramme lesbar 
+OK DPR 2, 1362×696: 24 Redraws idempotent [(905, 405), (905, 405), (1910, 536)]
+OK DPR 2, 1362×696: kein horizontaler Überlauf und alle drei Diagramme lesbar 
+OK DPR 2.5, 1362×696: 24 Redraws idempotent [(1131, 506), (1131, 506), (2388, 670)]
+OK DPR 2.5, 1362×696: kein horizontaler Überlauf und alle drei Diagramme lesbar 
+OK DPR 3, 1362×696: 24 Redraws idempotent [(1131, 506), (1131, 506), (2388, 670)]
+OK DPR 3, 1362×696: kein horizontaler Überlauf und alle drei Diagramme lesbar 
+OK DPR 1.25, 1000×690: 24 Redraws idempotent [(553, 247), (553, 247), (1168, 328)]
+OK DPR 1.25, 1000×690: kein horizontaler Überlauf und alle drei Diagramme lesbar 
+OK DPR 1.5, 1920×1080: 24 Redraws idempotent [(782, 350), (782, 350), (1640, 460)]
+OK DPR 1.5, 1920×1080: kein horizontaler Überlauf und alle drei Diagramme lesbar 
+OK DPR 3, 390×844: 24 Redraws idempotent [(862, 475), (862, 475), (862, 475)]
+OK DPR 3, 390×844: kein horizontaler Überlauf und alle drei Diagramme lesbar 
+OK Live-Resize auf 1000×690 ohne Benutzeraktion [(553, 247), (553, 247), (1168, 328)]
+OK Live-Resize auf 390×844 ohne Benutzeraktion [(431, 238), (431, 238), (431, 238)]
+OK Live-Resize auf 1920×1080 ohne Benutzeraktion [(652, 291), (652, 291), (1366, 384)]
+OK Live-Resize auf 1362×696 ohne Benutzeraktion [(566, 253), (566, 253), (1194, 335)]
+OK Live-DPR-Wechsel auf 1.5 ohne Reglerbewegung [{'id': 'signal-plot', 'w': 452.5, 'h': 202.28125, 'bw': 679, 'bh': 303, 'dpr': 1.5, 'a': 1.5005525350570679, 'd': 1.497914433479309, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'spectrum-plot', 'w': 452.5, 'h': 202.28125, 'bw': 679, 'bh': 303, 'dpr': 1.5, 'a': 1.5005525350570679, 'd': 1.497914433479309, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'parts-plot', 'w': 955, 'h': 268.125, 'bw': 1433, 'bh': 402, 'dpr': 1.5, 'a': 1.500523567199707, 'd': 1.4993007183074951, 'b': 0, 'c': 0, 'e': 0, 'f': 0}]
+OK Live-DPR-Wechsel auf 2 ohne Reglerbewegung [{'id': 'signal-plot', 'w': 452.5, 'h': 202.28125, 'bw': 905, 'bh': 405, 'dpr': 2, 'a': 2, 'd': 2.0021629333496094, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'spectrum-plot', 'w': 452.5, 'h': 202.28125, 'bw': 905, 'bh': 405, 'dpr': 2, 'a': 2, 'd': 2.0021629333496094, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'parts-plot', 'w': 955, 'h': 268.125, 'bw': 1910, 'bh': 536, 'dpr': 2, 'a': 2, 'd': 1.9990675449371338, 'b': 0, 'c': 0, 'e': 0, 'f': 0}]
+OK Live-DPR-Wechsel auf 1.25 ohne Reglerbewegung [{'id': 'signal-plot', 'w': 452.5, 'h': 202.28125, 'bw': 566, 'bh': 253, 'dpr': 1.25, 'a': 1.250828742980957, 'd': 1.2507338523864746, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'spectrum-plot', 'w': 452.5, 'h': 202.28125, 'bw': 566, 'bh': 253, 'dpr': 1.25, 'a': 1.250828742980957, 'd': 1.2507338523864746, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'parts-plot', 'w': 955, 'h': 268.125, 'bw': 1194, 'bh': 335, 'dpr': 1.25, 'a': 1.2502617835998535, 'd': 1.2494173049926758, 'b': 0, 'c': 0, 'e': 0, 'f': 0}]
+OK CSS-Zoom 1.25: CSS-Abmessungen neu berücksichtigt [(396, 238), (396, 238), (854, 240)]
+OK CSS-Zoom 1.5: CSS-Abmessungen neu berücksichtigt [(339, 285), (339, 285), (753, 285)]
+OK CSS-Zoom 1.0: CSS-Abmessungen neu berücksichtigt [(453, 202), (453, 202), (955, 268)]
+OK Relativer Python-Download in lokalem HTTP-Spiegel unverändert und bytegleich 
+OK Portal-Rücklink und kein HTML-Epizykel-Angebot 
+OK Standalone Offline-Test: keine externen Ressourcen [['fixed', 'file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html'], ['1362x696-1', 'file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html'], ['1362x696-1.25', 'file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html'], ['1362x696-1.5', 'file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html']]
+OK Keine JavaScript-Fehler im korrigierten Browserlauf []
+OK Keine Browser-Konsolenwarnung im korrigierten Browserlauf []
+FINAL 53 / 53

@@ -1,0 +1,326 @@
+{
+  "passed": 53,
+  "total": 53,
+  "numeric_cases": 168,
+  "max_signal_error": 1.1102230246251565e-16,
+  "max_coeff_error": 2.8352805360336153e-14,
+  "max_recon_error": 2.0348618750696797e-13,
+  "max_rms_error": 5.685471444128051e-14,
+  "noise_selection_diffs": 30,
+  "noise_active_count_diffs": 20,
+  "original_backing_growth": [],
+  "fixed_sha256": "b2f2ac40510f46fd2c108ad4821d756200f4061c45111ad02a6115e759a6e60d",
+  "original_html_sha256": "1570d9c3d096161a8e1115aff43a38b243d618b3bccc94f0a3010a4762fabf49",
+  "python_sha256": "0064399cdf786d3013e76f4a52887ffd3ecbd5b103da819c4cd6c01148c7b6e7",
+  "results": [
+    {
+      "name": "Standalone Offline-Start mit drei Canvas-Diagrammen",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Initiale Backing-Stores entsprechen tatsächlicher CSS-Größe × DPR",
+      "passed": true,
+      "detail": "[{'id': 'signal-plot', 'w': 452.5, 'h': 202.28125, 'bw': 566, 'bh': 253, 'dpr': 1.25, 'a': 1.250828742980957, 'd': 1.2507338523864746, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'spectrum-plot', 'w': 452.5, 'h': 202.28125, 'bw': 566, 'bh': 253, 'dpr': 1.25, 'a': 1.250828742980957, 'd': 1.2507338523864746, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'parts-plot', 'w': 955, 'h': 268.125, 'bw': 1194, 'bh': 335, 'dpr': 1.25, 'a': 1.2502617835998535, 'd': 1.2494173049926758, 'b': 0, 'c': 0, 'e': 0, 'f': 0}]"
+    },
+    {
+      "name": "HTML-Bestand: 168 Zustände entsprechen Original, bis auf korrigierten Rechteck-Sprungwert und Rundungsrauschen",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Python-Parität Signal und komplexe Fourier-Koeffizienten",
+      "passed": true,
+      "detail": "(1.1102230246251565e-16, 2.8352805360336153e-14)"
+    },
+    {
+      "name": "Python-Parität Rekonstruktion und RMS-Abweichung",
+      "passed": true,
+      "detail": "(2.0348618750696797e-13, 5.685471444128051e-14)"
+    },
+    {
+      "name": "Python-Parität aller physikalisch relevanten Harmonischen; Rundungsrauschen getrennt",
+      "passed": true,
+      "detail": "{'noise_selection_diffs': 30, 'noise_active_count_diffs': 20}"
+    },
+    {
+      "name": "Rechteck 11 Komponenten, deutsche Anzeige",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Filter Alle deaktiviert die Grenzfrequenz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Maximal 12 Einzelkomponenten plus Summenkurve",
+      "passed": true,
+      "detail": "13"
+    },
+    {
+      "name": "Plus begrenzt auf 50",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Minus begrenzt auf 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Plus erhöht um eins",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Minus verringert um eins",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Tiefpass und aktive Harmonische",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Hochpass und aktive Harmonische",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Originalsignal unabhängig ausblendbar",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Summenkurve in beiden Zeitdiagrammen ausgeblendet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Einzelkomponenten unabhängig ausblendbar",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Wiedereinblenden stellt beide Zeitdiagramme wieder her",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Wiederholte reale Bedienung ändert Backing-Store nicht",
+      "passed": true,
+      "detail": "[{'id': 'signal-plot', 'w': 452.5, 'h': 202.28125, 'bw': 566, 'bh': 253, 'dpr': 1.25, 'a': 1.250828742980957, 'd': 1.2507338523864746, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'spectrum-plot', 'w': 452.5, 'h': 202.28125, 'bw': 566, 'bh': 253, 'dpr': 1.25, 'a': 1.250828742980957, 'd': 1.2507338523864746, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'parts-plot', 'w': 955, 'h': 268.125, 'bw': 1194, 'bh': 335, 'dpr': 1.25, 'a': 1.2502617835998535, 'd': 1.2494173049926758, 'b': 0, 'c': 0, 'e': 0, 'f': 0}]"
+    },
+    {
+      "name": "DPR 1, 1362×696: 24 Redraws idempotent",
+      "passed": true,
+      "detail": "[(453, 202), (453, 202), (955, 268)]"
+    },
+    {
+      "name": "DPR 1, 1362×696: kein horizontaler Überlauf und alle drei Diagramme lesbar",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DPR 1.25, 1362×696: 24 Redraws idempotent",
+      "passed": true,
+      "detail": "[(566, 253), (566, 253), (1194, 335)]"
+    },
+    {
+      "name": "DPR 1.25, 1362×696: kein horizontaler Überlauf und alle drei Diagramme lesbar",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DPR 1.5, 1362×696: 24 Redraws idempotent",
+      "passed": true,
+      "detail": "[(679, 303), (679, 303), (1433, 402)]"
+    },
+    {
+      "name": "DPR 1.5, 1362×696: kein horizontaler Überlauf und alle drei Diagramme lesbar",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DPR 2, 1362×696: 24 Redraws idempotent",
+      "passed": true,
+      "detail": "[(905, 405), (905, 405), (1910, 536)]"
+    },
+    {
+      "name": "DPR 2, 1362×696: kein horizontaler Überlauf und alle drei Diagramme lesbar",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DPR 2.5, 1362×696: 24 Redraws idempotent",
+      "passed": true,
+      "detail": "[(1131, 506), (1131, 506), (2388, 670)]"
+    },
+    {
+      "name": "DPR 2.5, 1362×696: kein horizontaler Überlauf und alle drei Diagramme lesbar",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DPR 3, 1362×696: 24 Redraws idempotent",
+      "passed": true,
+      "detail": "[(1131, 506), (1131, 506), (2388, 670)]"
+    },
+    {
+      "name": "DPR 3, 1362×696: kein horizontaler Überlauf und alle drei Diagramme lesbar",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DPR 1.25, 1000×690: 24 Redraws idempotent",
+      "passed": true,
+      "detail": "[(553, 247), (553, 247), (1168, 328)]"
+    },
+    {
+      "name": "DPR 1.25, 1000×690: kein horizontaler Überlauf und alle drei Diagramme lesbar",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DPR 1.5, 1920×1080: 24 Redraws idempotent",
+      "passed": true,
+      "detail": "[(782, 350), (782, 350), (1640, 460)]"
+    },
+    {
+      "name": "DPR 1.5, 1920×1080: kein horizontaler Überlauf und alle drei Diagramme lesbar",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DPR 3, 390×844: 24 Redraws idempotent",
+      "passed": true,
+      "detail": "[(862, 475), (862, 475), (862, 475)]"
+    },
+    {
+      "name": "DPR 3, 390×844: kein horizontaler Überlauf und alle drei Diagramme lesbar",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Live-Resize auf 1000×690 ohne Benutzeraktion",
+      "passed": true,
+      "detail": "[(553, 247), (553, 247), (1168, 328)]"
+    },
+    {
+      "name": "Live-Resize auf 390×844 ohne Benutzeraktion",
+      "passed": true,
+      "detail": "[(431, 238), (431, 238), (431, 238)]"
+    },
+    {
+      "name": "Live-Resize auf 1920×1080 ohne Benutzeraktion",
+      "passed": true,
+      "detail": "[(652, 291), (652, 291), (1366, 384)]"
+    },
+    {
+      "name": "Live-Resize auf 1362×696 ohne Benutzeraktion",
+      "passed": true,
+      "detail": "[(566, 253), (566, 253), (1194, 335)]"
+    },
+    {
+      "name": "Live-DPR-Wechsel auf 1.5 ohne Reglerbewegung",
+      "passed": true,
+      "detail": "[{'id': 'signal-plot', 'w': 452.5, 'h': 202.28125, 'bw': 679, 'bh': 303, 'dpr': 1.5, 'a': 1.5005525350570679, 'd': 1.497914433479309, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'spectrum-plot', 'w': 452.5, 'h': 202.28125, 'bw': 679, 'bh': 303, 'dpr': 1.5, 'a': 1.5005525350570679, 'd': 1.497914433479309, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'parts-plot', 'w': 955, 'h': 268.125, 'bw': 1433, 'bh': 402, 'dpr': 1.5, 'a': 1.500523567199707, 'd': 1.4993007183074951, 'b': 0, 'c': 0, 'e': 0, 'f': 0}]"
+    },
+    {
+      "name": "Live-DPR-Wechsel auf 2 ohne Reglerbewegung",
+      "passed": true,
+      "detail": "[{'id': 'signal-plot', 'w': 452.5, 'h': 202.28125, 'bw': 905, 'bh': 405, 'dpr': 2, 'a': 2, 'd': 2.0021629333496094, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'spectrum-plot', 'w': 452.5, 'h': 202.28125, 'bw': 905, 'bh': 405, 'dpr': 2, 'a': 2, 'd': 2.0021629333496094, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'parts-plot', 'w': 955, 'h': 268.125, 'bw': 1910, 'bh': 536, 'dpr': 2, 'a': 2, 'd': 1.9990675449371338, 'b': 0, 'c': 0, 'e': 0, 'f': 0}]"
+    },
+    {
+      "name": "Live-DPR-Wechsel auf 1.25 ohne Reglerbewegung",
+      "passed": true,
+      "detail": "[{'id': 'signal-plot', 'w': 452.5, 'h': 202.28125, 'bw': 566, 'bh': 253, 'dpr': 1.25, 'a': 1.250828742980957, 'd': 1.2507338523864746, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'spectrum-plot', 'w': 452.5, 'h': 202.28125, 'bw': 566, 'bh': 253, 'dpr': 1.25, 'a': 1.250828742980957, 'd': 1.2507338523864746, 'b': 0, 'c': 0, 'e': 0, 'f': 0}, {'id': 'parts-plot', 'w': 955, 'h': 268.125, 'bw': 1194, 'bh': 335, 'dpr': 1.25, 'a': 1.2502617835998535, 'd': 1.2494173049926758, 'b': 0, 'c': 0, 'e': 0, 'f': 0}]"
+    },
+    {
+      "name": "CSS-Zoom 1.25: CSS-Abmessungen neu berücksichtigt",
+      "passed": true,
+      "detail": "[(396, 238), (396, 238), (854, 240)]"
+    },
+    {
+      "name": "CSS-Zoom 1.5: CSS-Abmessungen neu berücksichtigt",
+      "passed": true,
+      "detail": "[(339, 285), (339, 285), (753, 285)]"
+    },
+    {
+      "name": "CSS-Zoom 1.0: CSS-Abmessungen neu berücksichtigt",
+      "passed": true,
+      "detail": "[(453, 202), (453, 202), (955, 268)]"
+    },
+    {
+      "name": "Relativer Python-Download in lokalem HTTP-Spiegel unverändert und bytegleich",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Portal-Rücklink und kein HTML-Epizykel-Angebot",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Standalone Offline-Test: keine externen Ressourcen",
+      "passed": true,
+      "detail": "[['fixed', 'file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html'], ['1362x696-1', 'file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html'], ['1362x696-1.25', 'file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html'], ['1362x696-1.5', 'file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html']]"
+    },
+    {
+      "name": "Keine JavaScript-Fehler im korrigierten Browserlauf",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Keine Browser-Konsolenwarnung im korrigierten Browserlauf",
+      "passed": true,
+      "detail": "[]"
+    }
+  ],
+  "errors": [],
+  "console": [],
+  "requests": [
+    [
+      "fixed",
+      "file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html"
+    ],
+    [
+      "1362x696-1",
+      "file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html"
+    ],
+    [
+      "1362x696-1.25",
+      "file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html"
+    ],
+    [
+      "1362x696-1.5",
+      "file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html"
+    ],
+    [
+      "1362x696-2",
+      "file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html"
+    ],
+    [
+      "1362x696-2.5",
+      "file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html"
+    ],
+    [
+      "1362x696-3",
+      "file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html"
+    ],
+    [
+      "1000x690-1.25",
+      "file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html"
+    ],
+    [
+      "1920x1080-1.5",
+      "file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html"
+    ],
+    [
+      "390x844-3",
+      "file:///workspace/scratch/e706dc0bfea3/fourier-fix/fixed/index-test.html"
+    ]
+  ]
+}
