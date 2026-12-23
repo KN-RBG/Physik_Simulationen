@@ -51,7 +51,7 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{10mm}
 {\large Elektrisches Feld, Magnetfeld, Induktion und mechanische Schwingungen (Auswahl)}\par
 \vspace{4mm}
-Stand: 23. Dezember 2026 \ensuremath{\cdot} 51 Simulationen\par
+Stand: 23. Dezember 2026 \ensuremath{\cdot} 54 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -729,7 +729,7 @@ Vierzehn Simulationen zur elektromagnetischen Induktion, Selbstinduktion, magnet
 \clearpage
 \section{Mechanische Schwingungen (Auswahl)}
 \chapterstarttrue
-Diese Erweiterung dokumentiert die freigegebenen Simulationen 04 und 05. Die bereits veröffentlichten Simulationen 01--03 und die Fourier-Vertiefungen bleiben über das Simulationsportal erreichbar.
+Diese Erweiterung dokumentiert die freigegebenen Simulationen 04--08. Die bereits veröffentlichten Simulationen 01--03 und die Fourier-Vertiefungen bleiben über das Simulationsportal erreichbar.
 
 % bewegungsgleichungen
 \Simulation{Bewegungsgleichungen harmonischer Schwingungen}
@@ -757,6 +757,46 @@ Diese Erweiterung dokumentiert die freigegebenen Simulationen 04 und 05. Die ber
 \item Untersuche den Einfluss der Amplitude bei konstanten $m$ und $D$. Vergleiche die eigenen Messwerte mit den Theoriepunkten erst nach der Auswertung.}
 {$T_{\mathrm{mess}}=\Delta t/N$; beim idealen Federschwerependel $T=2\pi\,\sqrt{m/D}$. $T^2=4\pi^2\,m/D$; bei konstantem $D$ ist $T^2$ proportional zu $m$, bei konstantem $m$ zu $1/D$. Die Periodendauer hängt im idealen Modell nicht von $\hat{s}$ ab. Bei $m=0{,}30\,\mathrm{kg}$ und $D=12\,\mathrm{N/m}$ gilt $T\approx0{,}993\,\mathrm{s}$.}
 {Ideale lineare Feder, Punktmasse, keine Dämpfung. Die Amplitude wird so begrenzt, dass die Feder nicht gestaucht wird. Die Stoppuhr zählt physikalische Simulationszeit; Messwerte entstehen aus gesetzten Zeitmarken oder der Stoppuhr, nicht aus der Sollperiodendauer.}
+
+
+% fadenpendel
+\Simulation{Fadenpendel}
+{https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/06_fadenpendel/simulation.html}
+{Die rücktreibende Komponente der Gewichtskraft, die Ruhelage sowie den Zusammenhang zwischen Pendellänge, Masse und Periodendauer eines mathematischen Pendels untersuchen.}
+{\item Stelle Pendellänge $l$, Masse $m$ und Winkelamplitude $\hat{\varphi}$ ein. Die Winkelamplitude reicht von $0^\circ$ bis $15^\circ$. Starte und pausiere die Wiedergabe.
+\item Blende die Kräftezerlegung, bei Bedarf die Fadenspannung und die Theoriewerte ein. Beobachte die zeitabhängigen Diagramme.
+\item Miss mehrere vollständige Perioden mit der unabhängigen Stoppuhr. Gib die gezählte Schwingungszahl ein und vergleiche die daraus berechnete Periodendauer mit dem Theoriewert.}
+{\item Stelle $l=1\,\mathrm{m}$ und eine Winkelamplitude von $10^\circ$ ein. Untersuche die Kräfte in der Ruhelage und in den Umkehrpunkten.
+\item Variiere die Masse bei konstanter Länge und Amplitude. Untersuche anschlie\ss{}end den Einfluss der Pendellänge auf die Periodendauer. Überprüfe $T^2\sim l$ bei konstantem kleinen Winkel.
+\item Miss bei mehreren Winkelamplituden bis $15^\circ$. Erkläre, weshalb die Periodendauer bei kleinen Winkeln nahezu konstant bleibt.}
+{$s=l\,\varphi$ mit $\varphi$ im Bogenma\ss{}, $F_{\text{rück}}=-m\,g\,\sin\varphi$ und $\ddot\varphi=-(g/l)\,\sin\varphi$. Die Masse beeinflusst die Periodendauer nicht. Für kleine Winkel gilt näherungsweise $T\approx2\pi\,\sqrt{l/g}$; bei $l=1\,\mathrm{m}$ ergibt dies rund $2{,}01\,\mathrm{s}$. Die lokale Richtgrö\ss{}e an der Ruhelage ist $D_0=m\,g/l$.}
+{Mathematisches Pendel mit masselosem Faden, Punktmasse und ohne Reibung. Die numerische Simulation verwendet die exakte Sinus-Bewegungsgleichung, nicht eine Kleinwinkelnäherung; bei $15^\circ$ weicht die Periodendauer von der Kleinwinkelformel nur um rund $0{,}43\,\%$ ab. Bei Nullamplitude ist keine Schwingungszeit messbar.}
+
+% horizontaler-federschwinger
+\Simulation{Horizontaler Federschwinger}
+{https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/07_horizontaler_federschwinger/simulation.html}
+{Gleichgewicht und rücktreibende Kraft eines Wagens zwischen zwei Zugfedern verstehen; aus den Einzelrichtgrö\ss{}en die resultierende Richtgrö\ss{}e bestimmen.}
+{\item Stelle Masse $m$, die Richtgrö\ss{}en $D_1$ und $D_2$ sowie Amplitude $\hat{s}$ ein. Wähle als Startfunktion Sinus oder Cosinus und starte die Animation.
+\item Blende Einzelkräfte, Rückstellkraft, Kraftgesetz und Theoriewerte einzeln ein oder aus. Beobachte die Gleichgewichtslage und die Kraft-Auslenkungs-Kurven.
+\item Setze über die Zeitmarken zwei Zeitpunkte oder springe in ein Zeitdiagramm. Ermittle bei Bedarf die Periodendauer aus der Zeitdifferenz.}
+{\item Halte $m=0{,}25\,\mathrm{kg}$ fest und stelle zunächst $D_1=D_2=12\,\mathrm{N/m}$ ein. Erläutere die Einzelkräfte und die Gesamtkraft in der Ruhelage.
+\item Stelle verschiedene Richtgrö\ss{}en ein und beschreibe die Verschiebung der Ruhelage. Vergleiche bei $D_1=8\,\mathrm{N/m}$ und $D_2=16\,\mathrm{N/m}$ die Periodendauer mit dem symmetrischen Versuch.
+\item Ermittle die Steigung der resultierenden Kraft-Auslenkungs-Geraden bei verschiedenen Richtgrö\ss{}en. Überprüfe die berechnete Gesamtrichtgrö\ss{}e und Periodendauer.}
+{$F_{\mathrm{res}}=-D^*\,s$ mit $D^*=D_1+D_2$, daher $T=2\pi\,\sqrt{m/D^*}$. In der Gleichgewichtslage kompensieren sich die beiden Federkräfte. Verschiedene Anordnungen mit derselben Summe der Richtgrö\ss{}en besitzen bei gleicher Masse dieselbe Periodendauer; für $D^*=24\,\mathrm{N/m}$ und $m=0{,}25\,\mathrm{kg}$ gilt $T\approx0{,}641\,\mathrm{s}$.}
+{Idealer reibungsfreier Wagen und zwei lineare Zugfedern mit gleicher unbelasteter Länge. Die Amplitude wird so begrenzt, dass beide Federn stets gespannt bleiben. Positive Auslenkung nach rechts aus der jeweiligen Ruhelage.}
+
+% energie-harmonische-schwingungen
+\Simulation{Energie bei harmonischen Schwingungen}
+{https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/08_energie/simulation.html}
+{Die Umwandlung von potenzieller und kinetischer Energie am reibungsfreien Federschwinger nachvollziehen und Energieerhaltung sowie Energieverläufe in Zeit und Ort verstehen.}
+{\item Stelle Masse $m$, Richtgrö\ss{}e $D$ und Amplitude $\hat{s}$ ein. Starte die Wiedergabe oder stelle die Zeitmarke direkt ein.
+\item Beobachte die Energiebalken sowie die Energie-Zeit- und Energie-Ort-Diagramme. Blende potenzielle, kinetische und Gesamtenergie bei Bedarf einzeln ein oder aus.
+\item Verändere Masse, Richtgrö\ss{}e und Amplitude einzeln. Nutze Anfang bzw. Startwerte, um die Bewegung erneut zu untersuchen.}
+{\item Beschreibe die Energieverteilung im Umkehrpunkt, in der Ruhelage und bei $s=\hat{s}/2$. Überprüfe sie an den Energie-Ort-Kurven.
+\item Stelle $D=12\,\mathrm{N/m}$ und $\hat{s}=8\,\mathrm{cm}$ ein. Berechne die Gesamtenergie und vergleiche mit der Simulation. Verdopple die Amplitude bei gleichbleibender Richtgrö\ss{}e, soweit zulässig, oder halbiere sie.
+\item Vergleiche die Periodendauern der Auslenkung und der beiden Energieformen. Erkläre, weshalb die Energieformen mit der doppelten Frequenz der Auslenkung wechseln.}
+{$E_{\mathrm{pot}}=\frac12\,D\,s^2$, $E_{\mathrm{kin}}=\frac12\,m\,v^2$, $E_{\mathrm{ges}}=\frac12\,D\,\hat{s}^2=\mathrm{konstant}$. Bei $s=\hat{s}/2$ sind ein Viertel der Energie potenziell und drei Viertel kinetisch. Für die angegebenen Werte gilt $E_{\mathrm{ges}}=0{,}0384\,\mathrm{J}$. Die Energieformen haben bei $\hat{s}>0$ die Periodendauer $T_{\mathrm E}=T/2$.}
+{Ideale lineare Feder, Punktmasse, keine Reibung oder Energieverluste. Die Energie-Orts-Kurven zeigen nur den erreichbaren Auslenkungsbereich. Bei Nullamplitude verschwinden alle Energien; eine Energiefrequenz ist dann nicht beobachtbar.}
 
 \end{document}
 

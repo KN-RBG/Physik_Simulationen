@@ -44,3 +44,9 @@ Diese öffentlichen Dateien sind keine automatische Spiegelung der privaten Repo
 Die Python-Datei der Simulation 04 [Bewegungsgleichungen harmonischer Schwingungen](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/04_bewegungsgleichungen/bewegungsgleichungen.py) wird direkt aus dem öffentlichen Kapitel-Repository `Physik_Mechanische_Schwingungen` verlinkt (Pakete: numpy, matplotlib). Es ist keine zusätzliche Kopie im Download-Verzeichnis nötig.
 
 Die Python-Datei der Simulation 05 [Periodendauer und Richtgröße](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/05_periodendauer_richtgroesse/periodendauer_richtgroesse.py) wird direkt aus dem öffentlichen Kapitel-Repository `Physik_Mechanische_Schwingungen` verlinkt (Python 3 mit Tkinter, NumPy und Matplotlib). Keine zusätzliche Kopie erforderlich.
+
+Die Python-Dateien der Simulationen 06–08 werden direkt aus dem öffentlichen Kapitel-Repository `Physik_Mechanische_Schwingungen` verlinkt (Python 3 mit Tkinter, NumPy und Matplotlib):
+
+- [Fadenpendel](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/06_fadenpendel/fadenpendel.py)
+- [Horizontaler Federschwinger](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/07_horizontaler_federschwinger/horizontaler_federschwinger.py)
+- [Energie bei harmonischen Schwingungen](https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/08_energie/energie.py)

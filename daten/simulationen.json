@@ -1144,6 +1144,66 @@
       "qr_url": "assets/qr/periodendauer-richtgroesse.svg"
     },
     {
+      "id": "fadenpendel",
+      "titel": "Fadenpendel",
+      "thema": "Mechanische Schwingungen",
+      "beschreibung": "Kräfte am mathematischen Pendel und Periodendauer in Abhängigkeit von Länge und Masse. Exaktes Sinusmodell bei Winkelamplituden bis 15°, Stoppuhr und fortschreitende Diagramme.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Schwingungen",
+      "html_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/06_fadenpendel/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "45 Browser-Prüfgruppen und 18.963 numerische Vergleichszeitpunkte mit Python bestanden; keine separate Kleinwinkelnäherung.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/06_fadenpendel/fadenpendel.py",
+      "qr_url": "assets/qr/fadenpendel.svg"
+    },
+    {
+      "id": "horizontaler-federschwinger",
+      "titel": "Horizontaler Federschwinger",
+      "thema": "Mechanische Schwingungen",
+      "beschreibung": "Wagen zwischen zwei Zugfedern: Gleichgewichtslage, Einzelkräfte, Rückstellkraft und resultierende Richtgröße; Zeit- und Kraft-Auslenkungs-Diagramm.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Schwingungen",
+      "html_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/07_horizontaler_federschwinger/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "41 Browser- und 6 ergänzende Prüfgruppen sowie 340 numerische Python-Vergleichsfälle bestanden.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/07_horizontaler_federschwinger/horizontaler_federschwinger.py",
+      "qr_url": "assets/qr/horizontaler-federschwinger.svg"
+    },
+    {
+      "id": "energie-harmonische-schwingungen",
+      "titel": "Energie bei harmonischen Schwingungen",
+      "thema": "Mechanische Schwingungen",
+      "beschreibung": "Energiebalken und Energie-Zeit- sowie Energie-Ort-Diagramme beim horizontalen harmonischen Federschwinger; Energieerhaltung und doppelte Energiefrequenz.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Mechanische_Schwingungen",
+      "html_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/08_energie/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (23.12.2026)",
+      "hinweis": "53 Browser-Prüfgruppen und 423 numerische Python-Vergleichsfälle bestanden.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/08_energie/energie.py",
+      "qr_url": "assets/qr/energie-harmonische-schwingungen.svg"
+    },
+    {
       "id": "fourier",
       "titel": "Fourier-Transformation",
       "thema": "Mechanische Schwingungen",
