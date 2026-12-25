@@ -46,3 +46,7 @@ EW01–11 sind persönlich freigegeben und werden unmittelbar aus den kanonische
 ## Interferenz
 
 IF01–14 sind persönlich freigegeben und werden in Unterrichtsreihenfolge (13, 01, 02, 03, 14, 04–12) aus den kanonischen [Kapiteldateien](https://kn-rbg.github.io/Physik_Interferenz/) verlinkt. Die historische Adresse `mehrfachspalt/index.html` bleibt ein Weiterleitungsziel für alte Arbeitsblätter und QR-Codes; zugehöriger alter Python-Download bleibt unverändert. Keine doppelte Kachel.
+
+## Atom- und Quantenphysik
+
+QM01–19 sind persönlich freigegeben und werden in Unterrichtsreihenfolge aus den kanonischen [Kapiteldateien](https://kn-rbg.github.io/Physik_Atom_Quanten/) verlinkt. Alle bisherigen Browser-Adressen, Karten und QR-Codes bleiben unverändert.

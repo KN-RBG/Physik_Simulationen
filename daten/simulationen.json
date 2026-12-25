@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "stand": "2026-12-23",
+  "stand": "2026-12-25",
   "hinweis": "Bestehende Physik-Simulationen sind derzeit G8 zugeordnet. Die Kursstufe wird einheitlich als „Kursstufe JG1/JG2“ geführt, ohne Trennung nach Jahrgangsstufen. Fachfremde Projekte bleiben ausgeblendet und ohne Zuordnung.",
   "simulationen": [
     {
@@ -1981,6 +1981,386 @@
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/11_modulation/11_AM_FM.py",
       "qr_url": "assets/qr/amplituden-frequenzmodulation.svg"
+    },
+    {
+      "id": "schwarzkoerperstrahlung",
+      "titel": "Schwarzkörperstrahlung – Planck, Wien und Rayleigh-Jeans",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Schwarzkörperstrahlung in Wellenlängen- und Frequenzdarstellung; Planck, Rayleigh-Jeans, Wien, Temperaturvergleich und Stefan-Boltzmann-Gesetz.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/01_schwarzkoerperstrahlung/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "69 Browser-Prüfgruppen bestanden. Idealer schwarzer Körper; unabhängige T₁/T₂-Regler, automatische Skalierung und Vergleich.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/01_schwarzkoerperstrahlung/schwarzkoerperstrahlung.py",
+      "qr_url": "assets/qr/schwarzkoerperstrahlung.svg"
+    },
+    {
+      "id": "hallwachs",
+      "titel": "Hallwachs-Versuch",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Äußerer Photoeffekt an einer Zinkplatte: UV-Licht, Glasfilter, verschiedene Startladungen und Elektroskop; Ladungsbilanz und Zeitverlauf.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/02_hallwachs/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "90 Browser-Prüfgruppen bestanden. Modellwerte für Entladung und Kapazität; idealisierter UV-Filter; kein Geräteaufbau.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/02_hallwachs/hallwachs.py",
+      "qr_url": "assets/qr/hallwachs.svg"
+    },
+    {
+      "id": "photoeffekt",
+      "titel": "Äußerer Photoeffekt – Gegenspannung und Haltepotential",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Photoeffekt mit idealisiertem Photostrom, Gegenspannung, Haltepotential, Lichtquellen- und Filterwahl und virtueller Messreihe.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/03_photoeffekt/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "38 Browser-Prüfgruppen bestanden. Konstante Quantenausbeute, vereinfachtes Haltepotential; virtuelle Messdaten.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/03_photoeffekt/photoeffekt.py",
+      "qr_url": "assets/qr/photoeffekt.svg"
+    },
+    {
+      "id": "compton",
+      "titel": "Compton-Effekt",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Compton-Streuung an einem anfangs ruhenden Elektron; veränderbare Wellenlänge und Streuwinkel, relativistische Energie- und Impulsbilanz.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/04_compton/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "45 Browser-Prüfgruppen bestanden. Relativistische Energie- und Impulsbilanz; keine Streuquerschnitte oder realer Versuch.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/04_compton/compton.py",
+      "qr_url": "assets/qr/compton.svg"
+    },
+    {
+      "id": "elektronenbeugung",
+      "titel": "Elektronenbeugung und de-Broglie-Wellenlänge",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Elektronenbeugung an Graphit; de-Broglie-Wellenlänge, zwei Ringabstände, Kugelschirm und ebene Projektion mit virtueller Messung.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/05_elektronenbeugung/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "78 Browser-Prüfgruppen bestanden. Relativistisches/nichtrelativistisches Modell; Kugelschirm- und Ebenenprojektion.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/05_elektronenbeugung/elektronenbeugung.py",
+      "qr_url": "assets/qr/elektronenbeugung.svg"
+    },
+    {
+      "id": "quanten-doppelspalt",
+      "titel": "Doppelspaltexperiment mit Quantenobjekten",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Einzel-/Doppelspaltexperiment mit Photonen, Elektronen und klassischen Kugeln; Trefferstatistik, Wegmarkierung und normierte Wahrscheinlichkeitsdichten.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/06_quanten_doppelspalt/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "349 Browser-Prüfgruppen bestanden. Paraxiales Fraunhofer-Modell; kein festgelegter Quantenweg ohne Messung.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/06_quanten_doppelspalt/quanten_doppelspalt.py",
+      "qr_url": "assets/qr/quanten-doppelspalt.svg"
+    },
+    {
+      "id": "quantenradierer",
+      "titel": "Welcher-Weg-Information und Quantenradierer",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Michelson-Quantenradierer: Welcher-Weg-Information, einstellbare Polarisationsmarkierungen, Analysator und bedingte sowie gemeinsame Ringstatistiken.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/07_quantenradierer/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "58 Browser-Prüfgruppen bestanden. Ideale Polarisationsmarkierungen ohne Absorptionsverlust; synchronisierte Filterachsen, bedingte Kanäle.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/07_quantenradierer/quantenradierer.py",
+      "qr_url": "assets/qr/quantenradierer.svg"
+    },
+    {
+      "id": "mach-zehnder",
+      "titel": "Mach-Zehnder-Interferometer und wechselwirkungsfreie Messung",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Einphotonen-Mach-Zehnder-Interferometer mit Phasendifferenz, zwei Strahlteilern und idealem abstraktem Absorber; Dunkelport und Born-Wahrscheinlichkeiten.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/08_mach_zehnder/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "103 Browser-Prüfgruppen bestanden. Abstrakter Absorber, mögliche Amplitudenkanäle statt klassischer Flugbahnen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/08_mach_zehnder/mach_zehnder.py",
+      "qr_url": "assets/qr/mach-zehnder.svg"
+    },
+    {
+      "id": "unbestimmtheitsrelation",
+      "titel": "Orts-Impuls-Unbestimmtheitsrelation",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Orts-Impuls-Unbestimmtheit: Gauß-Wellenpaket und ideal rechteckiger Einzelspalt, Fouriertransformation, Breitenmaße und echte numerische FFT.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/09_unbestimmtheitsrelation/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "38 Browser-Prüfgruppen bestanden. Ideal scharfer Spalt hat divergierende Impuls-Standardabweichung; keine falsche endliche Δp.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/09_unbestimmtheitsrelation/unbestimmtheitsrelation.py",
+      "qr_url": "assets/qr/unbestimmtheitsrelation.svg"
+    },
+    {
+      "id": "quantenkorrelation",
+      "titel": "Korrelation, Verschränkung und Bell-Ungleichung",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Geführte klassische und quantenmechanische Korrelationsmodelle; Analysatorwinkel, Verschränkung, Bell-Test und CHSH-Ungleichung.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/10_quantenkorrelation/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "48 Browser-Prüfgruppen bestanden. Lokale und quantenmechanische Statistik, faire CHSH-Einstellungen; keine Fernsignalübertragung.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/10_quantenkorrelation/quantenkorrelation.py",
+      "qr_url": "assets/qr/quantenkorrelation.svg"
+    },
+    {
+      "id": "wasserstoffspektrum",
+      "titel": "Wasserstoff-Linienspektren und Bohrs Atommodell",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Wasserstoff-Linienspektren, Bohrsches Atommodell, Energieniveaus, Absorption, Emission und Anregung durch Stöße.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/11_wasserstoffspektrum/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "758 Browser-Prüfgruppen bestanden. Historisches Bohr-Modell und Vakuumwellenlängen; keine realen Linienintensitäten.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/11_wasserstoffspektrum/wasserstoffspektrum.py",
+      "qr_url": "assets/qr/wasserstoffspektrum.svg"
+    },
+    {
+      "id": "franck-hertz",
+      "titel": "Franck-Hertz-Versuch",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Franck-Hertz-Versuch im didaktischen Stoßmodell; steigende Kennlinien, 4,9-V-Abstände, virtuelle Messung und Vakuumvergleich.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/12_franck_hertz/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "1043 Browser-Prüfgruppen bestanden. Qualitatives Stoßmodell mit ansteigenden Stromminima; keine kalibrierte Hg-Messkurve.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/12_franck_hertz/franck_hertz.py",
+      "qr_url": "assets/qr/franck-hertz.svg"
+    },
+    {
+      "id": "potentialtopf",
+      "titel": "Unendlich hoher Potentialtopf und Eigenfunktionen",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Unendlich hoher Potentialtopf: diskrete Eigenwerte, normierte Wellenfunktionen, Intervallwahrscheinlichkeit und Superpositionsdynamik.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/13_potentialtopf/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "99 Browser-Prüfgruppen bestanden. Eigenwertdurchlauf, optionale Zeitentwicklung und Imaginärteil; exakte Eigenfunktionen.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/13_potentialtopf/potentialtopf.py",
+      "qr_url": "assets/qr/potentialtopf.svg"
+    },
+    {
+      "id": "wasserstoff-schroedinger",
+      "titel": "Numerische Schrödinger-Lösung – Wasserstoff",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Numerische Lösung der radialen Schrödinger-Gleichung für wasserstoffähnliche Systeme; Eigenwertsuche, Wellenfunktionen und Gitterkonvergenz.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/14_wasserstoff_schroedinger/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "91 Browser-Prüfgruppen bestanden. Differenzengitter mit dokumentierter Annäherung; kein analytischer Ersatz für numerische Lösung.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/14_wasserstoff_schroedinger/wasserstoff_schroedinger.py",
+      "qr_url": "assets/qr/wasserstoff-schroedinger.svg"
+    },
+    {
+      "id": "wasserstofforbitale",
+      "titel": "Wasserstofforbitale",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Reelle und komplexe Wasserstofforbitale in einstellbaren Schnittebenen, Aufenthaltswahrscheinlichkeit, Radialverteilung und Monte-Carlo-Treffer.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/15_wasserstofforbitale/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "100 Browser-Prüfgruppen bestanden. Normierte Orbitale ohne Bahnen, Spin oder Feinstruktur.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/15_wasserstofforbitale/wasserstofforbitale.py",
+      "qr_url": "assets/qr/wasserstofforbitale.svg"
+    },
+    {
+      "id": "elektronenkonfiguration",
+      "titel": "Elektronenkonfiguration und Übergangsregeln",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Elektronenkonfiguration neutraler Elemente bis Z = 36 (Aufbau/Hund/Pauli) und getrennt davon Übergangsregeln am Wasserstoffatom.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/16_elektronenkonfiguration/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "113 Browser-Prüfgruppen bestanden. Getrennte Element- und H-Atom-Ansicht; Cr/Cu-Ausnahmen; E1-Auswahlregeln.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/16_elektronenkonfiguration/elektronenkonfiguration.py",
+      "qr_url": "assets/qr/elektronenkonfiguration.svg"
+    },
+    {
+      "id": "laser-quantenmodell",
+      "titel": "Laser – Absorption, Emission und Besetzungsinversion",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Konzeptionelles Drei-Niveau-Lasermodell: Absorption, spontane und stimulierte Emission, zeitliche Populationen und Besetzungsinversion.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/17_laser_quantenmodell/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "426 Browser-Prüfgruppen bestanden. Dimensionsloses konzeptionelles Modell; keine Geräte-, Leistungs- oder Hardwareangaben.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/17_laser_quantenmodell/laser_quantenmodell.py",
+      "qr_url": "assets/qr/laser-quantenmodell.svg"
+    },
+    {
+      "id": "qubit-quantengatter",
+      "titel": "Qubit, Superposition und Quantengatter",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "Geführte Qubit-Beispiele: Superposition, Gemisch, Bloch-Kugel, Quantengatter, verschränkte und klassisch korrelierte Paare, Messung.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/18_qubit_quantengatter/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "1387 Browser-Prüfgruppen bestanden. Normierte Quantenzustände, ideales Mess- und Gattermodell; keine reale Hardware.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/18_qubit_quantengatter/qubit_quantengatter.py",
+      "qr_url": "assets/qr/qubit-quantengatter.svg"
+    },
+    {
+      "id": "bb84",
+      "titel": "Quantenkryptografie – BB84",
+      "thema": "Atom- und Quantenphysik",
+      "beschreibung": "BB84 als didaktisches Modell: Alice/Bob mit Basiswahl, idealisierte Polarisationsmessung, Eve, Basisabgleich, Stichprobe und QBER.",
+      "klassenstufen": [
+        "Kursstufe JG1/JG2"
+      ],
+      "bildungsgaenge": [
+        "G8"
+      ],
+      "python_url": "https://github.com/KN-RBG/Physik_Atom_Quanten",
+      "html_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/19_bb84/simulation.html",
+      "webprojekt_url": null,
+      "status": "Python und HTML persönlich freigegeben; veröffentlicht (25.12.2026)",
+      "hinweis": "111 Browser-Prüfgruppen bestanden. Lehrmodell der idealen BB84-Statistik; keine reale Kommunikation oder Sicherheitsgarantie.",
+      "python_public": true,
+      "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/19_bb84/bb84.py",
+      "qr_url": "assets/qr/bb84.svg"
     },
     {
       "id": "motorkennlinie",

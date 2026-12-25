@@ -49,9 +49,9 @@ pdftitle={Physik-Simulationen – Handbuch},pdfauthor={KN-RBG}}
 \vspace{3mm}
 {\LARGE Handbuch für Unterricht und Selbststudium}\par
 \vspace{10mm}
-{\large Elektrisches Feld, Magnetfeld, Induktion, mechanische und elektromagnetische Schwingungen und Wellen, Interferenz (Auswahl)}\par
+{\large Elektrisches Feld, Magnetfeld, Induktion, mechanische und elektromagnetische Schwingungen und Wellen, Interferenz, Atom- und Quantenphysik (Auswahl)}\par
 \vspace{4mm}
-Stand: 23. Dezember 2026 \ensuremath{\cdot} 94 Simulationen\par
+Stand: 25. Dezember 2026 \ensuremath{\cdot} 113 Simulationen\par
 \vspace{15mm}
 \textbf{Zweck des Handbuchs}\par
 Dieses fortlaufend erweiterbare Handbuch unterstützt die Vorbereitung und Durchführung von Unterricht mit den interaktiven Physik-Simulationen. Jede Simulation erhält eine Kurzanleitung, Vorschläge für Schüleraufträge, fachliche Erwartungshinweise und Angaben zu Modellgrenzen.
@@ -66,7 +66,7 @@ Bei Abhängigkeitsuntersuchungen möglichst nur eine Grö\ss{}e ändern, andere 
 \href{https://kn-rbg.github.io/Physik_Simulationen/}{Simulationsportal} \quad \ensuremath{\cdot} \quad
 \href{https://github.com/KN-RBG/Physik_Simulationen}{GitHub-Projekt}
 \clearpage
-{\small\setlength{\parskip}{0pt}\tableofcontents}
+{\fontsize{10}{10.5}\selectfont\setlength{\parskip}{0pt}\tableofcontents}
 
 \clearpage
 \section{Elektrisches Feld}
@@ -1330,6 +1330,239 @@ Elf persönlich freigegebene Simulationen in Unterrichtsreihenfolge. Die ersten 
 \item Vergleiche bei zwei idealisierten Netzebenenfamilien die Lage der dargestellten Ringe.}
 {Bragg-Bedingung $m\lambda=2d\sin\theta$ mit $m\ge1$; Streuwinkel $2\theta$. Konstruktive Überlagerung entsteht bei ganzzahligem Gangunterschied in Einheiten von $\lambda$. Zufällig orientierte Kristallite ergeben im idealisierten Modell Kegel und deren Ringprojektionen.}
 {Konzeptionelles Lehrmodell, vereinfachte Netzebenenfamilien und normierte Intensität; keine reale Kristallstruktur- oder Hardwarebestimmung.}
+
+\clearpage
+\section{Atom- und Quantenphysik}
+\chapterstarttrue
+19 persönlich freigegebene Simulationen in Unterrichtsreihenfolge (01--19). Die Nummerierung entspricht dem Kapitelprojekt.
+
+\Simulation{01 -- Schwarzkörperstrahlung -- Planck, Wien und Rayleigh-Jeans}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/01_schwarzkoerperstrahlung/simulation.html}
+{Thermische Spektren vergleichen, das Wiensche Verschiebungsgesetz und das Stefan-Boltzmann-Gesetz verstehen sowie die Grenzen klassischer Näherungen erkennen.}
+{\item Stelle zwei Temperaturen unabhängig ein. Wähle Wellenlängen- oder Frequenzdichte.
+\item Blende die Rayleigh-Jeans- und Wien-Näherungen ein; verwende lineare und logarithmische Achsen.
+\item Lies Maximalpositionen, sichtbaren Energieanteil und Gesamtausstrahlung an den Diagrammen ab.}
+{\item Verdopple $T_1$ zu $T_2$; bestimme das Verhältnis der Maximalwellenlängen und der Gesamtausstrahlungen.
+\item Vergleiche bei gleicher Temperatur die Gültigkeitsbereiche der drei Strahlungsgesetze.
+\item Wechsle zur Frequenzdichte. Erkläre, weshalb die spektralen Maximalpositionen nicht einfach durch $f=c/\lambda$ ineinander übergehen.}
+{Planck: $B_\lambda=2hc^2/[\lambda^5(\exp(hc/(\lambda k_\mathrm B T))-1)]$, $B_f=2hf^3/[c^2(\exp(hf/(k_\mathrm BT))-1)]$. $\lambda_\mathrm{max}T=b$, $M=\sigma T^4$. Bei doppeltem $T$ halbiert sich $\lambda_\mathrm{max}$, $M$ wächst auf das 16-Fache. Rayleigh-Jeans divergiert bei kurzen Wellenlängen; Dichtewechsel benötigt den Jacobi-Faktor.}
+{Idealer schwarzer Körper im thermischen Gleichgewicht; spektrale Strahldichten mit verschiedenen Bezugsintervallen. Keine Materialemissionsgrade oder zeitliche Aufheizung.}
+
+\Simulation{02 -- Hallwachs-Versuch}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/02_hallwachs/simulation.html}
+{Äußeren Photoeffekt an einer Zinkplatte und die Rolle von Lichtfrequenz, Photonenzahl und Ladungszustand deuten.}
+{\item Wähle negative, neutrale bzw. positive Startladung und stelle Wellenlänge sowie relative Photonenrate ein.
+\item Vergleiche UV- und sichtbares Licht mit bzw. ohne idealen Glasfilter.
+\item Starte die Animation; beobachte Elektroskop, Plattenpotential und Ladung.}
+{\item Vergleiche UV- und sichtbares Licht an der negativ geladenen Platte.
+\item Erhöhe bei sichtbarem Licht die Photonenrate; erkläre, warum bei zu kleiner Photonenergie keine Elektronen austreten.
+\item Untersuche bei UV-Licht die drei Anfangsladungen und beschreibe den Einfluss des Plattenpotentials.}
+{Photonenergie $E_\gamma=hf=hc/\lambda$. Austritt erfordert mindestens die Austrittsarbeit $E_\mathrm A$. Bei der zunächst negativ geladenen Platte können austretende Elektronen den Betrag der negativen Ladung vermindern; ein wachsendes positives Gegenpotential begrenzt die Abgabe. Höhere Photonenrate ersetzt keine fehlende Einzelphotonenergie.}
+{Idealisierte Platte mit Modellkapazität, relativer Photonenrate und idealem Glasfilter; Austrittsarbeit von Zn als Modellwert. Keine reale UV- oder Geräteanleitung.}
+
+\Simulation{03 -- Äußerer Photoeffekt -- Gegenspannung und Haltepotential}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/03_photoeffekt/simulation.html}
+{Einstein-Gleichung, Grenzspannung, Einfluss der Bestrahlungsstärke und Bestimmung von $h$ aus virtuellen Messwerten untersuchen.}
+{\item Wähle Fotokathode und Lichtquelle (Filter oder LED), stelle Wellenlänge, Bestrahlungsstärke, Blende und Gegenspannung ein.
+\item Nutze die Gegenspannungs- und Haltepotentialmethode und beobachte Kennlinie bzw. Potentialaufbau.
+\item Erfasse ideale Messwerte bei mehreren Frequenzen; vergleiche Fit und theoretische Gerade.}
+{\item Verändere bei fester Wellenlänge nur die Intensität und vergleiche Sättigungsstrom und Grenzspannung.
+\item Ermittle bei verschiedenen Wellenlängen $U_\mathrm{max}$ für dasselbe Material. Bestimme $h$ und die Austrittsarbeit aus dem Fit.
+\item Vergleiche langsamen und schnellen Aufbau des Haltepotentials; variiere Material und Grenzfrequenz.}
+{$E_\mathrm{kin,max}=hf-E_\mathrm A$ oberhalb der Schwelle, $eU_\mathrm{max}=E_\mathrm{kin,max}$ und $f_\mathrm{gr}=E_\mathrm A/h$. Intensität beeinflusst die Elektronenrate, nicht die maximale kinetische Energie. Fit der Energie gegen Frequenz (in passenden Einheiten): Steigung $h$, Achsenabschnitt $-E_\mathrm A$.}
+{Ideales Modell mit konstanter Quantenausbeute, vereinfachter Energieverteilung und modellhaftem Haltepotential; virtuelle Messwerte gerundet, keine reale Messreihe oder LED-Umkehrmessung.}
+
+\Simulation{04 -- Compton-Effekt}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/04_compton/simulation.html}
+{Wellenlängenänderung eines gestreuten Photons und relativistische Energie-/Impulsbilanz verstehen.}
+{\item Stelle Einfallswellenlänge und Streuwinkel ein; lies die aktuelle Winkelangabe direkt an der schematischen Abbildung ab.
+\item Vergleiche Impulspfeile, Impulsdreieck, Verschiebungskurve und kinetische Energie.
+\item Nutze Start/Pause und den Winkelscan; aktueller und Zielwinkel werden unterschieden.}
+{\item Vergleiche Streuwinkel $0^\circ$, $90^\circ$ und $180^\circ$ bei gleicher Einfallswellenlänge.
+\item Prüfe, wie sich beim Ändern der Einfallswellenlänge die Wellenlängenverschiebung und die Elektronenenergie unterscheiden.
+\item Begründe die Impulsbilanz anhand des Vektordreiecks.}
+{$\Delta\lambda=\lambda'-\lambda=(h/(m_\mathrm ec))(1-\cos\beta)\geq0$. Die maximale Verschiebung tritt bei Rückstreuung auf. $\vec p_\gamma=\vec p'_\gamma+\vec p_\mathrm e$ sowie $E_\gamma=E'_\gamma+E_\mathrm{kin,e}$ für ein zunächst ruhendes freies Elektron.}
+{Relativistische Zweikörperkinematik mit freiem ruhendem Elektron; keine Streuwahrscheinlichkeit, Bindungseffekte, Elektronenbahnen oder reale Apparatur.}
+
+\Simulation{05 -- Elektronenbeugung und de-Broglie-Wellenlänge}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/05_elektronenbeugung/simulation.html}
+{Materiewellenlänge und Bragg-Bedingung mit den Beugungsringen eines idealisierten Graphitmodells verbinden.}
+{\item Stelle die Modellbeschleunigungsspannung, Schirmgeometrie und Projektion ein; vergleiche beide Netzebenenabstände.
+\item Wähle relativistische oder nichtrelativistische Wellenlängenberechnung.
+\item Miss Radius oder Durchmesser am virtuellen Schirm per Klick bzw. Eingabe und vergleiche die Spannungsdiagramme.}
+{\item Vergleiche Ringradien bei zwei Spannungen und begründe die Tendenz anhand der de-Broglie-Wellenlänge.
+\item Ordne die beiden Ringe den Netzebenenabständen zu.
+\item Vergleiche die idealisierte ebene und gewölbte Schirmprojektion.}
+{$\lambda=h/p$, nichtrelativistisch $p=\sqrt{2m_\mathrm eeU}$, relativistisch $pc=\sqrt{(eU)^2+2m_\mathrm ec^2 eU}$. Bei $m\lambda=2d\sin\theta$ beträgt der Streuwinkel $2\theta$. Kürzere Wellenlängen führen in beiden Projektionen zu kleineren Ringradien.}
+{Konzeptionelles Lehrmodell mit zwei Graphit-Netzebenenfamilien ($213$ und $123\,\mathrm{pm}$), idealer Projektionsgeometrie und ohne reale Intensitäten, Messdaten oder Hardwareeinstellungen.}
+
+\Simulation{06 -- Doppelspaltexperiment mit Quantenobjekten}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/06_quanten_doppelspalt/simulation.html}
+{Aus einzelnen Treffern eine Wahrscheinlichkeitsverteilung erschließen und kohärente Überlagerung von klassischer Addition unterscheiden.}
+{\item Wähle klassische Kugeln, Photonen oder Elektronen und die Anzahl offener Spalte.
+\item Variiere Spaltgeometrie und Wellenlänge bzw. die Modellgröße, aktiviere die Wegmarkierung.
+\item Erzeuge einzelne Treffer, 100er-Serien oder eine laufende Stichprobe; vergleiche Theorie und Vergleichskurve.}
+{\item Beobachte zuerst wenige, dann viele Ereignisse und beschreibe die Entwicklung des Trefferbildes.
+\item Vergleiche den Doppelspalt mit und ohne Wegmarkierung bei konstanten übrigen Einstellungen.
+\item Vergleiche klassische Kugeln mit Photonen bzw. Elektronen.}
+{Einzeln lokalisierte Ereignisse ergeben statistisch ein Interferenzbild. Bei nicht unterscheidbaren Alternativen gilt $P\propto|\psi_1+\psi_2|^2$, bei vollständiger Wegmarkierung entfällt der Interferenzterm. Die Einzelspalthülle bleibt von der Spaltgeometrie bestimmt.}
+{Paraxiales Fraunhofer-Modell; Normierung im sichtbaren Schirmfenster, idealisierte Wegmarkierung und unabhängige virtuelle Ereignisse. Skizze zeigt mögliche Wege, keine beobachteten Quantenbahnen.}
+
+\Simulation{07 -- Welcher-Weg-Information und Quantenradierer}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/07_quantenradierer/simulation.html}
+{Polarisationsmarkierungen, Verlust der Sichtbarkeit und Wiedererscheinen von Teilinterferenz durch Selektion deuten.}
+{\item Wähle parallele, orthogonale oder teilweise verschiedene Polarisationsmarkierungen $P_1,P_2$.
+\item Verändere den Analysewinkel und beobachte die synchronen Filterachsen in der Michelson-Skizze.
+\item Erzeuge Treffer; vergleiche alle Treffer vor $P_3$, Durchlass und orthogonalen Kanal.}
+{\item Vergleiche bei orthogonalen Markierungen alle Treffer mit dem selektierten Kanal bei $45^\circ$.
+\item Ändere den Analysewinkel auf $135^\circ$; vergleiche die Ringbilder der komplementären Teilkanäle.
+\item Begründe, warum das unselektierte Gesamtbild trotz Interferenz in den Teilkanälen unverändert bleibt.}
+{Nicht unterscheidbare Wege können interferieren; orthogonale Markierungen machen Wege unterscheidbar. Gleich starke Wege: $V=|\langle u_1|u_2\rangle|$, $D=\sqrt{1-V^2}$, $V^2+D^2=1$. Konditionierte Teilverteilungen können komplementäre Interferenz zeigen, deren gemeinsame Summe das Gesamtbild bleibt.}
+{Ideale Markierung ohne Absorption in $P_1/P_2$, gemeinsame Trefferkohorte, gleich starke kohärente Wege und idealisierte Ringdarstellung; kein rückwirkender Einfluss, keine reale Messung.}
+
+\Simulation{08 -- Mach-Zehnder-Interferometer und wechselwirkungsfreie Messung}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/08_mach_zehnder/simulation.html}
+{Interferenz an zwei Strahlteilern und das Prinzip der wechselwirkungsfreien Messung mit einem abstrakten Absorber verstehen.}
+{\item Stelle die Dunkelport-Kalibrierung her; beobachte die Wahrscheinlichkeiten an den Ausgängen.
+\item Variiere die relative Phase, aktiviere bei Bedarf einen idealen Absorber oder entferne den zweiten Strahlteiler.
+\item Erzeuge Einzeltreffer, 100er-Serien oder kontinuierliche Treffer; vergleiche Theorie und Statistik.}
+{\item Nimm ohne Absorber die Ausgangswahrscheinlichkeiten für mehrere Phasen auf.
+\item Setze im kalibrierten Modell genau einen abstrakten Absorber ein. Vergleiche beide Ausgänge und Absorption.
+\item Erkläre, welche Information ein Klick am zuvor dunklen Ausgang liefert.}
+{Bei idealen 50:50-Strahlteilern und kalibrierter Phase ist der Dunkelport ohne Absorber leer. Mit genau einem ideal absorbierenden Marker gelten $P_A=P_B=1/4$, $P_\mathrm{abs}=1/2$. Ein B-Klick weist im kalibrierten Modell den Absorber nach, ohne Absorption dieses Photons.}
+{Kohärenter zweidimensionaler Pfadraum, ideale Strahlteiler und abstrakter Absorber; keine festgelegten Flugbahnen, reale Nachweisgeräte oder Geräteanleitung.}
+
+\Simulation{09 -- Orts-Impuls-Unbestimmtheitsrelation}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/09_unbestimmtheitsrelation/simulation.html}
+{Fourierzusammenhang von Orts- und Impulsverteilung sowie die Unbestimmtheitsrelation verstehen.}
+{\item Wähle Gaußpaket oder ideal rechteckigen Einzelspalt; verändere Breite, mittleren Impuls und beim Gaußpaket die quadratische Phase.
+\item Vergleiche Wellenfunktion, Ortsdichte und Impulsdichte; schalte die numerische FFT hinzu.
+\item Variiere die Breite per Start/Pause oder von Hand.}
+{\item Verdopple die Gaußbreite ohne quadratische Phase und vergleiche $\Delta x$, $\Delta p$ und ihr Produkt.
+\item Ändere nur die quadratische Phase und begründe, warum sich die Impulsverteilung trotz gleicher Ortsdichte ändert.
+\item Prüfe beim Rechteckspalt die Lage der ersten Nullstellen und erkläre, warum diese keine Standardabweichung darstellen.}
+{Gaußpaket: $\Delta x\Delta p=\hbar\sqrt{1+\chi^2}/2\geq\hbar/2$. Beim abrupt begrenzten Spalt gilt $\Delta x=b/\sqrt{12}$; die ersten Impulsnullstellen liegen bei $p_0\pm2\pi\hbar/b$. Die Impuls-Standardabweichung divergiert wegen der langen Ausläufer.}
+{Eindimensionale normierte Zustände, ideale Rechtecköffnung und endliches FFT-Fenster. Animation der Zustandspräparation, nicht der physikalischen Zeitentwicklung. Unbestimmtheit ist keine bloße Messstörung.}
+
+\Simulation{10 -- Korrelation, Verschränkung und Bell-Ungleichung}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/10_quantenkorrelation/simulation.html}
+{Klassische Korrelation, quantenmechanische Verschränkung und die CHSH-Bell-Ungleichung anhand virtueller Stichproben unterscheiden.}
+{\item Durchlaufe die fünf Lernschritte: unabhängige/gleiche Münzen, verschränkte Photonen, lokales Bell-Beispiel und Quanten-Bell-Modell.
+\item Wähle im Photonenmodus gleiche, $45^\circ$- und $90^\circ$-Winkeldifferenzen.
+\item Verändere Stichprobengröße und vergleiche gemeinsame Ergebnisse, lokale Marginalen und Korrelationen.}
+{\item Vergleiche unabhängige mit vorab gleichen Münzen. Zeige, dass Korrelation allein keine Verschränkung beweist.
+\item Miss die vier Bell-Korrelationen und bilde die angezeigte CHSH-Kombination.
+\item Vergleiche die Stichprobenschwankungen bei kleinen und großen Stichproben und prüfe die lokalen Einzelwahrscheinlichkeiten.}
+{Im lokal-realistischen CHSH-Modell gilt $|S|\leq2$, im ideal verschränkten Modell bei den gewählten Einstellungen $|S|=2\sqrt2$. Lokal bleibt die Einzelwahrscheinlichkeit $1/2$. Bell-Verletzung ermöglicht keine Signalübertragung mit Überlichtgeschwindigkeit.}
+{Ideale binäre Messereignisse, unabhängige gleichwahrscheinliche Einstellungen bei Bell, eine lokale Beispielstrategie und exakte Quantenwahrscheinlichkeiten; keine reale Messapparatur.}
+
+\Simulation{11 -- Wasserstoff-Linienspektren und Bohrs Atommodell}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/11_wasserstoffspektrum/simulation.html}
+{Diskrete Wasserstoffniveaus, Linienserien und Energieerhaltung bei Emission, Absorption und Stoßanregung verknüpfen.}
+{\item Wähle eines der sieben Lernbeispiele bzw. Start- und Zielniveau.
+\item Vergleiche Emission, resonante Photonenabsorption und Stoßanregung; verwende die Resonanz- bzw. Mindestenergietaste.
+\item Nutze Start/Weiter, Spektrallinien und Energiezoom zur schrittweisen Beobachtung.}
+{\item Wähle zwei Balmer-Übergänge und berechne die Wellenlängen aus der Energiedifferenz.
+\item Variiere die Photonenenergie um den Resonanzwert und vergleiche mit Stoßanregung knapp oberhalb der Mindestenergie.
+\item Erkläre die Seriengrenze als Übergangsenergie zur Ionisationsgrenze.}
+{$E_n\approx-13{,}598\,\mathrm{eV}/n^2$ (reduzierte Masse). $hf=|E_{n_i}-E_{n_f}|$, $1/\lambda=R_\mathrm H|1/n_f^2-1/n_i^2|$. Photonenabsorption ist im Modell resonant; Stoßpartner können überschüssige kinetische Energie behalten.}
+{Bohrsches Niveau-Lehrmodell mit reduzierter Masse und Vakuumwellenlängen; keine Photonlinienbreiten, Intensitäten, Feinstruktur oder realen Elektronenbahnen.}
+
+\Simulation{12 -- Franck-Hertz-Versuch}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/12_franck_hertz/simulation.html}
+{Diskrete Anregungsenergien aus einer modellierten Strom-Spannungs-Kennlinie erschließen und positive Stromminima physikalisch einordnen.}
+{\item Vergleiche Hg-Dampf und Vakuum; wähle Gegenfeld, Kontaktpotential und Breite der Startenergieverteilung.
+\item Aktiviere die Maximaabstände und beobachte die ansteigende Stromkennlinie.
+\item Verfolge die schematischen Elektronenereignisse mit Start/Pause; erfasse bei Bedarf virtuelle Messpunkte.}
+{\item Bestimme die Differenzen mehrerer aufeinanderfolgender Strommaxima der Hg-Kurve.
+\item Verändere das Gegenfeld und untersuche die Minima. Erkläre Unterschiede trotz gleicher diskreter Anregungsenergie.
+\item Vergleiche die Modellkurve ohne Hg und begründe, warum die regelmäßige Struktur verschwindet.}
+{Unelastische Anregungsstöße übertragen im Modell $4{,}9\,\mathrm{eV}$. Ein Abstand $\Delta U\approx4{,}9\,\mathrm V$ entspricht $e\Delta U\approx4{,}9\,\mathrm{eV}$. Zufällige Stoßorte und Energieverteilungen lassen auch an Minima Elektronen passieren. Wachsende Emissionshülle und Gegenfeld formen die Kennlinie.}
+{Ansteigende raumladungsähnliche Modellhülle und idealisierte stochastische Stoßwege, keine Messdaten oder kalibriertes Hg-Modell; keine vollständige Raumladungsphysik oder Bauanleitung.}
+
+\Simulation{13 -- Unendlich hoher Potentialtopf und Eigenfunktionen}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/13_potentialtopf/simulation.html}
+{Diskrete Eigenenergien, normierte Wellenfunktionen und Superpositionen in einem eindimensionalen Potentialtopf deuten.}
+{\item Wähle Topfbreite und Eigenzustand. Start durchläuft standardmäßig die diskreten Energieeigenwerte; Anfang setzt $n=1$.
+\item Aktiviere optional Imaginärteil und Zeitverlauf im Eigenzustand.
+\item Wähle eine Superposition; verändere zweiten Zustand, Gewicht und relative Phase und vergleiche Orts- und Energie-Messwahrscheinlichkeiten.}
+{\item Vergleiche Eigenfunktionen und Knoten für $n=1,2,3$.
+\item Verdopple die Topfbreite und bestimme das Verhältnis der gleichen Eigenenergien.
+\item Vergleiche die zeitabhängige Ortsdichte einer Superposition mit der zeitunabhängigen Dichte eines Eigenzustands.}
+{$\psi_n(x)=\sqrt{2/L}\sin(n\pi x/L)$, $E_n=n^2\pi^2\hbar^2/(2mL^2)$ für $0<x<L$. In einem Eigenzustand bleibt $|\psi_n|^2$ stationär; Superpositionen verschiedener Energien können zeitabhängige Interferenzterme besitzen.}
+{Ideale unendlich hohe Wände, eindimensionales Modell. Eigenwertdurchlauf ist keine physikalische Transition; keine Elektronenbahn.}
+
+\Simulation{14 -- Numerische Schrödinger-Lösung -- Wasserstoff}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/14_wasserstoff_schroedinger/simulation.html}
+{Quantisierung als Randwertproblem verstehen und numerische Eigenenergien mit dem analytischen Wasserstoffmodell vergleichen.}
+{\item Wähle Kernladungszahl, Drehimpulsquantenzahl und Hauptquantenzahl.
+\item Vergleiche Grob- und Feinwert; aktiviere bei Bedarf die Rohintegration.
+\item Übernimm numerischen Eigenwert oder Bohr-Wert; vergrößere die radiale Ansicht.}
+{\item Untersuche den Einfluss kleiner Energieänderungen auf die Übereinstimmung der beiden Integrationszweige.
+\item Vergleiche Knotenanzahl und numerischen Eigenwert mit dem analytischen Sollwert.
+\item Variiere die Kernladung und ordne die Energiedifferenzen der $Z^2$-Skalierung zu.}
+{Die radial reduzierte Funktion $u(r)=rR(r)$ erfüllt $[-\hbar^2/(2m)\,\mathrm d^2/\mathrm dr^2+\hbar^2l(l+1)/(2mr^2)-Ze^2/(4\pi\varepsilon_0r)]u=Eu$. Randbedingungen wählen diskrete Eigenwerte; radiale Knoten: $n-l-1$.}
+{Numerische Finite-Differenzen-Lösung mit endlichem Gitter und zweiseitigem Matching; feste Kernmasse, keine Feinstruktur. Normierte Eigenfunktionen nur in der Nähe eines passenden Eigenwerts.}
+
+\Simulation{15 -- Wasserstofforbitale}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/15_wasserstofforbitale/simulation.html}
+{Quantenzahlen, räumliche Zustandsstruktur, Knoten sowie radiale Wahrscheinlichkeitsdichte unterscheiden.}
+{\item Wähle zulässige $n,l,m_l$ und reelle oder komplexe Orbitalbasis.
+\item Vergleiche Dichte und Realteil in drei Schnittebenen; verändere Schnittversatz und Zoom.
+\item Wechsle zur Trefferprojektion, ändere Trefferzahl und ziehe eine neue virtuelle Stichprobe.}
+{\item Vergleiche $1s$, $2s$ und $2p$ hinsichtlich räumlicher Struktur und radialer Knoten.
+\item Untersuche die Vorzeichen eines reellen $p$-Orbitals und erkläre, weshalb sie keine elektrische Ladung sind.
+\item Vergleiche die Trefferprojektion mit der Radialverteilung und erkläre, warum kein klassischer Weg entsteht.}
+{$\psi_{nlm}=R_{nl}(r)Y_{lm}(\theta,\phi)$, $\int|\psi|^2\,\mathrm dV=1$, radiale Dichte $r^2|R(r)|^2$ und $\langle r\rangle=[3n^2-l(l+1)]a_0/2$. Reelle Orbitale sind geeignete Kombinationen der komplexen Basisfunktionen.}
+{Normierte Ein-Elektron-Zustände bis $n=4$, Schnitte und Projektionen verschieden; unabhängige Zufallsstichproben, keine Bahnen, Spin- oder Feinstruktur.}
+
+\Simulation{16 -- Elektronenkonfiguration und Übergangsregeln}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/16_elektronenkonfiguration/simulation.html}
+{Orbitalbesetzung neutraler Atome und die Auswahlregeln für elektrische Dipolübergänge im Wasserstoffatom als getrennte Modelle verstehen.}
+{\item Wähle Elemente ($Z=1$--36), ändere die Ordnungszahl und lasse mit Start die Besetzung von unten nach oben aufbauen.
+\item Vergleiche Orbital- und Schalenbesetzung; beachte die Cr/Cu-Ausnahmen.
+\item Wechsle in das separate H-Atom-Modell und wähle zulässige Anfangs- und Endquantenzahlen.}
+{\item Vergleiche die Grundzustandsbesetzung von drei neutralen Elementen und erkläre die Bedeutung von Pauli-Prinzip und Hundscher Regel.
+\item Prüfe im H-Atom erlaubte und verbotene Übergänge anhand von $\Delta l$ und $\Delta m_l$.
+\item Erkläre, warum die Wasserstoff-Energieformel nicht allgemein für Mehrelektronenatome verwendet wird.}
+{Aufbau, Pauli-Prinzip und Hundsche Regel (mit Cr/Cu-Ausnahmen). Für H gilt beim elektrischen Dipolübergang $\Delta l=\pm1$, $\Delta m_l=0,\pm1$ und unveränderter Spin.}
+{Getrennte Modelle; vereinfachte Besetzung neutraler Elemente bis Kr, E1-Regel nur für Wasserstoff, keine Energieberechnung für Mehrelektronenatome oder Übergangsraten.}
+
+\Simulation{17 -- Laser -- Absorption, Emission und Besetzungsinversion}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/17_laser_quantenmodell/simulation.html}
+{Absorption, spontane und stimulierte Emission sowie Besetzungsinversion in einem konzeptionellen Quantensystem unterscheiden.}
+{\item Vergleiche die drei schematischen Einzelvorgänge und die relative Phase der Emission.
+\item Beobachte im dimensionslosen Drei-Niveau-Lehrmodell die normierten Populationen.
+\item Vergleiche den Modellverlauf bei ein- und ausgeschalteter Pumpe.}
+{\item Ordne den drei Einzelvorgängen Anregung oder Abregung zu.
+\item Beschreibe, was im Modell unter Besetzungsinversion verstanden wird.
+\item Erkläre, weshalb stimulierte Absorption und Emission gemeinsam betrachtet werden müssen.}
+{Ein Photon trägt die Energiedifferenz $hf=\Delta E$. Stimulierte Emission erzeugt einen Beitrag mit passender Phase und Richtung; spontane Emission besitzt keine festgelegte relative Phase zum anregenden Feld. Eine Besetzungsinversion bedeutet eine höhere Population des oberen als des unteren beteiligten Niveaus.}
+{Reines dimensionsloses konzeptionelles Populationsmodell und qualitative Phasenbilder; keine reale Geräteauslegung, Ausgangsleistung, Laserparameter oder Anwendungsvorschriften.}
+
+\Simulation{18 -- Qubit, Superposition und Quantengatter}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/18_qubit_quantengatter/simulation.html}
+{Superposition, klassische Mischung, verschiedene Messbasen und unitäre Gatter anhand von Qubits vergleichen.}
+{\item Durchlaufe die sieben Lernbeispiele oder nutze freie Erkundung mit einem oder zwei Qubits.
+\item Bereite Zustände vor, wähle Gatter und beobachte die Blochkugel bzw. Messvorhersagen.
+\item Vergleiche Messstatistik identisch präparierter Kopien und explizite Projektionsmessung.}
+{\item Wähle ausgehend von $|0\rangle$ zweimal H und vergleiche die Messwahrscheinlichkeiten in X- und Z-Basis.
+\item Vergleiche eine kohärente Superposition mit einem klassischen Gemisch gleicher Z-Wahrscheinlichkeiten.
+\item Vergleiche ein Bell-Paar mit einem klassisch korrelierten Paar, insbesondere lokale und gemeinsame Zustände.}
+{$|\psi\rangle=\alpha|0\rangle+\beta|1\rangle$, $|\alpha|^2+|\beta|^2=1$. Globale Phase ändert keine Messwahrscheinlichkeit; relative Phase kann bei anderer Basis sichtbar werden. Unitäre Gatter erhalten die Norm, die Born-Regel liefert Wahrscheinlichkeiten. Ein global reiner verschränkter Zustand kann lokal gemischt sein.}
+{Ideales 1-/2-Qubit-Lehrmodell und unabhängige virtuelle Messstatistik. Katzenbeispiel rein symbolisch; keine reale Quantenhardware.}
+
+\Simulation{19 -- Quantenkryptografie -- BB84}
+{https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/19_bb84/simulation.html}
+{Basiswahl, Messung, Basisabgleich und die statistische Erkennbarkeit eines idealisierten Abfangereignisses im BB84-Lehrmodell verstehen.}
+{\item Wähle Alices Bit und beide Basen bzw. Zufallsauswahl; stelle Eves virtuellen Abfanganteil ein.
+\item Erzeuge einzelne oder viele virtuelle Photonen und vergleiche Basisabgleich, behaltene Bits und QBER.
+\item Ziehe eine Stichprobe der behaltenen Bits und beobachte die Anzeige der offengelegten Testbits.}
+{\item Vergleiche bei null Abfanganteil gleiche und unterschiedliche Basen.
+\item Untersuche, wie sich die Fehlerquote der behaltenen Bits in mehreren großen Stichproben mit zufälliger Basiswahl ändert.
+\item Erkläre, weshalb die Stichprobenfehlerquote schwankt und die verglichenen Bits als offengelegt gelten.}
+{Bei gleicher Basis ohne Abfangen stimmen die idealen Bits überein; ungleiche Basen ergeben zufällige Messwerte und werden verworfen. Im idealen Modell mit zufälligem Abfangen gilt für die behaltenen Bits $\mathrm{QBER}=p_\mathrm{Eve}/4$ im Erwartungswert ($25\,\%$ bei vollständigem Abfangen). Ohne behaltene Bits ist QBER undefiniert.}
+{Didaktische Born-Wahrscheinlichkeiten und virtuelle Stichproben. Kein echtes Kryptosystem, realer Schlüsselaustausch oder Sicherheitsnachweis; keine praktischen Sicherheitsempfehlungen.}
 
 \end{document}
 

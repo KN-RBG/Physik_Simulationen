@@ -117,3 +117,27 @@ Alle 14 aktuellen Python-Dateien werden unmittelbar aus den öffentlichen GitHub
 - 10 [Dispersion am Prisma im Vergleich zum Gitter](https://kn-rbg.github.io/Physik_Interferenz/simulationen/10_dispersion/dispersion.py)
 - 11 [Röntgenspektrum](https://kn-rbg.github.io/Physik_Interferenz/simulationen/11_roentgenspektrum/roentgenspektrum.py)
 - 12 [Bragg-Reflexion und Debye-Scherrer](https://kn-rbg.github.io/Physik_Interferenz/simulationen/12_bragg_debye_scherrer/bragg_debye_scherrer.py)
+
+## Atom- und Quantenphysik: freigegebene Kapitelversionen
+
+Alle 19 aktuellen Python-Dateien werden unmittelbar aus den öffentlichen GitHub-Pages-Adressen des Kapitelprojekts heruntergeladen. Dies vermeidet zusätzliche Kopien oder veraltete Fassungen.
+
+- 01 [Schwarzkörperstrahlung – Planck, Wien und Rayleigh-Jeans](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/01_schwarzkoerperstrahlung/schwarzkoerperstrahlung.py)
+- 02 [Hallwachs-Versuch](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/02_hallwachs/hallwachs.py)
+- 03 [Äußerer Photoeffekt – Gegenspannung und Haltepotential](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/03_photoeffekt/photoeffekt.py)
+- 04 [Compton-Effekt](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/04_compton/compton.py)
+- 05 [Elektronenbeugung und de-Broglie-Wellenlänge](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/05_elektronenbeugung/elektronenbeugung.py)
+- 06 [Doppelspaltexperiment mit Quantenobjekten](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/06_quanten_doppelspalt/quanten_doppelspalt.py)
+- 07 [Welcher-Weg-Information und Quantenradierer](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/07_quantenradierer/quantenradierer.py)
+- 08 [Mach-Zehnder-Interferometer und wechselwirkungsfreie Messung](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/08_mach_zehnder/mach_zehnder.py)
+- 09 [Orts-Impuls-Unbestimmtheitsrelation](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/09_unbestimmtheitsrelation/unbestimmtheitsrelation.py)
+- 10 [Korrelation, Verschränkung und Bell-Ungleichung](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/10_quantenkorrelation/quantenkorrelation.py)
+- 11 [Wasserstoff-Linienspektren und Bohrs Atommodell](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/11_wasserstoffspektrum/wasserstoffspektrum.py)
+- 12 [Franck-Hertz-Versuch](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/12_franck_hertz/franck_hertz.py)
+- 13 [Unendlich hoher Potentialtopf und Eigenfunktionen](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/13_potentialtopf/potentialtopf.py)
+- 14 [Numerische Schrödinger-Lösung – Wasserstoff](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/14_wasserstoff_schroedinger/wasserstoff_schroedinger.py)
+- 15 [Wasserstofforbitale](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/15_wasserstofforbitale/wasserstofforbitale.py)
+- 16 [Elektronenkonfiguration und Übergangsregeln](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/16_elektronenkonfiguration/elektronenkonfiguration.py)
+- 17 [Laser – Absorption, Emission und Besetzungsinversion](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/17_laser_quantenmodell/laser_quantenmodell.py)
+- 18 [Qubit, Superposition und Quantengatter](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/18_qubit_quantengatter/qubit_quantengatter.py)
+- 19 [Quantenkryptografie – BB84](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/19_bb84/bb84.py)
