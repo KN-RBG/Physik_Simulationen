@@ -138,3 +138,9 @@ Bei einer künftig freigegebenen Änderung der Simulation (z. B. aus Unterrichts
 ## Klassenstufenabhängige Filter (25.12.2026)
 
 Die Kursart (BF/LF) wird nur bei „Alle Klassenstufen“ oder „Kursstufe JG1/JG2“ angeboten. Bei Auswahl einer anderen Klassenstufe wird dieser Filter ausgeblendet und zurückgesetzt. Die Themengebiete werden aus den sichtbaren Katalogeinträgen der gewählten Klassenstufe abgeleitet; solange für eine Klassenstufe keine Einträge vorliegen, gibt es keine Kapitelüberschriften oder Karten. Für neu hinzugefügte Klassenstufenkapitel werden die jeweils neu zugeordneten Themen automatisch angeboten. Die bisherige Reihenfolge der Kursstufenkapitel bleibt erhalten. Alle 118 bisherigen sichtbaren Simulationen sind weiterhin ausschließlich der Kursstufe zugeordnet, und ihre Versionen, Links und QR-Codes bleiben unverändert.
+
+## Kapitelbezeichnungen und Magnetpolfarben (25.12.2026)
+
+Die Themengebiete im Filter und die Kapitelüberschriften werden mit der Klassenstufe angezeigt, z. B. „Induktion (Kursstufe)“. Der Grundwert `thema` im Katalog bleibt unverändert. Aus `thema` und `klassenstufen` entstehen eindeutige Kapitelgruppen; bei späteren Einträgen mit demselben Thema in Klasse 9 entsteht z. B. „Induktion (Klasse 9)“ als getrennte Auswahl und Überschrift. Alle neun bisherigen Kapitel bleiben in ihrer bisherigen Kursstufenreihenfolge.
+
+**V1.1 (25.12.2026):** Magnetfelder und Feldlinien, Überlagerung magnetischer Felder, Fallender Magnet durch eine Spule, Lenz'sche Regel und Maxwellgleichungen. Nordpol bleibt rot, Südpol wird einheitlich grün (#21815E), in Python und HTML. Physikalische Modelle, Feldlinien, Messwerte, Links und QR-Codes bleiben unverändert. Die fünf Simulationen sind persönlich freigegeben; 68 Modelltests, 24 Python-Darstellungsprüfungen und 84 Browserprüfungen der Testfassungen erfolgreich. Die übrigen 113 Simulationsversionen bleiben V1.0.

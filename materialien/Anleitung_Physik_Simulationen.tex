@@ -310,7 +310,7 @@ Bei Abhängigkeitsuntersuchungen möglichst nur eine Grö\ss{}e ändern, andere 
 \item Untersuche die Stromumkehr und wende die Rechte-Hand-Regel an.
 \item Vergleiche bei Schleife/Spule Innen- und Au\ss{}enfeld und den Einfluss der Windungszahl.}
 {Magnetische Feldlinien sind geschlossen; der Kompass richtet sich nach dem lokalen Gesamtfeld. Umkehr des Stroms kehrt die Feldrichtung um.}
-{Stabmagnete idealisierte Dipole; Leiter unendlich lang, Schleife und Spule im axialen Schnitt. Feldpfeile sind normiert.}
+{Stabmagnete idealisierte Dipole; Leiter unendlich lang, Schleife und Spule im axialen Schnitt. Feldpfeile sind normiert. V1.1: Nordpol rot, Südpol grün (auch Kompass).}
 
 % lorentzkraft
 \Simulation{Lorentzkraft und Dreifingerregel}
@@ -531,7 +531,7 @@ Bei Abhängigkeitsuntersuchungen möglichst nur eine Grö\ss{}e ändern, andere 
 \item Vergleiche zwei gleichgerichtete bzw. gegenläufige Leiterströme in der Mitte.
 \item Kombiniere Leiter und homogenes Feld; suche einen Neutralpunkt und begründe seine Lage.}
 {$\vec B_{\mathrm{ges}}=\sum_i\vec B_i$; bei einem Neutralpunkt kompensieren sich die Einzelfelder vektoriell.}
-{Ersatzpolmodell au\ss{}erhalb des Stabmagneten, logarithmisch komprimiertes Pfeilfeld; numerische Neutralpunktsuche möglicherweise unvollständig.}
+{Ersatzpolmodell au\ss{}erhalb des Stabmagneten, logarithmisch komprimiertes Pfeilfeld; numerische Neutralpunktsuche möglicherweise unvollständig. V1.1: Nordpol rot, Südpol grün.}
 
 \clearpage
 \section{Elektromagnetische Induktion}
@@ -590,7 +590,7 @@ Vierzehn Simulationen zur elektromagnetischen Induktion, Selbstinduktion, magnet
 \item Kehre die Magnetpolung um. Vergleiche Vorzeichen und Beträge der Spannungen.
 \item Vergleiche die gleich- und gegensinnig gewickelte Doppelspule bei gleichem Spulenabstand. Erkläre die Gesamtspannung aus den Einzelspannungen und variiere den Spulenabstand.}
 {In der Messkonvention vor der Lenz'schen Regel gilt $U_{\mathrm{ind}}=n\,\mathrm d\Phi/\mathrm dt=n v\,\mathrm d\Phi/\mathrm dz$. Beim Durchgang durch die Spulenmitte wechselt die Änderungsrate ihr Vorzeichen. Beim freien Fall ist der zweite Spannungsimpuls betragsmä\ss{}ig grö\ss{}er, bei konstanter Geschwindigkeit sind die beiden Spitzen gleich gro\ss{}. Die Einzelspannungen addieren sich mit ihrem jeweiligen Wicklungsvorzeichen.}
-{Koaxiale Bewegung eines schlanken, axial dipolmodellierten Magneten; endlich lange Spulen mit gleichmä\ss{}ig verteilten Windungen. Ideales Voltmeter, keine Selbstinduktion, mechanische Rückwirkung oder Luftreibung; Querabmessungen schematisch.}
+{Koaxiale Bewegung eines schlanken, axial dipolmodellierten Magneten; endlich lange Spulen mit gleichmä\ss{}ig verteilten Windungen. Ideales Voltmeter, keine Selbstinduktion, mechanische Rückwirkung oder Luftreibung; Querabmessungen schematisch. V1.1: Nordpol rot, Südpol grün.}
 
 
 % induktion-lenzsche-regel
@@ -604,7 +604,7 @@ Vierzehn Simulationen zur elektromagnetischen Induktion, Selbstinduktion, magnet
 \item Vergleiche zwei Widerstände. Begründe die Änderung der Stromstärke, der Bremskraft und der Energieübertragung. Kehre Feld- oder Bewegungsrichtung um.
 \item Sage für die vier Kombinationen aus Magnetpol und Bewegungsrichtung die Stromrichtung sowie Anziehung oder Absto\ss{}ung voraus. Überprüfe mit der Simulation.}
 {$U_{\mathrm{ind}}=-n\,\mathrm d\Phi/\mathrm dt$ (orientierte Umlaufspannung). Im geschlossenen rein ohmschen Kreis gilt $I_{\mathrm{ind}}=U_{\mathrm{ind}}/R$ und $F_{\mathrm{mag}}v=-RI_{\mathrm{ind}}^2$. Bei freiem Leiterstab wird kinetische Energie in Joule-Wärme umgesetzt; bei vorgegebener Geschwindigkeit liefert der äu\ss{}ere Antrieb die abgeführte Energie.}
-{Homogenes Feld beim Leiterstab, axiales Dipolmodell beim Magneten. Selbstinduktion, Reibung und mechanische Rückwirkung beim von au\ss{}en bewegten Magneten werden vernachlässigt.}
+{Homogenes Feld beim Leiterstab, axiales Dipolmodell beim Magneten. Selbstinduktion, Reibung und mechanische Rückwirkung beim von au\ss{}en bewegten Magneten werden vernachlässigt. V1.1: Nordpol rot, Südpol grün.}
 
 % induktion-wirbelstrombremse
 \Simulation{Wirbelstrombremse und Waltenhofen'sches Pendel}
@@ -1090,7 +1090,7 @@ Elf persönlich freigegebene Simulationen in Unterrichtsreihenfolge. Die ersten 
 \item Verändere den Radius der Gauß-Kugel um den Kugelmagneten; pole das Feld um und vergleiche die Halbkugelflüsse.
 \item Vergleiche im Faraday- und Kondensatormodus konstantes Feld und Sinus; wähle Konturen innen und außen.}
 {$\nabla\cdot\vec E=\rho/\varepsilon_0$, $\nabla\cdot\vec B=0$, $\nabla\times\vec E=-\partial\vec B/\partial t$, $\nabla\times\vec B=\mu_0\vec j+\mu_0\varepsilon_0\partial\vec E/\partial t$. Faraday: $E_\varphi=-\dot B_z\min(r,R)^2/(2r)$; im Kondensatorspalt $B_\varphi=\mu_0\varepsilon_0\dot E_z\min(r,R)^2/(2r)$. Bei konstantem Feld verschwindet jeweils der zeitliche Ableitungsterm.}
-{Vier idealisierte Teilmodelle, kein vollständiger Maxwell-Feldlöser. Kugelmagnet mit exakt geschlossenen Feldlinien; zeitliche Modelle quasistatisch, ohne Strahlungs- und Randfelder.}
+{Vier idealisierte Teilmodelle, kein vollständiger Maxwell-Feldlöser. Kugelmagnet mit exakt geschlossenen Feldlinien; zeitliche Modelle quasistatisch, ohne Strahlungs- und Randfelder. V1.1: N rot, S grün.}
 
 % em-wellenausbreitung
 \Simulation{Ausbreitung elektromagnetischer Wellen}
