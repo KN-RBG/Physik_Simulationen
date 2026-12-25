@@ -122,9 +122,15 @@ Alle 19 Simulationen sind persönlich freigegeben und offiziell in Unterrichtsre
 
 Der Kursartfilter ergänzt die bestehenden Filter nach Thema, Klassenstufe, Bildungsgang und Suche. Grundlage ist der [Bildungsplan Baden-Württemberg, Physik V2](https://bildungsplaene-bw.de/%2CLde/LS/BP2016BW/ALLG/GYM/PH.V2), Basisfach mit Schwerpunkt Quantenphysik (3.4) und Leistungsfach (3.6), ergänzt durch die persönlich freigegebene Schulcurriculum-Zuordnung.
 
-- BF: 74 sichtbare Angebote mit direktem oder eindeutig abgrenzbarem Bezug.
-- LF: alle 118 sichtbaren Angebote (74 gemeinsame, 20 nur LF, 24 LF-Vertiefungen des Schulcurriculums). Vertiefungen werden nicht dem BF zugeordnet und erscheinen ausschließlich im allgemeinen LF-Filter, mit besonderer Kachelkennzeichnung.
+- BF: 75 sichtbare Angebote, davon 74 mit direktem oder eindeutig abgrenzbarem Bezug zum Bildungsplan und der Hall-Effekt als zusätzliche Schulcurriculum-Zuordnung (keine BF-Pflicht des Bildungsplans).
+- LF: alle 118 sichtbaren Angebote (75 gemeinsame, 19 nur LF, 24 LF-Vertiefungen des Schulcurriculums). Vertiefungen werden nicht dem BF zugeordnet und erscheinen ausschließlich im allgemeinen LF-Filter, mit besonderer Kachelkennzeichnung.
 - In jeder Kachel steht die einfache Kennzeichnung BF, LF bzw. „LF · Vertiefung (Schulcurriculum)“. Teilbezüge und Kompetenznummern bleiben in den Katalogdaten erhalten; keine zusätzliche Filteroption für Vertiefungen.
 - Zwei weitere ungeprüfte Katalogeinträge bleiben unverändert außerhalb des sichtbaren Unterrichtskatalogs.
 
 Bei neuen veröffentlichten Simulationen das Objekt `kurszuordnung` nach didaktischer Prüfung ergänzen. IDs, HTML-/Python-URLs, QR-Codes, Themen und Unterrichtsreihenfolge bleiben erhalten. Die Kurszuordnung ist keine Änderung des Bildungsplans und keine Aussage, dass ein bestimmtes Simulationsprogramm verbindlich vorgeschrieben ist.
+
+## Versionsstände (25.12.2026)
+
+Alle 118 sichtbaren Simulationen einschließlich des Python-only-Angebots erhalten den individuellen Ausgangsstand **V1.0**. Die Versionsnummer steht in der Kachel und ist im jeweiligen Katalogeintrag in `daten/simulationen.json` als Zeichenkette `"version": "1.0"` gespeichert. Der Wert kann unabhängig für jede Simulation angepasst werden. Die derzeitige Ergänzung des Katalogs beziehungsweise der BF-/LF-Zuordnung verändert die Simulationsdateien nicht und erhöht daher keinen Versionsstand.
+
+Bei einer künftig freigegebenen Änderung der Simulation (z. B. aus Unterrichtserfahrungen) nur den betreffenden Versionsstand hochsetzen (z. B. V1.1 für eine kleinere Überarbeitung, V2.0 für eine grundlegende Überarbeitung) und Datum, Änderung und Prüfergebnisse in der zugehörigen Entwicklungsdokumentation festhalten. Die übrigen Versionen bleiben unverändert. Nicht freigegebene Entwicklungsstände behalten den Versionsstand der veröffentlichten Simulation. Ungeprüfte und ausgeblendete Projekte erhalten dadurch keine Unterrichtsfreigabe. Bestehende URLs, Downloads und QR-Codes bleiben erhalten.

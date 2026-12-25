@@ -30,7 +30,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "elektrische-feldlinien",
@@ -59,7 +60,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (1)",
         "lf_kompetenzen": "3.6.2.1 (2)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "leiter-influenz",
@@ -88,7 +90,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.2.1 (3)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "feldstaerke-kraftmessung",
@@ -117,7 +120,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (2)",
         "lf_kompetenzen": "3.6.2.1 (4)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "spannung-ueberfuehrungsarbeit",
@@ -146,7 +150,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (3, 7)",
         "lf_kompetenzen": "3.6.2.1 (9, 5, 11)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "potenzial-aequipotenzial",
@@ -175,7 +180,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.2.1 (9)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "potenziale-schaltungen",
@@ -204,7 +210,8 @@
         "lf_bezug": "Teilbezug",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.2.1 (9)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "flaechenladungsdichte",
@@ -233,7 +240,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (7)",
         "lf_kompetenzen": "3.6.2.1 (5, 6, 7)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "dielektrikum-polarisation",
@@ -262,7 +270,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (7)",
         "lf_kompetenzen": "3.6.2.1 (3, 7)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "kondensatorschaltungen",
@@ -291,7 +300,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "kondensatorenergie",
@@ -320,7 +330,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (7)",
         "lf_kompetenzen": "3.6.2.1 (7)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "kondensatorkraft-spannungswaage",
@@ -349,7 +360,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "millikan",
@@ -378,7 +390,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "coulomb-feld-kraft",
@@ -407,7 +420,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (1, 2)",
         "lf_kompetenzen": "3.6.2.1 (1, 2, 4)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "elektrische-feldueberlagerung",
@@ -436,7 +450,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (1)",
         "lf_kompetenzen": "3.6.2.1 (2)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "kondensator-rc",
@@ -465,7 +480,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (8)",
         "lf_kompetenzen": "3.6.2.1 (8)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "kapazitaet-spannungsrampe",
@@ -494,7 +510,8 @@
         "lf_bezug": "Teilbezug",
         "bf_kompetenzen": "3.4.2.1 (7)",
         "lf_kompetenzen": "3.6.2.1 (6, 8)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "magnetfelder",
@@ -523,7 +540,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (1)",
         "lf_kompetenzen": "3.6.2.2 (1)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "lorentzkraft",
@@ -552,7 +570,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (5)",
         "lf_kompetenzen": "3.6.2.2 (3)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "parallele-leiter",
@@ -581,7 +600,8 @@
         "lf_bezug": "Teilbezug",
         "bf_kompetenzen": "3.4.2.1 (1, 4)",
         "lf_kompetenzen": "3.6.2.2 (1, 2)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "kraft-stromleiter",
@@ -610,7 +630,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (4)",
         "lf_kompetenzen": "3.6.2.2 (2)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "hall-effekt",
@@ -632,14 +653,16 @@
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/05_hall_effekt/hall_effekt.py",
       "qr_url": "assets/qr/hall-effekt.svg",
       "kurszuordnung": {
-        "bf": false,
+        "bf": true,
         "lf": true,
         "lf_schulcurriculum": false,
-        "bf_bezug": null,
+        "bf_bezug": "Schulcurriculum",
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "",
-        "lf_kompetenzen": "3.6.2.2 (4)"
-      }
+        "lf_kompetenzen": "3.6.2.2 (4)",
+        "bf_schulcurriculum": true
+      },
+      "version": "1.0"
     },
     {
       "id": "lange-spule",
@@ -668,7 +691,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (9)",
         "lf_kompetenzen": "3.6.2.2 (5)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "hysterese",
@@ -697,7 +721,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "elektrisches-laengsfeld",
@@ -726,7 +751,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (3)",
         "lf_kompetenzen": "3.6.2.1 (11)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "elektrisches-querfeld",
@@ -755,7 +781,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (3)",
         "lf_kompetenzen": "3.6.2.1 (11)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "braunsche-roehre",
@@ -784,7 +811,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (3)",
         "lf_kompetenzen": "3.6.2.1 (11)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "kreis-schraubenbahnen",
@@ -813,7 +841,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (6)",
         "lf_kompetenzen": "3.6.2.2 (6)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "fadenstrahlrohr",
@@ -842,7 +871,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (6)",
         "lf_kompetenzen": "3.6.2.2 (6)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "magnetische-flasche",
@@ -871,7 +901,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "wien-filter",
@@ -900,7 +931,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.2.2 (7)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "massenspektrometer",
@@ -929,7 +961,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.2.2 (7)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "zyklotron",
@@ -958,7 +991,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "experimentierbaukasten",
@@ -987,7 +1021,8 @@
         "lf_bezug": "Teilbezug",
         "bf_kompetenzen": "3.4.2.1 (3, 6)",
         "lf_kompetenzen": "3.6.2.1 (11); 3.6.2.2 (6, 7)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "feldueberlagerung",
@@ -1016,7 +1051,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (1)",
         "lf_kompetenzen": "3.6.2.2 (1)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "induktion-leiterbewegung",
@@ -1045,7 +1081,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.2 (1, 2)",
         "lf_kompetenzen": "3.6.2.3 (1, 2)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "induktion-flussdichteaenderung",
@@ -1074,7 +1111,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.2 (2)",
         "lf_kompetenzen": "3.6.2.3 (2)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "induktion-magnetischer-fluss",
@@ -1103,7 +1141,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.2 (2)",
         "lf_kompetenzen": "3.6.2.3 (2)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "induktion-fallender-magnet",
@@ -1132,7 +1171,8 @@
         "lf_bezug": "Teilbezug",
         "bf_kompetenzen": "3.4.2.2 (2)",
         "lf_kompetenzen": "3.6.2.3 (2)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "induktion-lenzsche-regel",
@@ -1161,7 +1201,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.2 (2)",
         "lf_kompetenzen": "3.6.2.3 (2)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "induktion-wirbelstrombremse",
@@ -1190,7 +1231,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.2 (4)",
         "lf_kompetenzen": "3.6.2.3 (7)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "induktion-selbstinduktion",
@@ -1219,7 +1261,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.2 (3)",
         "lf_kompetenzen": "3.6.2.3 (4)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "induktion-induktivitaet",
@@ -1248,7 +1291,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.2 (3)",
         "lf_kompetenzen": "3.6.2.3 (5)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "induktion-energie-magnetfeld",
@@ -1277,7 +1321,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.1 (9)",
         "lf_kompetenzen": "3.6.2.3 (5)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "induktion-wechselspannung",
@@ -1306,7 +1351,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.2.2 (4)",
         "lf_kompetenzen": "3.6.2.3 (3)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "induktion-effektivwerte",
@@ -1335,7 +1381,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "induktion-wechselstromwiderstaende",
@@ -1364,7 +1411,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "induktion-rlc-reihenschaltung",
@@ -1393,7 +1441,8 @@
         "lf_bezug": "Teilbezug",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.3 (10)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "induktion-sperrkreis",
@@ -1422,7 +1471,8 @@
         "lf_bezug": "Teilbezug",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.3 (10)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "wandernde-stoerung",
@@ -1451,7 +1501,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.4 (1, 2)",
         "lf_kompetenzen": "3.6.4 (1, 2, 3)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "harmonische-wellen",
@@ -1480,7 +1531,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.4 (1)",
         "lf_kompetenzen": "3.6.4 (1, 4)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "gegenlaeufige-einzelstoerungen",
@@ -1509,7 +1561,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.4 (2)",
         "lf_kompetenzen": "3.6.4 (3)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "gleichlaufende-wellen",
@@ -1538,7 +1591,8 @@
         "lf_bezug": "Teilbezug",
         "bf_kompetenzen": "3.4.4 (2)",
         "lf_kompetenzen": "3.6.4 (3, 4)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "wellenueberlagerung",
@@ -1567,7 +1621,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.4 (3)",
         "lf_kompetenzen": "3.6.4 (5)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "reflexion-wellenende",
@@ -1596,7 +1651,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.4 (3)",
         "lf_kompetenzen": "3.6.4 (5)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "reflexion-zwei-enden",
@@ -1625,7 +1681,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.4 (3)",
         "lf_kompetenzen": "3.6.4 (5)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "schallwellen-luftsaeulen",
@@ -1654,7 +1711,8 @@
         "lf_bezug": "Teilbezug",
         "bf_kompetenzen": "3.4.4 (1, 3)",
         "lf_kompetenzen": "3.6.4 (2, 5)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "akustischer-dopplereffekt",
@@ -1683,7 +1741,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "gangunterschied",
@@ -1712,7 +1771,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.4 (4)",
         "lf_kompetenzen": "3.6.4 (6)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "interferenz-im-raum",
@@ -1741,7 +1801,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.4 (4)",
         "lf_kompetenzen": "3.6.4 (6)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "huygens-beugung",
@@ -1770,7 +1831,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.4 (5)",
         "lf_kompetenzen": "3.6.4 (7); 3.6.5 (3)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "mehrfachspalt",
@@ -1799,7 +1861,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.5 (3, 4)",
         "lf_kompetenzen": "3.6.5 (3, 5, 6)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "doppelspalt-einhuellende",
@@ -1828,7 +1891,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.5 (3)",
         "lf_kompetenzen": "3.6.5 (5, 6)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "gitterspektren",
@@ -1857,7 +1921,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.5 (3, 4, 5)",
         "lf_kompetenzen": "3.6.5 (3, 5, 6)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "michelson-interferometer",
@@ -1886,7 +1951,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.5 (4)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "cornu-fermat",
@@ -1915,7 +1981,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "kohaerenz-des-lichts",
@@ -1944,7 +2011,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.5 (1)",
         "lf_kompetenzen": "3.6.5 (1)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "duenne-schichten",
@@ -1973,7 +2041,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.5 (7)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "lichtpolarisation",
@@ -2002,7 +2071,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.4 (1)",
         "lf_kompetenzen": "3.6.4 (1)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "dispersion-prisma-gitter",
@@ -2031,7 +2101,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.5 (2, 5)",
         "lf_kompetenzen": "3.6.5 (2, 5)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "roentgenspektrum",
@@ -2060,7 +2131,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.6 (11)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "bragg-debye-scherrer",
@@ -2089,7 +2161,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "federschwerependel",
@@ -2118,7 +2191,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.3 (1, 3, 4)",
         "lf_kompetenzen": "3.6.3 (1, 4, 5)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "sinus-geogebra",
@@ -2147,7 +2221,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.3 (2)",
         "lf_kompetenzen": "3.6.3 (2)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "zeigerdiagramm",
@@ -2176,7 +2251,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.3 (2)",
         "lf_kompetenzen": "3.6.3 (2)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "bewegungsgleichungen",
@@ -2205,7 +2281,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.3 (2)",
         "lf_kompetenzen": "3.6.3 (2, 5)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "periodendauer-richtgroesse",
@@ -2234,7 +2311,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.3 (4)",
         "lf_kompetenzen": "3.6.3 (5)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "fadenpendel",
@@ -2263,7 +2341,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.3 (1, 2, 3)",
         "lf_kompetenzen": "3.6.3 (6)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "horizontaler-federschwinger",
@@ -2292,7 +2371,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.3 (3, 4)",
         "lf_kompetenzen": "3.6.3 (4, 5)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "energie-harmonische-schwingungen",
@@ -2321,7 +2401,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.3 (4)",
         "lf_kompetenzen": "3.6.3 (5, 9)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "gedaempfte-schwingungen",
@@ -2350,7 +2431,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.3 (1, 3)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "erzwungene-schwingungen",
@@ -2379,7 +2461,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.3 (10)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "fourier",
@@ -2408,7 +2491,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "fourier-epizykel",
@@ -2436,7 +2520,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "freier-elektromagnetischer-schwingkreis",
@@ -2465,7 +2550,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.3 (5)",
         "lf_kompetenzen": "3.6.3 (7, 8)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "schwingkreis-vergleich",
@@ -2494,7 +2580,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.3 (6)",
         "lf_kompetenzen": "3.6.3 (9)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "gedaempfter-elektromagnetischer-schwingkreis",
@@ -2523,7 +2610,8 @@
         "lf_bezug": "Teilbezug",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.3 (3, 7)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "erzwungene-elektromagnetische-schwingungen",
@@ -2552,7 +2640,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.3 (10)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "halbleiter-pn-uebergang",
@@ -2581,7 +2670,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "transistor-schalter-verstaerker",
@@ -2610,7 +2700,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "elektromagnetische-rueckkopplung",
@@ -2639,7 +2730,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "schwingkreis-zum-dipol",
@@ -2668,7 +2760,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.4 (9)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "hertzscher-dipol",
@@ -2697,7 +2790,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.4 (9)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "maxwellgleichungen",
@@ -2726,7 +2820,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.2.3 (6)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "em-wellenausbreitung",
@@ -2755,7 +2850,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.4 (1, 2); 3.4.5 (1)",
         "lf_kompetenzen": "3.6.4 (1, 3); 3.6.5 (1)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "mikrowellenversuche",
@@ -2784,7 +2880,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.4 (2, 3, 5)",
         "lf_kompetenzen": "3.6.4 (3, 5, 7)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "polarisation-em-wellen",
@@ -2813,7 +2910,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.4 (1)",
         "lf_kompetenzen": "3.6.4 (1)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "rfid-nfc",
@@ -2842,7 +2940,8 @@
         "lf_bezug": "Teilbezug",
         "bf_kompetenzen": "3.4.2.2 (4)",
         "lf_kompetenzen": "3.6.2.3 (3); 3.6.3 (10)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "amplituden-frequenzmodulation",
@@ -2871,7 +2970,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "schwarzkoerperstrahlung",
@@ -2900,7 +3000,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "hallwachs",
@@ -2929,7 +3030,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.6 (5)",
         "lf_kompetenzen": "3.6.6 (1)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "photoeffekt",
@@ -2958,7 +3060,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.6 (5)",
         "lf_kompetenzen": "3.6.6 (1)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "compton",
@@ -2987,7 +3090,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "elektronenbeugung",
@@ -3016,7 +3120,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.6 (6)",
         "lf_kompetenzen": "3.6.6 (2)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "quanten-doppelspalt",
@@ -3045,7 +3150,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.6 (1, 2, 3, 4)",
         "lf_kompetenzen": "3.6.6 (3, 4, 5, 6)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "quantenradierer",
@@ -3074,7 +3180,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.6 (3, 4)",
         "lf_kompetenzen": "3.6.6 (5, 6)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "mach-zehnder",
@@ -3103,7 +3210,8 @@
         "lf_bezug": "Teilbezug",
         "bf_kompetenzen": "3.4.6 (2, 3, 4)",
         "lf_kompetenzen": "3.6.6 (4, 5, 6)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "unbestimmtheitsrelation",
@@ -3132,7 +3240,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.6 (7)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "quantenkorrelation",
@@ -3161,7 +3270,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.6 (7, 8)",
         "lf_kompetenzen": "3.6.6 (8, 9)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "wasserstoffspektrum",
@@ -3190,7 +3300,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.6 (9)",
         "lf_kompetenzen": "3.6.6 (10)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "franck-hertz",
@@ -3219,7 +3330,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "potentialtopf",
@@ -3248,7 +3360,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "",
         "lf_kompetenzen": "3.6.6 (5, 12)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "wasserstoff-schroedinger",
@@ -3277,7 +3390,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "wasserstofforbitale",
@@ -3306,7 +3420,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.6 (10)",
         "lf_kompetenzen": "3.6.6 (13)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "elektronenkonfiguration",
@@ -3335,7 +3450,8 @@
         "lf_bezug": "Direkt",
         "bf_kompetenzen": "3.4.6 (9)",
         "lf_kompetenzen": "3.6.6 (10, 13)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "laser-quantenmodell",
@@ -3364,7 +3480,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "qubit-quantengatter",
@@ -3393,7 +3510,8 @@
         "lf_bezug": "Teilbezug",
         "bf_kompetenzen": "3.4.6 (2, 7, 8)",
         "lf_kompetenzen": "3.6.6 (4, 5, 8, 9)"
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "bb84",
@@ -3422,7 +3540,8 @@
         "lf_bezug": "Schulcurriculum",
         "bf_kompetenzen": "",
         "lf_kompetenzen": ""
-      }
+      },
+      "version": "1.0"
     },
     {
       "id": "motorkennlinie",
