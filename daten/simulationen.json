@@ -21,7 +21,16 @@
       "hinweis": "Synchronisierte Schieberegler und direkte Zahleneingabe; Netto-Ladung und mittlere bzw. momentane Stromstärke.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/02_stromstaerke_ladung/stromstaerke_ladung.py",
-      "qr_url": "assets/qr/stromstaerke-ladung.svg"
+      "qr_url": "assets/qr/stromstaerke-ladung.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "elektrische-feldlinien",
@@ -41,7 +50,16 @@
       "hinweis": "Aktuelle Version aus dem Elektrisches-Feld-Projekt; die frühere Portalversion wird nicht mehr gepflegt.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/01_elektrische_feldlinien/elektrische_feldlinien.py",
-      "qr_url": "assets/qr/elektrische-feldlinien.svg?v=20261219"
+      "qr_url": "assets/qr/elektrische-feldlinien.svg?v=20261219",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (1)",
+        "lf_kompetenzen": "3.6.2.1 (2)"
+      }
     },
     {
       "id": "leiter-influenz",
@@ -61,7 +79,16 @@
       "hinweis": "Analytisches 2D-Zylindermodell, Feldvektoren, Äquipotenziallinien, synchronisierte Zahlenfelder; Modell- und Eingabetests bestanden.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/03_leiter_influenz_abschirmung/leiter_influenz.py",
-      "qr_url": "assets/qr/leiter-influenz.svg"
+      "qr_url": "assets/qr/leiter-influenz.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.2.1 (3)"
+      }
     },
     {
       "id": "feldstaerke-kraftmessung",
@@ -81,7 +108,16 @@
       "hinweis": "Synchronisierte Eingabefelder; elf Modelltests je Version, 80 numerische Python/HTML-Vergleichsfälle.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/04_feldstaerke_kraftmessung/feldstaerke_kraft.py",
-      "qr_url": "assets/qr/feldstaerke-kraftmessung.svg"
+      "qr_url": "assets/qr/feldstaerke-kraftmessung.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (2)",
+        "lf_kompetenzen": "3.6.2.1 (4)"
+      }
     },
     {
       "id": "spannung-ueberfuehrungsarbeit",
@@ -101,7 +137,16 @@
       "hinweis": "Wegpunkte setzen, verschieben und entfernen; synchronisierte Zahlenfelder; je 15 Tests und 100 numerische Python/HTML-Vergleichsfälle.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/05_spannung_ueberfuehrungsarbeit/spannung_ueberfuehrungsarbeit.py",
-      "qr_url": "assets/qr/spannung-ueberfuehrungsarbeit.svg"
+      "qr_url": "assets/qr/spannung-ueberfuehrungsarbeit.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (3, 7)",
+        "lf_kompetenzen": "3.6.2.1 (9, 5, 11)"
+      }
     },
     {
       "id": "potenzial-aequipotenzial",
@@ -121,7 +166,16 @@
       "hinweis": "Messrichtung A → B; synchronisierte Zahlenfelder; 16 HTML-Modell-/Eingabetests und 120 numerische Python/HTML-Vergleichsfälle.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/06_potenzial_aequipotenzial/potenzial_aequipotenzial.py",
-      "qr_url": "assets/qr/potenzial-aequipotenzial.svg"
+      "qr_url": "assets/qr/potenzial-aequipotenzial.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.2.1 (9)"
+      }
     },
     {
       "id": "potenziale-schaltungen",
@@ -141,7 +195,16 @@
       "hinweis": "Freie Start-/Endknotenwahl, Wegrichtung, Umläufe und Übungsmodus; 17 HTML-Modelltests und 200 Python/HTML-Vergleichsfälle bestanden. Direkter HTML-Link vom Nutzer freigegeben.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/07_potenziale_schaltungen/potenziale_schaltungen.py",
-      "qr_url": "assets/qr/potenziale-schaltungen.svg"
+      "qr_url": "assets/qr/potenziale-schaltungen.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Teilbezug",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.2.1 (9)"
+      }
     },
     {
       "id": "flaechenladungsdichte",
@@ -161,7 +224,16 @@
       "hinweis": "Sieben Untersuchungsmodi einschließlich Kapazitätsvergleich. Modelltests, simulierte Bedienprüfung und je 160 Python/HTML-Vergleichsfälle für die ursprünglichen Diagramme sowie den Kapazitätsmodus bestanden.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/08_flaechenladungsdichte/flaechenladungsdichte.py",
-      "qr_url": "assets/qr/flaechenladungsdichte.svg"
+      "qr_url": "assets/qr/flaechenladungsdichte.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (7)",
+        "lf_kompetenzen": "3.6.2.1 (5, 6, 7)"
+      }
     },
     {
       "id": "dielektrikum-polarisation",
@@ -181,7 +253,16 @@
       "hinweis": "15 Python-Tests, 12 HTML-Modelltests, simulierte Bedienprüfung und 240 Python/HTML-Vergleichsfälle mit beiden Diagrammachsen bestanden.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/10_dielektrikum_polarisation/dielektrikum_polarisation.py",
-      "qr_url": "assets/qr/dielektrikum-polarisation.svg"
+      "qr_url": "assets/qr/dielektrikum-polarisation.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (7)",
+        "lf_kompetenzen": "3.6.2.1 (3, 7)"
+      }
     },
     {
       "id": "kondensatorschaltungen",
@@ -201,7 +282,16 @@
       "hinweis": "5 Python-Testgruppen, 400 Python/HTML-Vergleichsfälle, 8 Eingabetests und simulierte DOM-Bedienprüfung bestanden. Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/11_kondensatorschaltungen/kondensatorschaltungen.py",
-      "qr_url": "assets/qr/kondensatorschaltungen.svg"
+      "qr_url": "assets/qr/kondensatorschaltungen.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "kondensatorenergie",
@@ -221,7 +311,16 @@
       "hinweis": "8 Python-Testgruppen, 400 Python/HTML-Vergleichsfälle, 20 Parametersperr- und 8 Eingabetests sowie simulierte DOM-Bedienprüfung bestanden.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/12_kondensatorenergie/kondensatorenergie.py",
-      "qr_url": "assets/qr/kondensatorenergie.svg"
+      "qr_url": "assets/qr/kondensatorenergie.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (7)",
+        "lf_kompetenzen": "3.6.2.1 (7)"
+      }
     },
     {
       "id": "kondensatorkraft-spannungswaage",
@@ -241,7 +340,16 @@
       "hinweis": "6 Python-Testgruppen, 400 Python/HTML-Vergleichsfälle, 8 Eingabetests und simulierte DOM-Bedienprüfung bestanden.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/13_kondensatorkraft_spannungswaage/kondensatorkraft_spannungswaage.py",
-      "qr_url": "assets/qr/kondensatorkraft-spannungswaage.svg"
+      "qr_url": "assets/qr/kondensatorkraft-spannungswaage.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "millikan",
@@ -261,7 +369,16 @@
       "hinweis": "6 Python-Testgruppen, 400 Python/HTML-Vergleichsfälle, 8 Eingabetests, Plattenkontakt und simulierte DOM-Bedienprüfung bestanden.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/14_millikan/millikan.py",
-      "qr_url": "assets/qr/millikan.svg"
+      "qr_url": "assets/qr/millikan.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "coulomb-feld-kraft",
@@ -281,7 +398,16 @@
       "hinweis": "Python und HTML implementiert; 7 Python-Testgruppen, 400 Python/HTML-Vergleichsfälle, alle 8 Diagramme und simulierte DOM-Bedienprüfung bestanden; HTML-Praxistest offen",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/15_coulomb_feld_kraft/coulomb_feld_kraft.py",
-      "qr_url": "assets/qr/coulomb-feld-kraft.svg"
+      "qr_url": "assets/qr/coulomb-feld-kraft.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (1, 2)",
+        "lf_kompetenzen": "3.6.2.1 (1, 2, 4)"
+      }
     },
     {
       "id": "elektrische-feldueberlagerung",
@@ -301,7 +427,16 @@
       "hinweis": "Python und HTML implementiert; 9 Python-Testgruppen, 400 Python/HTML-Vektorvergleichsfälle, 105 Neutralpunkt-Konfigurationen und simulierte DOM-Bedienprüfung bestanden; HTML-Praxistest offen",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/16_feldueberlagerung/feldueberlagerung.py",
-      "qr_url": "assets/qr/elektrische-feldueberlagerung.svg"
+      "qr_url": "assets/qr/elektrische-feldueberlagerung.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (1)",
+        "lf_kompetenzen": "3.6.2.1 (2)"
+      }
     },
     {
       "id": "kondensator-rc",
@@ -321,7 +456,16 @@
       "hinweis": "Python und HTML implementiert; 8 Python-Testgruppen, 800 Python/HTML-Vergleichsfälle (400 Parametersätze für beide Vorgänge), beide Zeitverfahren, simulierte Bedienprüfung einschließlich Animation und Grafik-Grenzfälle bestanden; HTML-Praxistest offen",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/17_kondensator_rc/kondensator_rc.py",
-      "qr_url": "assets/qr/kondensator-rc.svg"
+      "qr_url": "assets/qr/kondensator-rc.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (8)",
+        "lf_kompetenzen": "3.6.2.1 (8)"
+      }
     },
     {
       "id": "kapazitaet-spannungsrampe",
@@ -341,7 +485,16 @@
       "hinweis": "Python und HTML implementiert; 7 Python-Testgruppen, 2400 Python/HTML-Vergleichsfälle, simulierte Bedienprüfung der Zeitmarken und Grafik-Grenzfälle bestanden; HTML-Praxistest offen",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektrisches_Feld/simulationen/18_kapazitaet_spannungsrampe/kapazitaet_spannungsrampe.py",
-      "qr_url": "assets/qr/kapazitaet-spannungsrampe.svg"
+      "qr_url": "assets/qr/kapazitaet-spannungsrampe.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Teilbezug",
+        "bf_kompetenzen": "3.4.2.1 (7)",
+        "lf_kompetenzen": "3.6.2.1 (6, 8)"
+      }
     },
     {
       "id": "magnetfelder",
@@ -361,7 +514,16 @@
       "hinweis": "Python- und HTML-Version praktisch vom Nutzer geprüft und freigegeben.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/01_magnetfelder/magnetfelder.py",
-      "qr_url": "assets/qr/magnetfelder.svg"
+      "qr_url": "assets/qr/magnetfelder.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (1)",
+        "lf_kompetenzen": "3.6.2.2 (1)"
+      }
     },
     {
       "id": "lorentzkraft",
@@ -381,7 +543,16 @@
       "hinweis": "Drei Betriebsarten; deutscher Zahlenstandard. Visueller Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/02_lorentzkraft/lorentzkraft.py",
-      "qr_url": "assets/qr/lorentzkraft.svg"
+      "qr_url": "assets/qr/lorentzkraft.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (5)",
+        "lf_kompetenzen": "3.6.2.2 (3)"
+      }
     },
     {
       "id": "parallele-leiter",
@@ -401,7 +572,16 @@
       "hinweis": "Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/03_parallele_leiter/parallele_leiter.py",
-      "qr_url": "assets/qr/parallele-leiter.svg"
+      "qr_url": "assets/qr/parallele-leiter.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Teilbezug",
+        "bf_kompetenzen": "3.4.2.1 (1, 4)",
+        "lf_kompetenzen": "3.6.2.2 (1, 2)"
+      }
     },
     {
       "id": "kraft-stromleiter",
@@ -421,7 +601,16 @@
       "hinweis": "Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/04_kraft_stromleiter/kraft_stromleiter.py",
-      "qr_url": "assets/qr/kraft-stromleiter.svg"
+      "qr_url": "assets/qr/kraft-stromleiter.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (4)",
+        "lf_kompetenzen": "3.6.2.2 (2)"
+      }
     },
     {
       "id": "hall-effekt",
@@ -441,7 +630,16 @@
       "hinweis": "Elf Modelltests bestanden; Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/05_hall_effekt/hall_effekt.py",
-      "qr_url": "assets/qr/hall-effekt.svg"
+      "qr_url": "assets/qr/hall-effekt.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.2.2 (4)"
+      }
     },
     {
       "id": "lange-spule",
@@ -461,7 +659,16 @@
       "hinweis": "Zehn HTML-Modelltests bestanden; Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/06_lange_spule/lange_spule.py",
-      "qr_url": "assets/qr/lange-spule.svg"
+      "qr_url": "assets/qr/lange-spule.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (9)",
+        "lf_kompetenzen": "3.6.2.2 (5)"
+      }
     },
     {
       "id": "hysterese",
@@ -481,7 +688,16 @@
       "hinweis": "Zehn HTML-Modelltests bestanden; Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/07_hysterese/hysterese.py",
-      "qr_url": "assets/qr/hysterese.svg"
+      "qr_url": "assets/qr/hysterese.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "elektrisches-laengsfeld",
@@ -501,7 +717,16 @@
       "hinweis": "Elf HTML-Modelltests bestanden; Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/08_elektrisches_laengsfeld/laengsfeld.py",
-      "qr_url": "assets/qr/elektrisches-laengsfeld.svg"
+      "qr_url": "assets/qr/elektrisches-laengsfeld.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (3)",
+        "lf_kompetenzen": "3.6.2.1 (11)"
+      }
     },
     {
       "id": "elektrisches-querfeld",
@@ -521,7 +746,16 @@
       "hinweis": "13 HTML-Modelltests bestanden; Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/09_elektrisches_querfeld/querfeld.py",
-      "qr_url": "assets/qr/elektrisches-querfeld.svg"
+      "qr_url": "assets/qr/elektrisches-querfeld.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (3)",
+        "lf_kompetenzen": "3.6.2.1 (11)"
+      }
     },
     {
       "id": "braunsche-roehre",
@@ -541,7 +775,16 @@
       "hinweis": "13 HTML-Modelltests bestanden; Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/10_braunsche_roehre/braunsche_roehre.py",
-      "qr_url": "assets/qr/braunsche-roehre.svg"
+      "qr_url": "assets/qr/braunsche-roehre.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (3)",
+        "lf_kompetenzen": "3.6.2.1 (11)"
+      }
     },
     {
       "id": "kreis-schraubenbahnen",
@@ -561,7 +804,16 @@
       "hinweis": "14 HTML-Modelltests bestanden; Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/11_kreis_schraubenbahnen/kreis_schraubenbahnen.py",
-      "qr_url": "assets/qr/kreis-schraubenbahnen.svg"
+      "qr_url": "assets/qr/kreis-schraubenbahnen.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (6)",
+        "lf_kompetenzen": "3.6.2.2 (6)"
+      }
     },
     {
       "id": "fadenstrahlrohr",
@@ -581,7 +833,16 @@
       "hinweis": "18 HTML-Modelltests bestanden; Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/12_fadenstrahlrohr/fadenstrahlrohr.py",
-      "qr_url": "assets/qr/fadenstrahlrohr.svg"
+      "qr_url": "assets/qr/fadenstrahlrohr.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (6)",
+        "lf_kompetenzen": "3.6.2.2 (6)"
+      }
     },
     {
       "id": "magnetische-flasche",
@@ -601,7 +862,16 @@
       "hinweis": "12 HTML-Modelltests bestanden; Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/13_magnetische_flasche/magnetische_flasche.py",
-      "qr_url": "assets/qr/magnetische-flasche.svg"
+      "qr_url": "assets/qr/magnetische-flasche.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "wien-filter",
@@ -621,7 +891,16 @@
       "hinweis": "10 HTML-Modelltests bestanden; Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/14_wien_filter/wien_filter.py",
-      "qr_url": "assets/qr/wien-filter.svg"
+      "qr_url": "assets/qr/wien-filter.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.2.2 (7)"
+      }
     },
     {
       "id": "massenspektrometer",
@@ -641,7 +920,16 @@
       "hinweis": "20 HTML-Modelltests bestanden; Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/15_massenspektrometer/massenspektrometer.py",
-      "qr_url": "assets/qr/massenspektrometer.svg"
+      "qr_url": "assets/qr/massenspektrometer.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.2.2 (7)"
+      }
     },
     {
       "id": "zyklotron",
@@ -661,7 +949,16 @@
       "hinweis": "18 HTML-Modelltests bestanden; Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/16_zyklotron/zyklotron.py",
-      "qr_url": "assets/qr/zyklotron.svg"
+      "qr_url": "assets/qr/zyklotron.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "experimentierbaukasten",
@@ -681,7 +978,16 @@
       "hinweis": "17 HTML-Modelltests bestanden; Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/17_experimentierbaukasten/experimentierbaukasten.py",
-      "qr_url": "assets/qr/experimentierbaukasten.svg"
+      "qr_url": "assets/qr/experimentierbaukasten.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Teilbezug",
+        "bf_kompetenzen": "3.4.2.1 (3, 6)",
+        "lf_kompetenzen": "3.6.2.1 (11); 3.6.2.2 (6, 7)"
+      }
     },
     {
       "id": "feldueberlagerung",
@@ -701,7 +1007,16 @@
       "hinweis": "18 HTML-Modelltests bestanden; Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Magnetfeld/simulationen/18_feldueberlagerung/feldueberlagerung.py",
-      "qr_url": "assets/qr/feldueberlagerung.svg"
+      "qr_url": "assets/qr/feldueberlagerung.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (1)",
+        "lf_kompetenzen": "3.6.2.2 (1)"
+      }
     },
     {
       "id": "induktion-leiterbewegung",
@@ -721,7 +1036,16 @@
       "hinweis": "Leiterstab auf Schienen, einstellbare konstante Beschleunigung der Leiterschleife; Diagramme bauen sich während der Bewegung auf.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/01_induktion_leiterbewegung/induktion_leiterbewegung.py",
-      "qr_url": "assets/qr/induktion-leiterbewegung.svg"
+      "qr_url": "assets/qr/induktion-leiterbewegung.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.2 (1, 2)",
+        "lf_kompetenzen": "3.6.2.3 (1, 2)"
+      }
     },
     {
       "id": "induktion-flussdichteaenderung",
@@ -741,7 +1065,16 @@
       "hinweis": "Steigungsdreieck auf den Änderungsabschnitt der linearen Stromrampe begrenzt; direkte Zahleneingabe, Sekante und Tangente.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/02_induktion_flussdichteaenderung/induktion_flussdichteaenderung.py",
-      "qr_url": "assets/qr/induktion-flussdichteaenderung.svg"
+      "qr_url": "assets/qr/induktion-flussdichteaenderung.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.2 (2)",
+        "lf_kompetenzen": "3.6.2.3 (2)"
+      }
     },
     {
       "id": "induktion-magnetischer-fluss",
@@ -761,7 +1094,16 @@
       "hinweis": "Vier synchron aufgebaute Diagramme; magnetischer Fluss als Messwert, einzeln einblendbare Spannungsbeiträge.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/03_magnetischer_fluss/magnetischer_fluss.py",
-      "qr_url": "assets/qr/induktion-magnetischer-fluss.svg"
+      "qr_url": "assets/qr/induktion-magnetischer-fluss.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.2 (2)",
+        "lf_kompetenzen": "3.6.2.3 (2)"
+      }
     },
     {
       "id": "induktion-fallender-magnet",
@@ -781,7 +1123,16 @@
       "hinweis": "Spulen- und Magnetparameter, Polaritätswechsel, synchroner Aufbau der Geschwindigkeits- und Spannungsdiagramme.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/04_fallender_magnet/fallender_magnet.py",
-      "qr_url": "assets/qr/induktion-fallender-magnet.svg"
+      "qr_url": "assets/qr/induktion-fallender-magnet.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Teilbezug",
+        "bf_kompetenzen": "3.4.2.2 (2)",
+        "lf_kompetenzen": "3.6.2.3 (2)"
+      }
     },
     {
       "id": "induktion-lenzsche-regel",
@@ -801,7 +1152,16 @@
       "hinweis": "Induktionsspannung oder Geschwindigkeit, Strom und Bremskraft; Strom- und Feldrichtungen; Selbstinduktion vernachlässigt.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/05_lenzsche_regel/lenzsche_regel.py",
-      "qr_url": "assets/qr/induktion-lenzsche-regel.svg"
+      "qr_url": "assets/qr/induktion-lenzsche-regel.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.2 (2)",
+        "lf_kompetenzen": "3.6.2.3 (2)"
+      }
     },
     {
       "id": "induktion-wirbelstrombremse",
@@ -821,7 +1181,16 @@
       "hinweis": "Bremskraft, Geschwindigkeit, Joule-Wärme und Energiebilanz; Ersatzschleifenmodell; keine vorgegebene konstante Geschwindigkeit.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/06_wirbelstrombremse/wirbelstrombremse.py",
-      "qr_url": "assets/qr/induktion-wirbelstrombremse.svg"
+      "qr_url": "assets/qr/induktion-wirbelstrombremse.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.2 (4)",
+        "lf_kompetenzen": "3.6.2.3 (7)"
+      }
     },
     {
       "id": "induktion-selbstinduktion",
@@ -841,7 +1210,16 @@
       "hinweis": "Zeitkonstanten, Stromstetigkeit, Steigungsdreieck und Bestimmung der Induktivität. Idealer Schalter mit geschlossenem Entladestromkreis.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/07_selbstinduktion/selbstinduktion.py",
-      "qr_url": "assets/qr/induktion-selbstinduktion.svg"
+      "qr_url": "assets/qr/induktion-selbstinduktion.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.2 (3)",
+        "lf_kompetenzen": "3.6.2.3 (4)"
+      }
     },
     {
       "id": "induktion-induktivitaet",
@@ -861,7 +1239,16 @@
       "hinweis": "Modellkurve und Formeln zuschaltbar; Langspulenmodell mit linearem Kern, Selbstinduktionsspannung bei veränderlicher Stromänderungsrate.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/08_induktivitaet/induktivitaet.py",
-      "qr_url": "assets/qr/induktion-induktivitaet.svg"
+      "qr_url": "assets/qr/induktion-induktivitaet.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.2 (3)",
+        "lf_kompetenzen": "3.6.2.3 (5)"
+      }
     },
     {
       "id": "induktion-energie-magnetfeld",
@@ -881,7 +1268,16 @@
       "hinweis": "Wählbares Integrationsintervall, Rechtecksumme und Linearisierung über I²; konstante Induktivität und homogenes lineares Magnetfeld.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/09_energie_magnetfeld/energie_magnetfeld.py",
-      "qr_url": "assets/qr/induktion-energie-magnetfeld.svg"
+      "qr_url": "assets/qr/induktion-energie-magnetfeld.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.1 (9)",
+        "lf_kompetenzen": "3.6.2.3 (5)"
+      }
     },
     {
       "id": "induktion-wechselspannung",
@@ -901,7 +1297,16 @@
       "hinweis": "45°-Einzelschritte, Zeit- oder Winkelachse, optionales Flussdiagramm; gleichförmige Rotation ohne Last.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/10_wechselspannung/wechselspannung.py",
-      "qr_url": "assets/qr/induktion-wechselspannung.svg"
+      "qr_url": "assets/qr/induktion-wechselspannung.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.2.2 (4)",
+        "lf_kompetenzen": "3.6.2.3 (3)"
+      }
     },
     {
       "id": "induktion-effektivwerte",
@@ -921,7 +1326,16 @@
       "hinweis": "Integralfläche pro Periode, Helligkeitsvergleich über die mittlere Leistung, zuschaltbare Effektivwerte; idealisierte konstante Widerstände.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/11_effektivwerte/effektivwerte.py",
-      "qr_url": "assets/qr/induktion-effektivwerte.svg"
+      "qr_url": "assets/qr/induktion-effektivwerte.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "induktion-wechselstromwiderstaende",
@@ -941,7 +1355,16 @@
       "hinweis": "Ideale und reale Spule, getrennte Spannung- und Stromskalen, mitlaufendes Zeitdiagramm und doppeltlogarithmische Frequenzkennlinien.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/12_wechselstromwiderstaende/wechselstromwiderstaende.py",
-      "qr_url": "assets/qr/induktion-wechselstromwiderstaende.svg"
+      "qr_url": "assets/qr/induktion-wechselstromwiderstaende.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "induktion-rlc-reihenschaltung",
@@ -961,7 +1384,16 @@
       "hinweis": "Teilspannungen, Phasenverschiebung und Resonanzfrequenz; variabler Gesamtwiderstand sowie Kapazität und Induktivität.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/13_rlc_reihenschaltung/rlc_reihenschaltung.py",
-      "qr_url": "assets/qr/induktion-rlc-reihenschaltung.svg"
+      "qr_url": "assets/qr/induktion-rlc-reihenschaltung.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Teilbezug",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.3 (10)"
+      }
     },
     {
       "id": "induktion-sperrkreis",
@@ -981,7 +1413,16 @@
       "hinweis": "Bei idealer Parallelresonanz bleibt L1 dunkel, während L2 und L3 gleich hell leuchten. Frequenz und Bauteilwerte sind einstellbar.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Induktion/simulationen/14_sperrkreis/sperrkreis.py",
-      "qr_url": "assets/qr/induktion-sperrkreis.svg"
+      "qr_url": "assets/qr/induktion-sperrkreis.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Teilbezug",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.3 (10)"
+      }
     },
     {
       "id": "wandernde-stoerung",
@@ -1001,7 +1442,16 @@
       "hinweis": "84 Browser-Prüfgruppen bestanden. Diskrete lineare Kette mit progressivem Orts-/Zeitbild und Schnellepfeilen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/01_wandernde_stoerung/welle_als_wandernde_stoerung.py",
-      "qr_url": "assets/qr/wandernde-stoerung.svg"
+      "qr_url": "assets/qr/wandernde-stoerung.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.4 (1, 2)",
+        "lf_kompetenzen": "3.6.4 (1, 2, 3)"
+      }
     },
     {
       "id": "harmonische-wellen",
@@ -1021,7 +1471,16 @@
       "hinweis": "53 Browser-Prüfgruppen bestanden. Skript-Startwerte: 11 Teilchen, T = 2 s, λ = 8 cm, Amplitude 1 cm.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/02_harmonische_welle/harmonische_wellen.py",
-      "qr_url": "assets/qr/harmonische-wellen.svg"
+      "qr_url": "assets/qr/harmonische-wellen.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.4 (1)",
+        "lf_kompetenzen": "3.6.4 (1, 4)"
+      }
     },
     {
       "id": "gegenlaeufige-einzelstoerungen",
@@ -1041,7 +1500,16 @@
       "hinweis": "62 Browser-Prüfgruppen bestanden. Beobachtungspunkt und additive Schnelle; kompakte Profile durchdringen sich ohne Formänderung.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/03_einzelstoerungen/gegenlaeufige_einzelstoerungen.py",
-      "qr_url": "assets/qr/gegenlaeufige-einzelstoerungen.svg"
+      "qr_url": "assets/qr/gegenlaeufige-einzelstoerungen.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.4 (2)",
+        "lf_kompetenzen": "3.6.4 (3)"
+      }
     },
     {
       "id": "gleichlaufende-wellen",
@@ -1061,7 +1529,16 @@
       "hinweis": "50 Browser-Prüfgruppen bestanden. Einrastgrenzen korrigiert, sieben direkte Zahleneingaben ergänzt, 400-Hz-Träger optional.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/04_gleichlaufende_wellen/gleichlaufende_wellen.py",
-      "qr_url": "assets/qr/gleichlaufende-wellen.svg"
+      "qr_url": "assets/qr/gleichlaufende-wellen.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Teilbezug",
+        "bf_kompetenzen": "3.4.4 (2)",
+        "lf_kompetenzen": "3.6.4 (3, 4)"
+      }
     },
     {
       "id": "wellenueberlagerung",
@@ -1081,7 +1558,16 @@
       "hinweis": "68 Browser-Prüfgruppen bestanden. Knoten/Bäuche nur bei vollständiger Überlagerung passender Gegenläufer; Zeigeransicht dynamisch skalierbar.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/05_stehende_wellen/Ueberlagerung_Wellen.py",
-      "qr_url": "assets/qr/wellenueberlagerung.svg"
+      "qr_url": "assets/qr/wellenueberlagerung.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.4 (3)",
+        "lf_kompetenzen": "3.6.4 (5)"
+      }
     },
     {
       "id": "reflexion-wellenende",
@@ -1101,7 +1587,16 @@
       "hinweis": "73 Browser-Prüfgruppen bestanden. Blau-grüne Konstruktion stetig; zusätzlich kompakte Einzel-/Doppelimpulse mit Bezugszeit.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/06_reflexion_wellenende/reflexion_wellenende.py",
-      "qr_url": "assets/qr/reflexion-wellenende.svg"
+      "qr_url": "assets/qr/reflexion-wellenende.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.4 (3)",
+        "lf_kompetenzen": "3.6.4 (5)"
+      }
     },
     {
       "id": "reflexion-zwei-enden",
@@ -1121,7 +1616,16 @@
       "hinweis": "Python-Version vom Nutzer freigegeben. Browser-Version nach derselben idealisierten modalen Resonanzdarstellung erstellt; visueller und geräteübergreifender Praxistest noch ausstehend.",
       "python_public": true,
       "python_download_url": "downloads/python/reflexion-zwei-enden/reflexion_zwei_enden.py",
-      "qr_url": "assets/qr/reflexion-zwei-enden.svg"
+      "qr_url": "assets/qr/reflexion-zwei-enden.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.4 (3)",
+        "lf_kompetenzen": "3.6.4 (5)"
+      }
     },
     {
       "id": "schallwellen-luftsaeulen",
@@ -1141,7 +1645,16 @@
       "hinweis": "69 Browser-Prüfgruppen bestanden. Druckknoten an offenen, Schnelleknoten an starren idealen Enden. Endkorrektur gesondert.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/08_schallwellen_luftsaeulen/schallwellen_luftsaeulen.py",
-      "qr_url": "assets/qr/schallwellen-luftsaeulen.svg"
+      "qr_url": "assets/qr/schallwellen-luftsaeulen.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Teilbezug",
+        "bf_kompetenzen": "3.4.4 (1, 3)",
+        "lf_kompetenzen": "3.6.4 (2, 5)"
+      }
     },
     {
       "id": "akustischer-dopplereffekt",
@@ -1161,7 +1674,16 @@
       "hinweis": "83 Browser-Prüfgruppen bestanden. Retardierte Ausbreitungsrichtung und Messfrequenz aus tatsächlichen Frontankünften; Mach-Modus rein geometrisch.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/09_dopplereffekt/09_Akustischer_Dopplereffekt.py",
-      "qr_url": "assets/qr/akustischer-dopplereffekt.svg"
+      "qr_url": "assets/qr/akustischer-dopplereffekt.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "gangunterschied",
@@ -1181,7 +1703,16 @@
       "hinweis": "118 Browser-Prüfgruppen bestanden. Exakte Gangunterschiedsgeometrie mit Kreisfahrt, keine Fernfeldnäherung.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/13_gangunterschied/gangunterschied.py",
-      "qr_url": "assets/qr/gangunterschied.svg"
+      "qr_url": "assets/qr/gangunterschied.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.4 (4)",
+        "lf_kompetenzen": "3.6.4 (6)"
+      }
     },
     {
       "id": "interferenz-im-raum",
@@ -1201,7 +1732,16 @@
       "hinweis": "103 Browser-Prüfgruppen bestanden. Vorzeichengetreue Farblegenden, keine Intensitätskarte; AB-Mikrofon ohne Intensitätsprofil.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/01_interferenz_im_raum/interferenz_im_raum.py",
-      "qr_url": "assets/qr/interferenz-im-raum.svg"
+      "qr_url": "assets/qr/interferenz-im-raum.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.4 (4)",
+        "lf_kompetenzen": "3.6.4 (6)"
+      }
     },
     {
       "id": "huygens-beugung",
@@ -1221,7 +1761,16 @@
       "hinweis": "36 Browser-Prüfgruppen bestanden. Einzel-/Doppelspalt, keine externe SciPy-Abhängigkeit; Canvas-Konturinterpolation leicht abweichend.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/02_huygens_beugung/huygens_beugung.py",
-      "qr_url": "assets/qr/huygens-beugung.svg"
+      "qr_url": "assets/qr/huygens-beugung.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.4 (5)",
+        "lf_kompetenzen": "3.6.4 (7); 3.6.5 (3)"
+      }
     },
     {
       "id": "mehrfachspalt",
@@ -1241,7 +1790,16 @@
       "hinweis": "40 Browser-Prüfgruppen bestanden. Ersetzt die bisherige Mehrfachspaltkarte; alte Browser-Adresse, QR-Adresse und Python-Altdownload bleiben erhalten. Browser-PDF rasterbasiert.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/03_mehrfachspalt/mehrfachspalt.py",
-      "qr_url": "assets/qr/mehrfachspalt.svg"
+      "qr_url": "assets/qr/mehrfachspalt.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.5 (3, 4)",
+        "lf_kompetenzen": "3.6.5 (3, 5, 6)"
+      }
     },
     {
       "id": "doppelspalt-einhuellende",
@@ -1261,7 +1819,16 @@
       "hinweis": "57 Browser-Prüfgruppen bestanden. Einhüllende und fehlende Ordnungen, Videoexport je nach Browsercodec; GIF nur in Python.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/14_doppelspalt_einhuellende/doppelspalt_einhuellende.py",
-      "qr_url": "assets/qr/doppelspalt-einhuellende.svg"
+      "qr_url": "assets/qr/doppelspalt-einhuellende.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.5 (3)",
+        "lf_kompetenzen": "3.6.5 (5, 6)"
+      }
     },
     {
       "id": "gitterspektren",
@@ -1281,7 +1848,16 @@
       "hinweis": "38 Browser-Prüfgruppen bestanden. Acht Lichtquellen, feste Norm im Zoom.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/04_gitterspektren/gitterspektren.py",
-      "qr_url": "assets/qr/gitterspektren.svg"
+      "qr_url": "assets/qr/gitterspektren.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.5 (3, 4, 5)",
+        "lf_kompetenzen": "3.6.5 (3, 5, 6)"
+      }
     },
     {
       "id": "michelson-interferometer",
@@ -1301,7 +1877,16 @@
       "hinweis": "268 Browser-Prüfgruppen bestanden. Persönlich bestätigte Schirmbildkorrektur: persistenter DPR-Canvas, Pixelmittelung und isotrope Nyquist-Glättung.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/05_michelson_interferometer/michelson_interferometer.py",
-      "qr_url": "assets/qr/michelson-interferometer.svg"
+      "qr_url": "assets/qr/michelson-interferometer.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.5 (4)"
+      }
     },
     {
       "id": "cornu-fermat",
@@ -1321,7 +1906,16 @@
       "hinweis": "61 Browser-Prüfgruppen bestanden. Exakte Geometrie, komplexe Summe und synchroner geknickter Pfad in drei Modi.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/06_cornu_fermat/cornu_fermat.py",
-      "qr_url": "assets/qr/cornu-fermat.svg"
+      "qr_url": "assets/qr/cornu-fermat.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "kohaerenz-des-lichts",
@@ -1341,7 +1935,16 @@
       "hinweis": "237 Browser-Prüfgruppen bestanden. Sichtbarkeitsnull erhält Intensitätsmittelwert und homogenen Schirm.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/07_kohaerenz/kohaerenz.py",
-      "qr_url": "assets/qr/kohaerenz-des-lichts.svg"
+      "qr_url": "assets/qr/kohaerenz-des-lichts.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.5 (1)",
+        "lf_kompetenzen": "3.6.5 (1)"
+      }
     },
     {
       "id": "duenne-schichten",
@@ -1361,7 +1964,16 @@
       "hinweis": "105 Browser-Prüfgruppen bestanden. s-Polarisation, verlustfreies Airy-Modell; endliche Kohärenz als Mischmodell, idealisierte Farbe.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/08_duenne_schichten/duenne_schichten.py",
-      "qr_url": "assets/qr/duenne-schichten.svg"
+      "qr_url": "assets/qr/duenne-schichten.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.5 (7)"
+      }
     },
     {
       "id": "lichtpolarisation",
@@ -1381,7 +1993,16 @@
       "hinweis": "837 Browser-Prüfgruppen bestanden. Malus, gekreuzte und mittlere Polarisatoren, Zucker-Polarimetrie; idealisierte Modelle.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/09_lichtpolarisation/lichtpolarisation.py",
-      "qr_url": "assets/qr/lichtpolarisation.svg"
+      "qr_url": "assets/qr/lichtpolarisation.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.4 (1)",
+        "lf_kompetenzen": "3.6.4 (1)"
+      }
     },
     {
       "id": "dispersion-prisma-gitter",
@@ -1401,7 +2022,16 @@
       "hinweis": "52 Browser-Prüfgruppen bestanden. Vektor-Snell und Gitterordnung, keine reale Materialkalibrierung.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/10_dispersion/dispersion.py",
-      "qr_url": "assets/qr/dispersion-prisma-gitter.svg"
+      "qr_url": "assets/qr/dispersion-prisma-gitter.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.5 (2, 5)",
+        "lf_kompetenzen": "3.6.5 (2, 5)"
+      }
     },
     {
       "id": "roentgenspektrum",
@@ -1421,7 +2051,16 @@
       "hinweis": "31 Browser-Prüfgruppen bestanden. Ausschließlich konzeptionell, keine Hardware- oder Versuchsanleitung.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/11_roentgenspektrum/roentgenspektrum.py",
-      "qr_url": "assets/qr/roentgenspektrum.svg"
+      "qr_url": "assets/qr/roentgenspektrum.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.6 (11)"
+      }
     },
     {
       "id": "bragg-debye-scherrer",
@@ -1441,7 +2080,16 @@
       "hinweis": "71 Browser-Prüfgruppen bestanden. Netzebenengeometrie und normierte Muster; idealisiertes Lehrmodell, keine Hardwareanleitung.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Interferenz/simulationen/12_bragg_debye_scherrer/bragg_debye_scherrer.py",
-      "qr_url": "assets/qr/bragg-debye-scherrer.svg"
+      "qr_url": "assets/qr/bragg-debye-scherrer.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "federschwerependel",
@@ -1461,7 +2109,16 @@
       "hinweis": "Python freigegeben; HTML nach gleichem Modell. Masse, Federhärte und Amplitude variabel; Kraftgesetz optional einblendbar.",
       "python_public": true,
       "python_download_url": "downloads/python/federschwerependel/federschwerependel_animation.py",
-      "qr_url": "assets/qr/federschwerependel.svg"
+      "qr_url": "assets/qr/federschwerependel.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.3 (1, 3, 4)",
+        "lf_kompetenzen": "3.6.3 (1, 4, 5)"
+      }
     },
     {
       "id": "sinus-geogebra",
@@ -1481,7 +2138,16 @@
       "hinweis": "Zwei Ansichten (Mathematik und Physik), frei einstellbare Parameter, Sinus und Cosinus einzeln oder gleichzeitig, einblendbare Amplituden- und Periodenmarkierungen. HTML-Funktionstest mit JavaScript; visueller Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "downloads/python/sinus-geogebra/sinusfunktion.py",
-      "qr_url": "assets/qr/sinusfunktion.svg"
+      "qr_url": "assets/qr/sinusfunktion.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.3 (2)",
+        "lf_kompetenzen": "3.6.3 (2)"
+      }
     },
     {
       "id": "zeigerdiagramm",
@@ -1501,7 +2167,16 @@
       "hinweis": "Identischer vertikaler Maßstab, drei korrespondierende Skalen, Animation, Schieberegler und direkte Eingaben, optionale Projektion und vollständige Kurve. JavaScript-Logik und Diagrammrendering getestet; Browser-Praxistest offen.",
       "python_public": true,
       "python_download_url": "downloads/python/zeigerdiagramm/zeigerdiagramm.py",
-      "qr_url": "assets/qr/zeigerdiagramm.svg"
+      "qr_url": "assets/qr/zeigerdiagramm.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.3 (2)",
+        "lf_kompetenzen": "3.6.3 (2)"
+      }
     },
     {
       "id": "bewegungsgleichungen",
@@ -1521,7 +2196,16 @@
       "hinweis": "Persönlicher HTML-Praxistest des Nutzers erfolgreich; 77 Prüfgruppen einschließlich 316 Python/JavaScript-Vergleichsfällen und 216 Ableitungsvergleichen bestanden. Python-Gerätetest separat offen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/04_bewegungsgleichungen/bewegungsgleichungen.py",
-      "qr_url": "assets/qr/bewegungsgleichungen.svg"
+      "qr_url": "assets/qr/bewegungsgleichungen.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.3 (2)",
+        "lf_kompetenzen": "3.6.3 (2, 5)"
+      }
     },
     {
       "id": "periodendauer-richtgroesse",
@@ -1541,7 +2225,16 @@
       "hinweis": "Experimentier- und Demonstrationsmodus; HTML- und Python-Versionen fachlich, technisch und gestalterisch freigegeben. 65 Browser- und 7 ergänzende Prüfgruppen sowie 240 Python/JavaScript-Vergleichsfälle bestanden.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/05_periodendauer_richtgroesse/periodendauer_richtgroesse.py",
-      "qr_url": "assets/qr/periodendauer-richtgroesse.svg"
+      "qr_url": "assets/qr/periodendauer-richtgroesse.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.3 (4)",
+        "lf_kompetenzen": "3.6.3 (5)"
+      }
     },
     {
       "id": "fadenpendel",
@@ -1561,7 +2254,16 @@
       "hinweis": "45 Browser-Prüfgruppen und 18.963 numerische Vergleichszeitpunkte mit Python bestanden; keine separate Kleinwinkelnäherung.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/06_fadenpendel/fadenpendel.py",
-      "qr_url": "assets/qr/fadenpendel.svg"
+      "qr_url": "assets/qr/fadenpendel.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.3 (1, 2, 3)",
+        "lf_kompetenzen": "3.6.3 (6)"
+      }
     },
     {
       "id": "horizontaler-federschwinger",
@@ -1581,7 +2283,16 @@
       "hinweis": "41 Browser- und 6 ergänzende Prüfgruppen sowie 340 numerische Python-Vergleichsfälle bestanden.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/07_horizontaler_federschwinger/horizontaler_federschwinger.py",
-      "qr_url": "assets/qr/horizontaler-federschwinger.svg"
+      "qr_url": "assets/qr/horizontaler-federschwinger.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.3 (3, 4)",
+        "lf_kompetenzen": "3.6.3 (4, 5)"
+      }
     },
     {
       "id": "energie-harmonische-schwingungen",
@@ -1601,7 +2312,16 @@
       "hinweis": "53 Browser-Prüfgruppen und 423 numerische Python-Vergleichsfälle bestanden.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/08_energie/energie.py",
-      "qr_url": "assets/qr/energie-harmonische-schwingungen.svg"
+      "qr_url": "assets/qr/energie-harmonische-schwingungen.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.3 (4)",
+        "lf_kompetenzen": "3.6.3 (5, 9)"
+      }
     },
     {
       "id": "gedaempfte-schwingungen",
@@ -1621,7 +2341,16 @@
       "hinweis": "68 Browser-Prüfgruppen und 2.884 numerische Python-Vergleichsfälle bestanden. Beide Reibungsmodelle und ihre Hüllkurven unabhängig untersuchbar.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/09_gedaempfte_schwingungen/gedaempfte_schwingungen.py",
-      "qr_url": "assets/qr/gedaempfte-schwingungen.svg"
+      "qr_url": "assets/qr/gedaempfte-schwingungen.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.3 (1, 3)"
+      }
     },
     {
       "id": "erzwungene-schwingungen",
@@ -1641,7 +2370,16 @@
       "hinweis": "76 Browser-Prüfgruppen und 10.290 numerische Python-Vergleichsfälle bestanden; stationärer Phasenrückstand und Resonanzkatastrophe unabhängig geprüft.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Mechanische_Schwingungen/simulationen/10_erzwungene_schwingungen/erzwungene_schwingungen.py",
-      "qr_url": "assets/qr/erzwungene-schwingungen.svg"
+      "qr_url": "assets/qr/erzwungene-schwingungen.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.3 (10)"
+      }
     },
     {
       "id": "fourier",
@@ -1661,7 +2399,16 @@
       "hinweis": "Eigenständige Fourier-1D-Signalanalyse in Python und HTML; Epizykel werden separat als Python-Simulation angeboten.",
       "python_public": false,
       "python_download_url": "downloads/python/fourier/Fourier_1D_GUI.py",
-      "qr_url": "assets/qr/fourier.svg"
+      "qr_url": "assets/qr/fourier.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "fourier-epizykel",
@@ -1680,7 +2427,16 @@
       "status": "Nur Python-Version",
       "hinweis": "Originaldatei Fourier_Demo_GUI.py; keine HTML-Version und kein QR-Code.",
       "python_public": true,
-      "python_download_url": "downloads/python/fourier/Fourier_Demo_GUI.py"
+      "python_download_url": "downloads/python/fourier/Fourier_Demo_GUI.py",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "freier-elektromagnetischer-schwingkreis",
@@ -1700,7 +2456,16 @@
       "hinweis": "101 Browser-Prüfgruppen und 11.016 numerische Vergleichszeitpunkte bestanden. Schaltkontakt 1 oder 2 mit der Maus anklicken; RC-Ladezweig und verlustfreier LC-Kreis.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/01_freier_schwingkreis/freier_schwingkreis.py",
-      "qr_url": "assets/qr/freier-elektromagnetischer-schwingkreis.svg"
+      "qr_url": "assets/qr/freier-elektromagnetischer-schwingkreis.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.3 (5)",
+        "lf_kompetenzen": "3.6.3 (7, 8)"
+      }
     },
     {
       "id": "schwingkreis-vergleich",
@@ -1720,7 +2485,16 @@
       "hinweis": "71 Browser-Prüfgruppen und 394 Python-Vergleichsfälle bestanden. 2–10 Perioden wählbar; alte Browser-Adresse und QR-Code führen zur aktualisierten Version.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/02_schwingkreis_federpendel/vergleich.py",
-      "qr_url": "assets/qr/schwingkreis-vergleich.svg"
+      "qr_url": "assets/qr/schwingkreis-vergleich.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.3 (6)",
+        "lf_kompetenzen": "3.6.3 (9)"
+      }
     },
     {
       "id": "gedaempfter-elektromagnetischer-schwingkreis",
@@ -1740,7 +2514,16 @@
       "hinweis": "83 Browser-Prüfgruppen und 1.642 Python-Vergleichsfälle bestanden. Exakt berechneter Grenzfall; Hüllkurve nur im Schwingfall.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/03_gedaempfter_schwingkreis/gedaempfter_schwingkreis.py",
-      "qr_url": "assets/qr/gedaempfter-elektromagnetischer-schwingkreis.svg"
+      "qr_url": "assets/qr/gedaempfter-elektromagnetischer-schwingkreis.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Teilbezug",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.3 (3, 7)"
+      }
     },
     {
       "id": "erzwungene-elektromagnetische-schwingungen",
@@ -1760,7 +2543,16 @@
       "hinweis": "84 Browser-Prüfgruppen und 12.310 numerische Python-Vergleichsfälle bestanden. Beide Phasen auf die induzierte Spannung bezogen; bei festem Primärstrom liegt das Amplitudenmaximum der Kondensatorspannung bei der Eigenfrequenz.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Elektromagnetische_Schwingungen/simulationen/04_erzwungene_schwingungen/erzwungene_schwingungen.py",
-      "qr_url": "assets/qr/erzwungene-elektromagnetische-schwingungen.svg"
+      "qr_url": "assets/qr/erzwungene-elektromagnetische-schwingungen.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.3 (10)"
+      }
     },
     {
       "id": "halbleiter-pn-uebergang",
@@ -1780,7 +2572,16 @@
       "hinweis": "78 Browser-Prüfgruppen bestanden. Shockley-Modell mit Last; quantitative Raumladungsnäherung nur bei schwacher Vorwärtspolarisation.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/01_halbleiter_pn_uebergang/halbleiter_pn_uebergang.py",
-      "qr_url": "assets/qr/halbleiter-pn-uebergang.svg"
+      "qr_url": "assets/qr/halbleiter-pn-uebergang.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "transistor-schalter-verstaerker",
@@ -1800,7 +2601,16 @@
       "hinweis": "77 Browser-Prüfgruppen bestanden. Stückweise lineares NPN-Modell; Kleinsignalsteigung und tatsächliches Hubverhältnis separat.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/02_transistor/transistor.py",
-      "qr_url": "assets/qr/transistor-schalter-verstaerker.svg"
+      "qr_url": "assets/qr/transistor-schalter-verstaerker.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "elektromagnetische-rueckkopplung",
@@ -1820,7 +2630,16 @@
       "hinweis": "33 Browser-Prüfgruppen bestanden. Phasenrichtige Speiseimpulse, energieabhängige Amplitudenbegrenzung; kein BJT-SPICE-Modell.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/03_rueckkopplung/rueckkopplung.py",
-      "qr_url": "assets/qr/elektromagnetische-rueckkopplung.svg"
+      "qr_url": "assets/qr/elektromagnetische-rueckkopplung.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "schwingkreis-zum-dipol",
@@ -1840,7 +2659,16 @@
       "hinweis": "98 Browser-Prüfgruppen bestanden. Sechs schematische Stufen; Thomson-Formel nur bei konzentrierten Stufen. Fernfeld E und B gleichphasig.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/04_schwingkreis_dipol/vom_schwingkreis_zum_dipol.py",
-      "qr_url": "assets/qr/schwingkreis-zum-dipol.svg"
+      "qr_url": "assets/qr/schwingkreis-zum-dipol.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.4 (9)"
+      }
     },
     {
       "id": "hertzscher-dipol",
@@ -1860,7 +2688,16 @@
       "hinweis": "58 Browser-Prüfgruppen bestanden. Dünner Drahtresonator, nicht infinitesimaler Dipol. Nachweis/Lampenmaß ausschließlich normiert.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/05_hertzscher_dipol/05_Hertzscher_Dipol.py",
-      "qr_url": "assets/qr/hertzscher-dipol.svg"
+      "qr_url": "assets/qr/hertzscher-dipol.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.4 (9)"
+      }
     },
     {
       "id": "maxwellgleichungen",
@@ -1880,7 +2717,16 @@
       "hinweis": "128 Browser-Prüfgruppen bestanden. Geschlossene Kugelmagnet-Feldlinien; Faraday- und Kondensatormodell, keine vollständige Maxwell-Feldlösung.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/06_maxwellgleichungen/maxwellgleichungen.py",
-      "qr_url": "assets/qr/maxwellgleichungen.svg"
+      "qr_url": "assets/qr/maxwellgleichungen.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.2.3 (6)"
+      }
     },
     {
       "id": "em-wellenausbreitung",
@@ -1900,7 +2746,16 @@
       "hinweis": "56 Browser-Prüfgruppen bestanden. Ideale nichtdispersive Medien; Wasserbeispiel statischer Modellwert, nie allgemeiner Frequenzwert.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/07_em_wellenausbreitung/ausbreitung.py",
-      "qr_url": "assets/qr/em-wellenausbreitung.svg"
+      "qr_url": "assets/qr/em-wellenausbreitung.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.4 (1, 2); 3.4.5 (1)",
+        "lf_kompetenzen": "3.6.4 (1, 3); 3.6.5 (1)"
+      }
     },
     {
       "id": "mikrowellenversuche",
@@ -1920,7 +2775,16 @@
       "hinweis": "32 Browser-Prüfgruppen bestanden. Ideale Fresnel-/Spiegelmodelle; Detektor zeitlich gemittelt, Strahlenmodell am Prisma.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/08_mikrowellenversuche/mikrowellenversuche.py",
-      "qr_url": "assets/qr/mikrowellenversuche.svg"
+      "qr_url": "assets/qr/mikrowellenversuche.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.4 (2, 3, 5)",
+        "lf_kompetenzen": "3.6.4 (3, 5, 7)"
+      }
     },
     {
       "id": "polarisation-em-wellen",
@@ -1940,7 +2804,16 @@
       "hinweis": "37 Browser-Prüfgruppen bestanden. Ideal leitende Gitter, zwei Einzelübergänge ohne Mehrfachreflexion.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/09_polarisation/polarisation.py",
-      "qr_url": "assets/qr/polarisation-em-wellen.svg"
+      "qr_url": "assets/qr/polarisation-em-wellen.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.4 (1)",
+        "lf_kompetenzen": "3.6.4 (1)"
+      }
     },
     {
       "id": "rfid-nfc",
@@ -1960,7 +2833,16 @@
       "hinweis": "85 Browser-Prüfgruppen bestanden. Keine echte Hardwarekommunikation; Abstand/Kopplung und Beispieldaten illustrativ.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/10_rfid_nfc/rfid_nfc.py",
-      "qr_url": "assets/qr/rfid-nfc.svg"
+      "qr_url": "assets/qr/rfid-nfc.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Teilbezug",
+        "bf_kompetenzen": "3.4.2.2 (4)",
+        "lf_kompetenzen": "3.6.2.3 (3); 3.6.3 (10)"
+      }
     },
     {
       "id": "amplituden-frequenzmodulation",
@@ -1980,7 +2862,16 @@
       "hinweis": "63 Browser-Prüfgruppen bestanden. Konventionelle AM, DSB-SC und FM; kohärentes FFT-Fenster, keine Kanalsimulation.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_elektromagnetische_Wellen/simulationen/11_modulation/11_AM_FM.py",
-      "qr_url": "assets/qr/amplituden-frequenzmodulation.svg"
+      "qr_url": "assets/qr/amplituden-frequenzmodulation.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "schwarzkoerperstrahlung",
@@ -2000,7 +2891,16 @@
       "hinweis": "69 Browser-Prüfgruppen bestanden. Idealer schwarzer Körper; unabhängige T₁/T₂-Regler, automatische Skalierung und Vergleich.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/01_schwarzkoerperstrahlung/schwarzkoerperstrahlung.py",
-      "qr_url": "assets/qr/schwarzkoerperstrahlung.svg"
+      "qr_url": "assets/qr/schwarzkoerperstrahlung.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "hallwachs",
@@ -2020,7 +2920,16 @@
       "hinweis": "90 Browser-Prüfgruppen bestanden. Modellwerte für Entladung und Kapazität; idealisierter UV-Filter; kein Geräteaufbau.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/02_hallwachs/hallwachs.py",
-      "qr_url": "assets/qr/hallwachs.svg"
+      "qr_url": "assets/qr/hallwachs.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.6 (5)",
+        "lf_kompetenzen": "3.6.6 (1)"
+      }
     },
     {
       "id": "photoeffekt",
@@ -2040,7 +2949,16 @@
       "hinweis": "38 Browser-Prüfgruppen bestanden. Konstante Quantenausbeute, vereinfachtes Haltepotential; virtuelle Messdaten.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/03_photoeffekt/photoeffekt.py",
-      "qr_url": "assets/qr/photoeffekt.svg"
+      "qr_url": "assets/qr/photoeffekt.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.6 (5)",
+        "lf_kompetenzen": "3.6.6 (1)"
+      }
     },
     {
       "id": "compton",
@@ -2060,7 +2978,16 @@
       "hinweis": "45 Browser-Prüfgruppen bestanden. Relativistische Energie- und Impulsbilanz; keine Streuquerschnitte oder realer Versuch.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/04_compton/compton.py",
-      "qr_url": "assets/qr/compton.svg"
+      "qr_url": "assets/qr/compton.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "elektronenbeugung",
@@ -2080,7 +3007,16 @@
       "hinweis": "78 Browser-Prüfgruppen bestanden. Relativistisches/nichtrelativistisches Modell; Kugelschirm- und Ebenenprojektion.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/05_elektronenbeugung/elektronenbeugung.py",
-      "qr_url": "assets/qr/elektronenbeugung.svg"
+      "qr_url": "assets/qr/elektronenbeugung.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.6 (6)",
+        "lf_kompetenzen": "3.6.6 (2)"
+      }
     },
     {
       "id": "quanten-doppelspalt",
@@ -2100,7 +3036,16 @@
       "hinweis": "349 Browser-Prüfgruppen bestanden. Paraxiales Fraunhofer-Modell; kein festgelegter Quantenweg ohne Messung.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/06_quanten_doppelspalt/quanten_doppelspalt.py",
-      "qr_url": "assets/qr/quanten-doppelspalt.svg"
+      "qr_url": "assets/qr/quanten-doppelspalt.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.6 (1, 2, 3, 4)",
+        "lf_kompetenzen": "3.6.6 (3, 4, 5, 6)"
+      }
     },
     {
       "id": "quantenradierer",
@@ -2120,7 +3065,16 @@
       "hinweis": "58 Browser-Prüfgruppen bestanden. Ideale Polarisationsmarkierungen ohne Absorptionsverlust; synchronisierte Filterachsen, bedingte Kanäle.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/07_quantenradierer/quantenradierer.py",
-      "qr_url": "assets/qr/quantenradierer.svg"
+      "qr_url": "assets/qr/quantenradierer.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.6 (3, 4)",
+        "lf_kompetenzen": "3.6.6 (5, 6)"
+      }
     },
     {
       "id": "mach-zehnder",
@@ -2140,7 +3094,16 @@
       "hinweis": "103 Browser-Prüfgruppen bestanden. Abstrakter Absorber, mögliche Amplitudenkanäle statt klassischer Flugbahnen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/08_mach_zehnder/mach_zehnder.py",
-      "qr_url": "assets/qr/mach-zehnder.svg"
+      "qr_url": "assets/qr/mach-zehnder.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Teilbezug",
+        "bf_kompetenzen": "3.4.6 (2, 3, 4)",
+        "lf_kompetenzen": "3.6.6 (4, 5, 6)"
+      }
     },
     {
       "id": "unbestimmtheitsrelation",
@@ -2160,7 +3123,16 @@
       "hinweis": "38 Browser-Prüfgruppen bestanden. Ideal scharfer Spalt hat divergierende Impuls-Standardabweichung; keine falsche endliche Δp.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/09_unbestimmtheitsrelation/unbestimmtheitsrelation.py",
-      "qr_url": "assets/qr/unbestimmtheitsrelation.svg"
+      "qr_url": "assets/qr/unbestimmtheitsrelation.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.6 (7)"
+      }
     },
     {
       "id": "quantenkorrelation",
@@ -2180,7 +3152,16 @@
       "hinweis": "48 Browser-Prüfgruppen bestanden. Lokale und quantenmechanische Statistik, faire CHSH-Einstellungen; keine Fernsignalübertragung.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/10_quantenkorrelation/quantenkorrelation.py",
-      "qr_url": "assets/qr/quantenkorrelation.svg"
+      "qr_url": "assets/qr/quantenkorrelation.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.6 (7, 8)",
+        "lf_kompetenzen": "3.6.6 (8, 9)"
+      }
     },
     {
       "id": "wasserstoffspektrum",
@@ -2200,7 +3181,16 @@
       "hinweis": "758 Browser-Prüfgruppen bestanden. Historisches Bohr-Modell und Vakuumwellenlängen; keine realen Linienintensitäten.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/11_wasserstoffspektrum/wasserstoffspektrum.py",
-      "qr_url": "assets/qr/wasserstoffspektrum.svg"
+      "qr_url": "assets/qr/wasserstoffspektrum.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.6 (9)",
+        "lf_kompetenzen": "3.6.6 (10)"
+      }
     },
     {
       "id": "franck-hertz",
@@ -2220,7 +3210,16 @@
       "hinweis": "1043 Browser-Prüfgruppen bestanden. Qualitatives Stoßmodell mit ansteigenden Stromminima; keine kalibrierte Hg-Messkurve.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/12_franck_hertz/franck_hertz.py",
-      "qr_url": "assets/qr/franck-hertz.svg"
+      "qr_url": "assets/qr/franck-hertz.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "potentialtopf",
@@ -2240,7 +3239,16 @@
       "hinweis": "99 Browser-Prüfgruppen bestanden. Eigenwertdurchlauf, optionale Zeitentwicklung und Imaginärteil; exakte Eigenfunktionen.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/13_potentialtopf/potentialtopf.py",
-      "qr_url": "assets/qr/potentialtopf.svg"
+      "qr_url": "assets/qr/potentialtopf.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": null,
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": "3.6.6 (5, 12)"
+      }
     },
     {
       "id": "wasserstoff-schroedinger",
@@ -2260,7 +3268,16 @@
       "hinweis": "91 Browser-Prüfgruppen bestanden. Differenzengitter mit dokumentierter Annäherung; kein analytischer Ersatz für numerische Lösung.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/14_wasserstoff_schroedinger/wasserstoff_schroedinger.py",
-      "qr_url": "assets/qr/wasserstoff-schroedinger.svg"
+      "qr_url": "assets/qr/wasserstoff-schroedinger.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "wasserstofforbitale",
@@ -2280,7 +3297,16 @@
       "hinweis": "100 Browser-Prüfgruppen bestanden. Normierte Orbitale ohne Bahnen, Spin oder Feinstruktur.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/15_wasserstofforbitale/wasserstofforbitale.py",
-      "qr_url": "assets/qr/wasserstofforbitale.svg"
+      "qr_url": "assets/qr/wasserstofforbitale.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Direkt",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.6 (10)",
+        "lf_kompetenzen": "3.6.6 (13)"
+      }
     },
     {
       "id": "elektronenkonfiguration",
@@ -2300,7 +3326,16 @@
       "hinweis": "113 Browser-Prüfgruppen bestanden. Getrennte Element- und H-Atom-Ansicht; Cr/Cu-Ausnahmen; E1-Auswahlregeln.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/16_elektronenkonfiguration/elektronenkonfiguration.py",
-      "qr_url": "assets/qr/elektronenkonfiguration.svg"
+      "qr_url": "assets/qr/elektronenkonfiguration.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Direkt",
+        "bf_kompetenzen": "3.4.6 (9)",
+        "lf_kompetenzen": "3.6.6 (10, 13)"
+      }
     },
     {
       "id": "laser-quantenmodell",
@@ -2320,7 +3355,16 @@
       "hinweis": "426 Browser-Prüfgruppen bestanden. Dimensionsloses konzeptionelles Modell; keine Geräte-, Leistungs- oder Hardwareangaben.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/17_laser_quantenmodell/laser_quantenmodell.py",
-      "qr_url": "assets/qr/laser-quantenmodell.svg"
+      "qr_url": "assets/qr/laser-quantenmodell.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "qubit-quantengatter",
@@ -2340,7 +3384,16 @@
       "hinweis": "1387 Browser-Prüfgruppen bestanden. Normierte Quantenzustände, ideales Mess- und Gattermodell; keine reale Hardware.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/18_qubit_quantengatter/qubit_quantengatter.py",
-      "qr_url": "assets/qr/qubit-quantengatter.svg"
+      "qr_url": "assets/qr/qubit-quantengatter.svg",
+      "kurszuordnung": {
+        "bf": true,
+        "lf": true,
+        "lf_schulcurriculum": false,
+        "bf_bezug": "Teilbezug",
+        "lf_bezug": "Teilbezug",
+        "bf_kompetenzen": "3.4.6 (2, 7, 8)",
+        "lf_kompetenzen": "3.6.6 (4, 5, 8, 9)"
+      }
     },
     {
       "id": "bb84",
@@ -2360,7 +3413,16 @@
       "hinweis": "111 Browser-Prüfgruppen bestanden. Lehrmodell der idealen BB84-Statistik; keine reale Kommunikation oder Sicherheitsgarantie.",
       "python_public": true,
       "python_download_url": "https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/19_bb84/bb84.py",
-      "qr_url": "assets/qr/bb84.svg"
+      "qr_url": "assets/qr/bb84.svg",
+      "kurszuordnung": {
+        "bf": false,
+        "lf": true,
+        "lf_schulcurriculum": true,
+        "bf_bezug": null,
+        "lf_bezug": "Schulcurriculum",
+        "bf_kompetenzen": "",
+        "lf_kompetenzen": ""
+      }
     },
     {
       "id": "motorkennlinie",

@@ -117,3 +117,14 @@ Alle 19 Simulationen sind persönlich freigegeben und offiziell in Unterrichtsre
 - 17 – Laser – Absorption, Emission und Besetzungsinversion: [HTML](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/17_laser_quantenmodell/simulation.html) · [Python](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/17_laser_quantenmodell/laser_quantenmodell.py) · QR-Code `assets/qr/laser-quantenmodell.svg`
 - 18 – Qubit, Superposition und Quantengatter: [HTML](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/18_qubit_quantengatter/simulation.html) · [Python](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/18_qubit_quantengatter/qubit_quantengatter.py) · QR-Code `assets/qr/qubit-quantengatter.svg`
 - 19 – Quantenkryptografie – BB84: [HTML](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/19_bb84/simulation.html) · [Python](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/19_bb84/bb84.py) · QR-Code `assets/qr/bb84.svg`
+
+## Kurszuordnung BF / LF (25.12.2026)
+
+Der Kursartfilter ergänzt die bestehenden Filter nach Thema, Klassenstufe, Bildungsgang und Suche. Grundlage ist der [Bildungsplan Baden-Württemberg, Physik V2](https://bildungsplaene-bw.de/%2CLde/LS/BP2016BW/ALLG/GYM/PH.V2), Basisfach mit Schwerpunkt Quantenphysik (3.4) und Leistungsfach (3.6), ergänzt durch die persönlich freigegebene Schulcurriculum-Zuordnung.
+
+- BF: 74 sichtbare Angebote mit direktem oder eindeutig abgrenzbarem Bezug.
+- LF: alle 118 sichtbaren Angebote (74 gemeinsame, 20 nur LF, 24 LF-Vertiefungen des Schulcurriculums). Vertiefungen werden nicht dem BF zugeordnet und erscheinen ausschließlich im allgemeinen LF-Filter, mit besonderer Kachelkennzeichnung.
+- In jeder Kachel steht die einfache Kennzeichnung BF, LF bzw. „LF · Vertiefung (Schulcurriculum)“. Teilbezüge und Kompetenznummern bleiben in den Katalogdaten erhalten; keine zusätzliche Filteroption für Vertiefungen.
+- Zwei weitere ungeprüfte Katalogeinträge bleiben unverändert außerhalb des sichtbaren Unterrichtskatalogs.
+
+Bei neuen veröffentlichten Simulationen das Objekt `kurszuordnung` nach didaktischer Prüfung ergänzen. IDs, HTML-/Python-URLs, QR-Codes, Themen und Unterrichtsreihenfolge bleiben erhalten. Die Kurszuordnung ist keine Änderung des Bildungsplans und keine Aussage, dass ein bestimmtes Simulationsprogramm verbindlich vorgeschrieben ist.

@@ -15,4 +15,13 @@
 .qr-target{font-size:.76rem;margin:.5rem 0 0;overflow-wrap:anywhere;color:#4c667b}
 @media(max-height:500px){.qr-instruction,.qr-target{display:none}.qr-image{width:min(100%,calc(96vh - 70px));max-height:calc(96vh - 70px)}}
 /* Längere Themengebiete auf Unterrichts-PCs vollständig lesbar halten. */
-@media(min-width:980px){.filters{grid-template-columns:minmax(0,1fr) minmax(0,1.55fr) minmax(0,1fr) minmax(0,1fr)}}
+/* Kursart – alle fünf Filter passen nebeneinander auf Unterrichts-PCs. */
+@media(min-width:1100px){.filters{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) minmax(0,1.03fr) minmax(0,.84fr) minmax(0,1.28fr)}}
+.kurszuordnung{display:flex;flex-wrap:wrap;gap:.45rem;margin:.4rem 0 .6rem}
+.kurs-badge{display:inline-block;max-width:100%;border:1px solid transparent;border-radius:6px;padding:.18rem .48rem;font-size:.81rem;font-weight:700;line-height:1.45;overflow-wrap:anywhere}
+.kurs-bf{background:#e5f3ed;border-color:#afd7c4;color:#176044}
+.kurs-lf{background:#e8f0fa;border-color:#b3cae4;color:#174e77}
+.kurs-vertiefung{background:#fff1db;border-color:#e4c08a;color:#83500c}
+@media(max-width:550px){.filters{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}}
+
+
